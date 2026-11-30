@@ -1544,6 +1544,9 @@ in München</orgName>
         <org xml:id="krp_org_id__1013">
           <orgName>Firma Stern &amp; Hafferl AG</orgName>
         </org>
+        <org xml:id="krp_org_id__1014">
+          <orgName>Plebiszitkommission</orgName>
+        </org>
       </listOrg>
     </body>
   </text>
