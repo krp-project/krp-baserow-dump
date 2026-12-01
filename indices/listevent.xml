@@ -45,6 +45,15 @@
         <event xml:id="krp_event_id__73">
           <eventName>Gedächtnisausstellung zum 100. Todestages Napoleons</eventName>
         </event>
+        <event xml:id="krp_event_id__75">
+          <eventName>Schlacht bei Lützen</eventName>
+        </event>
+        <event xml:id="krp_event_id__76" notBefore-iso="1920-03-03" notAfter-iso="1920-03-03">
+          <eventName>Vorfälle in Neunkirchen</eventName>
+        </event>
+        <event xml:id="krp_event_id__77" notBefore-iso="1920-05-14" notAfter-iso="1920-05-14">
+          <eventName>Botschafterkonferenz in Paris 14.05.1920</eventName>
+        </event>
       </listEvent>
     </body>
   </text>

@@ -1547,6 +1547,12 @@ in München</orgName>
         <org xml:id="krp_org_id__1014">
           <orgName>Plebiszitkommission</orgName>
         </org>
+        <org xml:id="krp_org_id__1015">
+          <orgName>Tagespost</orgName>
+        </org>
+        <org xml:id="krp_org_id__1016">
+          <orgName>Deutsches Volksblatt</orgName>
+        </org>
       </listOrg>
     </body>
   </text>
