@@ -981,6 +981,18 @@
           <title>Test book (TO BE DELETED)</title>
           <publisher ref="#krp_org_id__696">Salzburger Zeitung</publisher>
         </bibl>
+        <bibl xml:id="krp_work_id__417">
+          <title>Vollzugsanweisung der Staatsämter für Finanzen, für Handel und Gewerbe, Industrie und Bauten und für Land- und Forstwirtschaft, betreffend Abänderung der Zölle für verschiedene Waren</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__418">
+          <title>Gesetz vom 17. Juni 1920, betreffend die Einhebung von Getränkeauflagen in Wiener-Neustadt</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__419">
+          <title>Vollzugsanweisung der Staatsregierung über die Regelung des Reiseverkehres im Jahre 1920</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__420">
+          <title>Vollzugsanweisung des Staatsamtes für Finanzen über Stempel- und Gebührenbefreiungen aus Anlaß des Umtausches der ungestempelten Noten der Oesterreichisch-ungarischen Bank zu 1 K und zu 2 K gegen deutschösterreichisch gestempelte Banknoten</title>
+        </bibl>
       </listBibl>
     </body>
   </text>

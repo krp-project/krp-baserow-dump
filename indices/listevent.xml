@@ -35,6 +35,7 @@
         <event xml:id="krp_event_id__70" notBefore-iso="2026-11-18" notAfter-iso="2026-11-19" ref="https://www.example.org">
           <eventName>Test Event (TO BE DELETED)</eventName>
           <idno type="URL" subtype="WIKIDATA">http://www.wikidata.org/entity/Q4115189</idno>
+          <idno type="URL" subtype="MPR">https://mpr.acdh.oeaw.ac.at/entity/19418/</idno>
         </event>
         <event xml:id="krp_event_id__71">
           <eventName>Waffenstillstand von Villa Gusti</eventName>
