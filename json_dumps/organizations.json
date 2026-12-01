@@ -5890,5 +5890,29 @@
     "mpr_org_id": "",
     "gnd_url": "",
     "wikidata_url": ""
+  },
+  "1015": {
+    "id": 1015,
+    "order": "516.00000000000000000000",
+    "label": "Tagespost",
+    "note": "",
+    "source": "",
+    "krp_org_id": "krp_org_id__1015",
+    "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__1015\">",
+    "mpr_org_id": "",
+    "gnd_url": "",
+    "wikidata_url": ""
+  },
+  "1016": {
+    "id": 1016,
+    "order": "517.00000000000000000000",
+    "label": "Deutsches Volksblatt",
+    "note": "",
+    "source": "",
+    "krp_org_id": "krp_org_id__1016",
+    "tei_code": "",
+    "mpr_org_id": "",
+    "gnd_url": "",
+    "wikidata_url": ""
   }
 }

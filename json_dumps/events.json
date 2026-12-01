@@ -81,7 +81,7 @@
     "gnd_url": "",
     "start_date": "2026-11-18",
     "end_date": "2026-11-19",
-    "other_url": ""
+    "other_url": "https://www.example.org"
   },
   "71": {
     "id": 71,
@@ -123,6 +123,48 @@
     "gnd_url": "",
     "start_date": null,
     "end_date": null,
+    "other_url": ""
+  },
+  "75": {
+    "id": 75,
+    "order": "10.00000000000000000000",
+    "label": "Schlacht bei Lützen",
+    "note": "",
+    "krp_event_id": "krp_event_id__75",
+    "tei_code": "<rs type=\"event\" ref=\"#krp_event_id__75\">",
+    "mpr_event_id": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "start_date": null,
+    "end_date": null,
+    "other_url": ""
+  },
+  "76": {
+    "id": 76,
+    "order": "11.00000000000000000000",
+    "label": "Vorfälle in Neunkirchen",
+    "note": "",
+    "krp_event_id": "krp_event_id__76",
+    "tei_code": "<rs type=\"event\" ref=\"#krp_event_id__76\">",
+    "mpr_event_id": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "start_date": "1920-03-03",
+    "end_date": "1920-03-03",
+    "other_url": ""
+  },
+  "77": {
+    "id": 77,
+    "order": "12.00000000000000000000",
+    "label": "Botschafterkonferenz in Paris 14.05.1920",
+    "note": "",
+    "krp_event_id": "krp_event_id__77",
+    "tei_code": "<rs type=\"event\" ref=\"#krp_event_id__77\">",
+    "mpr_event_id": "",
+    "wikidata_url": "https://anno.onb.ac.at/cgi-content/anno?aid=nwj&datum=19200517&query=%22Botschafterkonferenz%22&ref=anno-search&seite=1",
+    "gnd_url": "",
+    "start_date": "1920-05-14",
+    "end_date": "1920-05-14",
     "other_url": ""
   }
 }
