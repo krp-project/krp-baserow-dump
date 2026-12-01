@@ -166,5 +166,47 @@
     "start_date": "1920-05-14",
     "end_date": "1920-05-14",
     "other_url": ""
+  },
+  "78": {
+    "id": 78,
+    "order": "13.00000000000000000000",
+    "label": "Verhandlungen mit der italienischen Regierung in Rom",
+    "note": "",
+    "krp_event_id": "krp_event_id__78",
+    "tei_code": "<rs type=\"event\" ref=\"#krp_event_id__78\">",
+    "mpr_event_id": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "start_date": "1920-04-07",
+    "end_date": "1920-04-12",
+    "other_url": ""
+  },
+  "79": {
+    "id": 79,
+    "order": "14.00000000000000000000",
+    "label": "Konferenz der Länder über die Verfassungsreform in Linz",
+    "note": "",
+    "krp_event_id": "krp_event_id__79",
+    "tei_code": "<rs type=\"event\" ref=\"#krp_event_id__79\">",
+    "mpr_event_id": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "start_date": "1920-04-21",
+    "end_date": "1920-04-21",
+    "other_url": ""
+  },
+  "80": {
+    "id": 80,
+    "order": "15.00000000000000000000",
+    "label": "Wahlen zur Nationalversammlung",
+    "note": "",
+    "krp_event_id": "krp_event_id__80",
+    "tei_code": "<rs type=\"event\" ref=\"#krp_event_id__80\">",
+    "mpr_event_id": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "start_date": "1919-02-16",
+    "end_date": "1919-02-16",
+    "other_url": ""
   }
 }
