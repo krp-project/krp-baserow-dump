@@ -55,6 +55,15 @@
         <event xml:id="krp_event_id__77" notBefore-iso="1920-05-14" notAfter-iso="1920-05-14">
           <eventName>Botschafterkonferenz in Paris 14.05.1920</eventName>
         </event>
+        <event xml:id="krp_event_id__78" notBefore-iso="1920-04-07" notAfter-iso="1920-04-12">
+          <eventName>Verhandlungen mit der italienischen Regierung in Rom</eventName>
+        </event>
+        <event xml:id="krp_event_id__79" notBefore-iso="1920-04-21" notAfter-iso="1920-04-21">
+          <eventName>Konferenz der Länder über die Verfassungsreform in Linz</eventName>
+        </event>
+        <event xml:id="krp_event_id__80" notBefore-iso="1919-02-16" notAfter-iso="1919-02-16">
+          <eventName>Wahlen zur Nationalversammlung</eventName>
+        </event>
       </listEvent>
     </body>
   </text>
