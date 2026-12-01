@@ -9,7 +9,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__1\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q105762315"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q105762315",
+    "works": []
   },
   "2": {
     "id": 2,
@@ -21,7 +22,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__2\"></rs>",
     "mpr_org_id": "2318",
     "gnd_url": "https://d-nb.info/gnd/5239014-7",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q1418039"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1418039",
+    "works": []
   },
   "3": {
     "id": 3,
@@ -33,7 +35,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__3\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q889479"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q889479",
+    "works": []
   },
   "4": {
     "id": 4,
@@ -45,7 +48,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__4\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "https://d-nb.info/gnd/10179869-6",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q1759732"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1759732",
+    "works": []
   },
   "5": {
     "id": 5,
@@ -57,7 +61,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__5\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "97": {
     "id": 97,
@@ -69,7 +74,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__97\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "6": {
     "id": 6,
@@ -81,7 +87,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__6\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "7": {
     "id": 7,
@@ -93,7 +100,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__7\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "https://d-nb.info/gnd/32537-5",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q699551"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q699551",
+    "works": []
   },
   "93": {
     "id": 93,
@@ -105,7 +113,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__93\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "94": {
     "id": 94,
@@ -117,7 +126,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__94\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "8": {
     "id": 8,
@@ -129,7 +139,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__8\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "https://d-nb.info/gnd/1056582-6",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q697026"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q697026",
+    "works": []
   },
   "9": {
     "id": 9,
@@ -141,7 +152,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__9\">Eltz’sche Spinnerei</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "10": {
     "id": 10,
@@ -153,7 +165,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__10\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "11": {
     "id": 11,
@@ -165,7 +178,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__11\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "12": {
     "id": 12,
@@ -177,7 +191,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__12\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "13": {
     "id": 13,
@@ -189,7 +204,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__13\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "14": {
     "id": 14,
@@ -201,7 +217,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__14\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "15": {
     "id": 15,
@@ -213,7 +230,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__15\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "96": {
     "id": 96,
@@ -225,7 +243,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__96\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "102": {
     "id": 102,
@@ -237,7 +256,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__102\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "107": {
     "id": 107,
@@ -249,7 +269,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__107\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "104": {
     "id": 104,
@@ -261,7 +282,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__104\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "103": {
     "id": 103,
@@ -273,7 +295,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__103\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "16": {
     "id": 16,
@@ -285,7 +308,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__16\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "208": {
     "id": 208,
@@ -297,7 +321,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__208\">Interalliierte Wirtschaftskommission</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "17": {
     "id": 17,
@@ -309,7 +334,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__17\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "18": {
     "id": 18,
@@ -321,7 +347,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__18\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "19": {
     "id": 19,
@@ -333,7 +360,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__19\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "95": {
     "id": 95,
@@ -345,7 +373,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__95\">Interalliierte Lebensmittelkommission</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "56": {
     "id": 56,
@@ -357,7 +386,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__56\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "99": {
     "id": 99,
@@ -369,7 +399,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__99\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "100": {
     "id": 100,
@@ -381,7 +412,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__100\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "20": {
     "id": 20,
@@ -393,7 +425,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__20\">Kantonalbank</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "21": {
     "id": 21,
@@ -405,7 +438,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__21\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "22": {
     "id": 22,
@@ -417,7 +451,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__22\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "23": {
     "id": 23,
@@ -429,7 +464,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__23\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "24": {
     "id": 24,
@@ -441,7 +477,8 @@
     "tei_code": "\"<rs type=\"org\"\" ref=\"#krp_org_id__24\">Militär-Witwen- und Waisenfonds</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "25": {
     "id": 25,
@@ -453,7 +490,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__25\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "26": {
     "id": 26,
@@ -465,7 +503,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__26\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "27": {
     "id": 27,
@@ -477,7 +516,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__27\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "28": {
     "id": 28,
@@ -489,7 +529,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__28\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "29": {
     "id": 29,
@@ -501,7 +542,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__29\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "https://d-nb.info/gnd/381033-1",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q298821"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q298821",
+    "works": []
   },
   "30": {
     "id": 30,
@@ -513,7 +555,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__30\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "31": {
     "id": 31,
@@ -525,7 +568,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__31\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "32": {
     "id": 32,
@@ -537,7 +581,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__32\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "33": {
     "id": 33,
@@ -549,7 +594,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__33\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "34": {
     "id": 34,
@@ -561,7 +607,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__34\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "35": {
     "id": 35,
@@ -573,7 +620,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__35\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "36": {
     "id": 36,
@@ -585,7 +633,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__36\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "37": {
     "id": 37,
@@ -597,7 +646,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__37\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "38": {
     "id": 38,
@@ -609,7 +659,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__38\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "39": {
     "id": 39,
@@ -621,7 +672,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__39\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "40": {
     "id": 40,
@@ -633,7 +685,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__40\">Technische Hochschule</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "41": {
     "id": 41,
@@ -645,7 +698,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__41\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "42": {
     "id": 42,
@@ -657,7 +711,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__42\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "43": {
     "id": 43,
@@ -669,7 +724,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__43\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "44": {
     "id": 44,
@@ -681,7 +737,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__44\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "45": {
     "id": 45,
@@ -693,7 +750,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__45\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "47": {
     "id": 47,
@@ -705,7 +763,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__47\">WEWA</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "48": {
     "id": 48,
@@ -717,7 +776,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__48\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "49": {
     "id": 49,
@@ -729,7 +789,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__49\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "50": {
     "id": 50,
@@ -741,7 +802,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__50\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "51": {
     "id": 51,
@@ -753,7 +815,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__51\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "101": {
     "id": 101,
@@ -765,7 +828,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__101\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "52": {
     "id": 52,
@@ -777,7 +841,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__52\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "53": {
     "id": 53,
@@ -789,7 +854,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__53\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "54": {
     "id": 54,
@@ -801,7 +867,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__54\">Oesterreichisch-ungarische Bank</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "55": {
     "id": 55,
@@ -813,7 +880,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__55\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "58": {
     "id": 58,
@@ -825,7 +893,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__58\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "59": {
     "id": 59,
@@ -837,7 +906,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__59\">Interalliierter Luftfahrtüberwachungsausschuss</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "60": {
     "id": 60,
@@ -849,7 +919,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__60\">Interalliierte Heeresüberwachungsauschuss</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "105": {
     "id": 105,
@@ -861,7 +932,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__105\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "106": {
     "id": 106,
@@ -873,7 +945,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__106\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "109": {
     "id": 109,
@@ -885,7 +958,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__109\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "110": {
     "id": 110,
@@ -897,7 +971,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__110\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "143": {
     "id": 143,
@@ -909,7 +984,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__143\">Nationalversammlung</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "144": {
     "id": 144,
@@ -921,7 +997,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__144\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "145": {
     "id": 145,
@@ -933,7 +1010,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__145\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "https://d-nb.info/gnd/5149745-1",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q557116"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q557116",
+    "works": []
   },
   "146": {
     "id": 146,
@@ -945,7 +1023,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__146\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q1551183"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1551183",
+    "works": []
   },
   "147": {
     "id": 147,
@@ -957,7 +1036,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__147\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "179": {
     "id": 179,
@@ -969,7 +1049,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__179\">Tschechoslowakische Regierung</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "180": {
     "id": 180,
@@ -981,7 +1062,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__180\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "181": {
     "id": 181,
@@ -993,7 +1075,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__181\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "182": {
     "id": 182,
@@ -1005,7 +1088,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__182\">Kabinettsrat</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "184": {
     "id": 184,
@@ -1017,7 +1101,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__184\">Regierung</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "185": {
     "id": 185,
@@ -1029,7 +1114,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__185\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "186": {
     "id": 186,
@@ -1041,7 +1127,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__186\">Staatsamt für Äußeres</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "187": {
     "id": 187,
@@ -1053,7 +1140,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__187\">Staatsamt für Finanzen</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "188": {
     "id": 188,
@@ -1065,7 +1153,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__188\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "189": {
     "id": 189,
@@ -1077,7 +1166,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__189\">Staatsamt für Verkehrswesen</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "190": {
     "id": 190,
@@ -1089,7 +1179,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__190\">Staatsamt für soziale Verwaltung</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "191": {
     "id": 191,
@@ -1101,7 +1192,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__191\">Staatsamt für Handel und Gewerbe, Industrie und Bauten</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "192": {
     "id": 192,
@@ -1113,7 +1205,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__192\">Staatsamt für Inneres und Unterricht</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "193": {
     "id": 193,
@@ -1125,7 +1218,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__193\">Staatsamt für Justiz</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "194": {
     "id": 194,
@@ -1137,7 +1231,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__194\">Staatsamt für Land- und Forstwirtschaft</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "195": {
     "id": 195,
@@ -1149,7 +1244,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__195\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "197": {
     "id": 197,
@@ -1161,7 +1257,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__197\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "198": {
     "id": 198,
@@ -1173,7 +1270,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__198\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "199": {
     "id": 199,
@@ -1185,7 +1283,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__199\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "200": {
     "id": 200,
@@ -1197,7 +1296,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__200\">Niederösterreichische Landtag</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "201": {
     "id": 201,
@@ -1209,7 +1309,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__201\">Verfassungsgerichtshof</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "202": {
     "id": 202,
@@ -1221,7 +1322,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__202\">Staatsamt für Volksernährung</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "203": {
     "id": 203,
@@ -1233,7 +1335,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__203\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "204": {
     "id": 204,
@@ -1245,7 +1348,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__204\">Soldatenrat</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "205": {
     "id": 205,
@@ -1257,7 +1361,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__205\">Kriegswucheramt</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "206": {
     "id": 206,
@@ -1269,7 +1374,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__206\">Marktamt</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "207": {
     "id": 207,
@@ -1281,7 +1387,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__207\">Schweizer Depeschenagentur</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "209": {
     "id": 209,
@@ -1293,7 +1400,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__209\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "212": {
     "id": 212,
@@ -1305,7 +1413,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__212\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "214": {
     "id": 214,
@@ -1317,7 +1426,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__94\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "215": {
     "id": 215,
@@ -1329,7 +1439,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__215\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "216": {
     "id": 216,
@@ -1341,7 +1452,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__216\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "217": {
     "id": 217,
@@ -1353,7 +1465,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__217\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "218": {
     "id": 218,
@@ -1365,7 +1478,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__218\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "219": {
     "id": 219,
@@ -1377,7 +1491,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__219\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "220": {
     "id": 220,
@@ -1389,7 +1504,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__220\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "222": {
     "id": 222,
@@ -1401,7 +1517,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__222\">Schweizer Bundesrat</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "223": {
     "id": 223,
@@ -1413,7 +1530,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__223\">Entente</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q215669"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q215669",
+    "works": []
   },
   "224": {
     "id": 224,
@@ -1425,7 +1543,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__224\">Staatsrat</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "225": {
     "id": 225,
@@ -1437,7 +1556,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__225\">Eisenbahnbeirat</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "226": {
     "id": 226,
@@ -1449,7 +1569,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__226\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "227": {
     "id": 227,
@@ -1461,7 +1582,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__227\">Staatskommission für Kriegsgefangenenangelegenheiten</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "228": {
     "id": 228,
@@ -1473,7 +1595,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__228\">Schulbücherverläge</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "229": {
     "id": 229,
@@ -1485,7 +1608,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__229\">Wehrmacht</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "230": {
     "id": 230,
@@ -1497,7 +1621,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__230\">k. u. k. Armee</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "231": {
     "id": 231,
@@ -1509,7 +1634,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__203\">k. k. Landwehr</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "232": {
     "id": 232,
@@ -1521,7 +1647,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__232\">k. u. k. Kriegsmarine</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "233": {
     "id": 233,
@@ -1533,7 +1660,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__233\">Sozialdemokratische Partei</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q179111"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q179111",
+    "works": []
   },
   "234": {
     "id": 234,
@@ -1545,7 +1673,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__234\">Christlichsoziale Partei</rs>",
     "mpr_org_id": null,
     "gnd_url": "https://d-nb.info/gnd/5199156-1",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q692131"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q692131",
+    "works": []
   },
   "235": {
     "id": 235,
@@ -1557,7 +1686,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__235\">Verwaltungsgerichtshof</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "236": {
     "id": 236,
@@ -1569,7 +1699,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__236\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "237": {
     "id": 237,
@@ -1581,7 +1712,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__237\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "238": {
     "id": 238,
@@ -1593,7 +1725,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__238\">Staatsgerichtshof</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "239": {
     "id": 239,
@@ -1605,7 +1738,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__239\">englische Regierung</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "240": {
     "id": 240,
@@ -1617,7 +1751,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__240\">Polizeidirektion</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "241": {
     "id": 241,
@@ -1629,7 +1764,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__241\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "242": {
     "id": 242,
@@ -1641,7 +1777,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__242\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "243": {
     "id": 243,
@@ -1653,7 +1790,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__243\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "244": {
     "id": 244,
@@ -1665,7 +1803,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__244\">Staatsratsdirektorium</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "245": {
     "id": 245,
@@ -1677,7 +1816,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__245\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q66774560"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q66774560",
+    "works": []
   },
   "246": {
     "id": 246,
@@ -1689,7 +1829,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__246\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "247": {
     "id": 247,
@@ -1701,7 +1842,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__247\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "248": {
     "id": 248,
@@ -1713,7 +1855,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__248\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "249": {
     "id": 249,
@@ -1725,7 +1868,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__249\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "250": {
     "id": 250,
@@ -1737,7 +1881,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__250\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "https://d-nb.info/gnd/2024703-5",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q165980"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q165980",
+    "works": []
   },
   "251": {
     "id": 251,
@@ -1749,7 +1894,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__251\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "https://d-nb.info/gnd/1038106-5",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q877421"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q877421",
+    "works": []
   },
   "252": {
     "id": 252,
@@ -1761,7 +1907,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__252\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "253": {
     "id": 253,
@@ -1773,7 +1920,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__253\">Staatsamt für öffentliche Arbeiten</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "255": {
     "id": 255,
@@ -1785,7 +1933,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__255\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "256": {
     "id": 256,
@@ -1797,7 +1946,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__256\">Staatsamt für soziale Fürsorge</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "257": {
     "id": 257,
@@ -1809,7 +1959,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__257\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "258": {
     "id": 258,
@@ -1821,7 +1972,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__258\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "259": {
     "id": 259,
@@ -1833,7 +1985,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__259\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "260": {
     "id": 260,
@@ -1845,7 +1998,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__260\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "261": {
     "id": 261,
@@ -1857,7 +2011,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__261\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "262": {
     "id": 262,
@@ -1869,7 +2024,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__262\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "263": {
     "id": 263,
@@ -1881,7 +2037,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__263\">Stadt Wien</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "264": {
     "id": 264,
@@ -1893,7 +2050,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__264\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "265": {
     "id": 265,
@@ -1905,7 +2063,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__256\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "266": {
     "id": 266,
@@ -1917,7 +2076,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__266\">Schweizer Regierung</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "268": {
     "id": 268,
@@ -1929,7 +2089,8 @@
     "tei_code": "<rs type=\"org\" ref=\"'#krp_org_id__268\">Landesgericht in Wien</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "269": {
     "id": 269,
@@ -1941,7 +2102,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__269\">Kreisgericht in Wiener Neustadt</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "270": {
     "id": 270,
@@ -1953,7 +2115,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__270\"></rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "271": {
     "id": 271,
@@ -1965,7 +2128,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__271\">ungarische Regierung</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "273": {
     "id": 273,
@@ -1977,7 +2141,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__273\">Landtag in Kärnten</rs>",
     "mpr_org_id": null,
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "274": {
     "id": 274,
@@ -1989,7 +2154,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__274\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "275": {
     "id": 275,
@@ -2001,7 +2167,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__275\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "276": {
     "id": 276,
@@ -2013,7 +2180,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__276\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "277": {
     "id": 277,
@@ -2025,7 +2193,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__277\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "279": {
     "id": 279,
@@ -2037,7 +2206,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__279\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "280": {
     "id": 280,
@@ -2049,7 +2219,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__280\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "282": {
     "id": 282,
@@ -2061,7 +2232,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__282\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "283": {
     "id": 283,
@@ -2073,7 +2245,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__283\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "284": {
     "id": 284,
@@ -2085,7 +2258,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__284\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "285": {
     "id": 285,
@@ -2097,7 +2271,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__285\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "286": {
     "id": 286,
@@ -2109,7 +2284,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__286\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "287": {
     "id": 287,
@@ -2121,7 +2297,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__287\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "288": {
     "id": 288,
@@ -2133,7 +2310,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__288\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "289": {
     "id": 289,
@@ -2145,7 +2323,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__289\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "291": {
     "id": 291,
@@ -2157,7 +2336,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__291\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "293": {
     "id": 293,
@@ -2169,7 +2349,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__293\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "294": {
     "id": 294,
@@ -2181,7 +2362,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__294\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "296": {
     "id": 296,
@@ -2193,7 +2375,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__296\">Wiener Straflandesgericht</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "297": {
     "id": 297,
@@ -2205,7 +2388,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__297\">Abgrenzungskommission</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "298": {
     "id": 298,
@@ -2217,7 +2401,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__298\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "299": {
     "id": 299,
@@ -2229,7 +2414,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__299\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "300": {
     "id": 300,
@@ -2241,7 +2427,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__300\">Niederösterreichische Landesregierung</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "301": {
     "id": 301,
@@ -2253,7 +2440,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__301\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "302": {
     "id": 302,
@@ -2265,7 +2453,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__302\">Niederösterreichischen Landesrat</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "303": {
     "id": 303,
@@ -2277,7 +2466,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__303\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "304": {
     "id": 304,
@@ -2289,7 +2479,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__304\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "305": {
     "id": 305,
@@ -2301,7 +2492,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__305\">Internationaler Gewerkschaftsbund</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "306": {
     "id": 306,
@@ -2313,7 +2505,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__306\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "307": {
     "id": 307,
@@ -2325,7 +2518,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__307\">österreichische Staatsbahnen</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "308": {
     "id": 308,
@@ -2337,7 +2531,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__308\">Zentralgrenzkommission</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "310": {
     "id": 310,
@@ -2349,7 +2544,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__310\">Tiroler Landtag</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "311": {
     "id": 311,
@@ -2361,7 +2557,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__311\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "312": {
     "id": 312,
@@ -2373,7 +2570,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__312\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "313": {
     "id": 313,
@@ -2385,7 +2583,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__313\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "314": {
     "id": 314,
@@ -2397,7 +2596,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__314\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "315": {
     "id": 315,
@@ -2409,7 +2609,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__315\">staatliche Mädchenmittelschulen</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "316": {
     "id": 316,
@@ -2421,7 +2622,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__316\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "317": {
     "id": 317,
@@ -2433,7 +2635,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__317\">Gewerkschaft Rathausberg</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "318": {
     "id": 318,
@@ -2445,7 +2648,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__318\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "319": {
     "id": 319,
@@ -2457,7 +2661,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__319\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "320": {
     "id": 320,
@@ -2469,7 +2674,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__320\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "321": {
     "id": 321,
@@ -2481,7 +2687,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__321\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "324": {
     "id": 324,
@@ -2493,7 +2700,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__324\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "325": {
     "id": 325,
@@ -2505,7 +2713,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__325\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "326": {
     "id": 326,
@@ -2517,7 +2726,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__326\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "327": {
     "id": 327,
@@ -2529,7 +2739,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__327\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "328": {
     "id": 328,
@@ -2541,7 +2752,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__328\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "329": {
     "id": 329,
@@ -2553,7 +2765,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__329\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "330": {
     "id": 330,
@@ -2565,7 +2778,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__330\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "331": {
     "id": 331,
@@ -2577,7 +2791,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__331\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "332": {
     "id": 332,
@@ -2589,7 +2804,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__332\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "334": {
     "id": 334,
@@ -2601,7 +2817,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__334\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "335": {
     "id": 335,
@@ -2613,7 +2830,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__335\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "336": {
     "id": 336,
@@ -2625,7 +2843,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__336\">Militärliquidierungsamt</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "337": {
     "id": 337,
@@ -2637,7 +2856,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__337\">Vergleichskommission für laufende Militärlieferungsverträge</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "338": {
     "id": 338,
@@ -2649,7 +2869,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__338\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "339": {
     "id": 339,
@@ -2661,7 +2882,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__339\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "340": {
     "id": 340,
@@ -2673,7 +2895,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__340\">ungarische Liquidierungsamt</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "341": {
     "id": 341,
@@ -2685,7 +2908,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__341\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "342": {
     "id": 342,
@@ -2697,7 +2921,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__342\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "343": {
     "id": 343,
@@ -2709,7 +2934,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__343\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "344": {
     "id": 344,
@@ -2721,7 +2947,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__344\">Exportakademie Wien</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q278044"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q278044",
+    "works": []
   },
   "345": {
     "id": 345,
@@ -2733,7 +2960,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__345\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "346": {
     "id": 346,
@@ -2745,7 +2973,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__346\">Kommission zur Erhebung militärischer Pflichtverletzungen</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "347": {
     "id": 347,
@@ -2757,7 +2986,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__347\">Landesregierung in Vorarlberg</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "349": {
     "id": 349,
@@ -2769,7 +2999,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__349\">Steiermärkischer Landtag</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "350": {
     "id": 350,
@@ -2781,7 +3012,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__350\">Landesrat in Kärnten</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "351": {
     "id": 351,
@@ -2793,7 +3025,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__351\">Finanzlandesdirektion in Wien</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "352": {
     "id": 352,
@@ -2805,7 +3038,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__352\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "353": {
     "id": 353,
@@ -2817,7 +3051,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__353\">hofärarische Theater</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "354": {
     "id": 354,
@@ -2829,7 +3064,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__354\">Statistische Zentralkommission</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "355": {
     "id": 355,
@@ -2841,7 +3077,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__355\">Zentralverband der österreichischen Staatsbeamtenvereine</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "356": {
     "id": 356,
@@ -2853,7 +3090,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__356\">Erzherzog-Friedrich-Kaserne</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "357": {
     "id": 357,
@@ -2865,7 +3103,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__357\">Hauptanstalt für Sachdemobilisierung</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "360": {
     "id": 360,
@@ -2877,7 +3116,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__360\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "361": {
     "id": 361,
@@ -2889,7 +3129,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__361\">Einigungsamtes für Streitigkeiten aus Lieferungsverträgen</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "362": {
     "id": 362,
@@ -2901,7 +3142,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__362\">Einigungsamt in Wien</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "363": {
     "id": 363,
@@ -2913,7 +3155,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__363\">Hofkammerarchiv</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "364": {
     "id": 364,
@@ -2925,7 +3168,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__364\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "365": {
     "id": 365,
@@ -2937,7 +3181,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__365\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "366": {
     "id": 366,
@@ -2949,7 +3194,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__366\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "367": {
     "id": 367,
@@ -2961,7 +3207,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__367\"> Reparationskommission</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "369": {
     "id": 369,
@@ -2973,7 +3220,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__369\">Naturhistorisches Museum</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "370": {
     "id": 370,
@@ -2985,7 +3233,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__370\">Hofbibliothek</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "371": {
     "id": 371,
@@ -2997,7 +3246,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__371\">Albertina</rs>",
     "mpr_org_id": "",
     "gnd_url": "https://d-nb.info/gnd/2012512-4",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q371908"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q371908",
+    "works": []
   },
   "372": {
     "id": 372,
@@ -3009,7 +3259,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__372\">Familienfideikommissbibliothek</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "375": {
     "id": 375,
@@ -3021,7 +3272,8 @@
     "tei_code": "< type=\"org\" ref=\"#krp_org_id__375\">Gewerkschaft der Akademiker in öffentlichen Diensten Österreichs</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "376": {
     "id": 376,
@@ -3033,7 +3285,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__376\">paritätischen Lohnkommission</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "379": {
     "id": 379,
@@ -3045,7 +3298,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__379\">„Technischen Union“ der Telefon- und Telegrafenbediensteten</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "380": {
     "id": 380,
@@ -3057,7 +3311,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__380\">Unionbank</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "381": {
     "id": 381,
@@ -3069,7 +3324,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__381\">Länderbank</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "386": {
     "id": 386,
@@ -3081,7 +3337,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__386\">Forst-und Domänendirektion</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "387": {
     "id": 387,
@@ -3093,7 +3350,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__387\">russische Regierung</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "420": {
     "id": 420,
@@ -3105,7 +3363,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__420\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "421": {
     "id": 421,
@@ -3117,7 +3376,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__421\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "422": {
     "id": 422,
@@ -3129,7 +3389,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__422\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "423": {
     "id": 423,
@@ -3141,7 +3402,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__423\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "424": {
     "id": 424,
@@ -3153,7 +3415,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__424\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "425": {
     "id": 425,
@@ -3165,7 +3428,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__425\">Haus-, Hof- und Staatsarchiv</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q58497016"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q58497016",
+    "works": []
   },
   "426": {
     "id": 426,
@@ -3177,7 +3441,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__426\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "427": {
     "id": 427,
@@ -3189,7 +3454,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__427\">Finanzarchiv</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "428": {
     "id": 428,
@@ -3201,7 +3467,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__428\">Staatsakademie für Musik und darstellende Kunst</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "429": {
     "id": 429,
@@ -3213,7 +3480,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__429\">Zeitungsbeirat</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "430": {
     "id": 430,
@@ -3225,7 +3493,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__430\">Heeres-, Führer- und Lehrerschule</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "431": {
     "id": 431,
@@ -3237,7 +3506,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__431\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "432": {
     "id": 432,
@@ -3249,7 +3519,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__432\">Militärunterrealschule in Enns</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "433": {
     "id": 433,
@@ -3261,7 +3532,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__433\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "434": {
     "id": 434,
@@ -3273,7 +3545,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__434\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q609449"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q609449",
+    "works": []
   },
   "435": {
     "id": 435,
@@ -3285,7 +3558,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__435\">Staatsamt des Innern</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "436": {
     "id": 436,
@@ -3297,7 +3571,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__436\">Staatsamt für Unterricht</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "437": {
     "id": 437,
@@ -3309,7 +3584,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__437\">Staatsamt für Gewerbe</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "438": {
     "id": 438,
@@ -3321,7 +3597,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__438\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "439": {
     "id": 439,
@@ -3333,7 +3610,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__439\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "440": {
     "id": 440,
@@ -3345,7 +3623,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__440\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "441": {
     "id": 441,
@@ -3357,7 +3636,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__441\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "443": {
     "id": 443,
@@ -3369,7 +3649,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__443\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "444": {
     "id": 444,
@@ -3381,7 +3662,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__444\">Internationaler Transportarbeiterverband</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "445": {
     "id": 445,
@@ -3393,7 +3675,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__445\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "446": {
     "id": 446,
@@ -3405,7 +3688,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__446\">Kommunistische Partei für Deutschösterreich</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "447": {
     "id": 447,
@@ -3417,7 +3701,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__447\">Großdeutsche Partei</rs>",
     "mpr_org_id": "",
     "gnd_url": "https://d-nb.info/gnd/410560-6",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q698101"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q698101",
+    "works": []
   },
   "449": {
     "id": 449,
@@ -3429,7 +3714,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__449\">Hochschule für Bodenkultur</rs>",
     "mpr_org_id": "",
     "gnd_url": "https://d-nb.info/gnd/1033666-7",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q876520"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q876520",
+    "works": []
   },
   "450": {
     "id": 450,
@@ -3441,7 +3727,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__450\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "451": {
     "id": 451,
@@ -3453,7 +3740,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__451\">zwischenstaatliche Kommission</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "452": {
     "id": 452,
@@ -3465,7 +3753,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__452\">Kriegskreditanstalt</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "453": {
     "id": 453,
@@ -3477,7 +3766,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__453\">Internationales Arbeiteramt</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "454": {
     "id": 454,
@@ -3489,7 +3779,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__454\">Völkerbund</rs>",
     "mpr_org_id": "",
     "gnd_url": "https://d-nb.info/gnd/12350466X",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q38130"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q38130",
+    "works": []
   },
   "455": {
     "id": 455,
@@ -3501,7 +3792,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__455\">Komenský-Schulen in Wien</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "456": {
     "id": 456,
@@ -3513,7 +3805,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__456\">interalliierter Militärmission</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "457": {
     "id": 457,
@@ -3525,7 +3818,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__457\">Staatsbahndirektionen</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "458": {
     "id": 458,
@@ -3537,7 +3831,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__458\">Divisionsgerichte</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "459": {
     "id": 459,
@@ -3549,7 +3844,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__459\">Oberster Militärgerichtshof</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "460": {
     "id": 460,
@@ -3561,7 +3857,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__460\"<Interalliierter Marineüberwachungsausschuss</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "461": {
     "id": 461,
@@ -3573,7 +3870,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__461\">Zentralverband der Staatsangestellten</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "462": {
     "id": 462,
@@ -3585,7 +3883,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__462\">Richtervereinigung</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "463": {
     "id": 463,
@@ -3597,7 +3896,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__463\">Syndikat Westen-Sieber</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "464": {
     "id": 464,
@@ -3609,7 +3909,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__464\">österreichische Getreideanstalt</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "465": {
     "id": 465,
@@ -3621,7 +3922,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__465\">Liquidierungsinspektorat</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "466": {
     "id": 466,
@@ -3633,7 +3935,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__466\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "467": {
     "id": 467,
@@ -3645,7 +3948,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__467\">Internationale Donaukommission</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "468": {
     "id": 468,
@@ -3657,7 +3961,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__468\">serbische Regierung</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "469": {
     "id": 469,
@@ -3669,7 +3974,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__469\">ungarischen Ministeriums für Volksernährung</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "501": {
     "id": 501,
@@ -3681,7 +3987,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__501\">zwischenstaatliche Kommission für die Verhandlungen mit der Reparationskommission</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "502": {
     "id": 502,
@@ -3693,7 +4000,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__502\">Niederösterreichische Landeskommission</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "503": {
     "id": 503,
@@ -3705,7 +4013,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__503\">deutschböhmische Landesregierung</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "504": {
     "id": 504,
@@ -3717,7 +4026,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__504\">Wiener Krankenanstaltenfonds</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "507": {
     "id": 507,
@@ -3729,7 +4039,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__507\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "508": {
     "id": 508,
@@ -3741,7 +4052,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__508\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "509": {
     "id": 509,
@@ -3753,7 +4065,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__509\">österreichische Gesellschaft vom Roten Kreuze</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "510": {
     "id": 510,
@@ -3765,7 +4078,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__510\">Kriegsgeschädigtenfonds</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "511": {
     "id": 511,
@@ -3777,7 +4091,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__511\">schwedische Regierung</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "512": {
     "id": 512,
@@ -3789,7 +4104,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id_512\">Hauptzollamt in Wien</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "513": {
     "id": 513,
@@ -3801,7 +4117,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__513\">Mozarteum in Salzburg</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "514": {
     "id": 514,
@@ -3813,7 +4130,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__514\">Haus Habsburg-Lothringen</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "515": {
     "id": 515,
@@ -3825,7 +4143,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__515\">Heeresverwaltungsstelle in Innsbruck</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "516": {
     "id": 516,
@@ -3837,7 +4156,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__516\">Waldviertler Elekrizitätsgenossenschaft</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "517": {
     "id": 517,
@@ -3849,7 +4169,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__517\">Wiener Finanzprokuratur</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "550": {
     "id": 550,
@@ -3861,7 +4182,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__550\">Zentralverband der Staatsangestelltenvereinigungen</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "552": {
     "id": 552,
@@ -3873,7 +4195,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__552\">Staatskommissariat</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "553": {
     "id": 553,
@@ -3885,7 +4208,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__553\">MVA</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "554": {
     "id": 554,
@@ -3897,7 +4221,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__554\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "555": {
     "id": 555,
@@ -3909,7 +4234,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__555\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "556": {
     "id": 556,
@@ -3921,7 +4247,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__556\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "557": {
     "id": 557,
@@ -3933,7 +4260,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__557\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "558": {
     "id": 558,
@@ -3945,7 +4273,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__558\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "559": {
     "id": 559,
@@ -3957,7 +4286,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__559\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "560": {
     "id": 560,
@@ -3969,7 +4299,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__560\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "561": {
     "id": 561,
@@ -3981,7 +4312,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__561\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "562": {
     "id": 562,
@@ -3993,7 +4325,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__562\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "563": {
     "id": 563,
@@ -4005,7 +4338,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__563\">",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "564": {
     "id": 564,
@@ -4017,7 +4351,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__564\">",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "565": {
     "id": 565,
@@ -4029,7 +4364,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__565\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q911333"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q911333",
+    "works": []
   },
   "566": {
     "id": 566,
@@ -4041,7 +4377,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__566\">",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "567": {
     "id": 567,
@@ -4053,7 +4390,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__567\">",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "568": {
     "id": 568,
@@ -4065,7 +4403,8 @@
     "tei_code": "",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "569": {
     "id": 569,
@@ -4077,7 +4416,8 @@
     "tei_code": "",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "570": {
     "id": 570,
@@ -4089,7 +4429,8 @@
     "tei_code": "",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "603": {
     "id": 603,
@@ -4101,7 +4442,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__603\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "604": {
     "id": 604,
@@ -4113,7 +4455,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__604\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "605": {
     "id": 605,
@@ -4125,7 +4468,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__605\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "606": {
     "id": 606,
@@ -4137,7 +4481,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__606\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "https://d-nb.info/gnd/119388650",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q895187"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q895187",
+    "works": []
   },
   "607": {
     "id": 607,
@@ -4149,7 +4494,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__607\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "608": {
     "id": 608,
@@ -4161,7 +4507,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__608\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "610": {
     "id": 610,
@@ -4173,7 +4520,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__610\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "643": {
     "id": 643,
@@ -4185,7 +4533,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__643\">Wiener Arsenal</rs>",
     "mpr_org_id": "",
     "gnd_url": "https://d-nb.info/gnd/4808611-3",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q697568"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q697568",
+    "works": []
   },
   "676": {
     "id": 676,
@@ -4197,7 +4546,8 @@
     "tei_code": "",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "677": {
     "id": 677,
@@ -4209,7 +4559,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__677\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "678": {
     "id": 678,
@@ -4221,7 +4572,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__678\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "679": {
     "id": 679,
@@ -4233,7 +4585,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__679\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "680": {
     "id": 680,
@@ -4245,7 +4598,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__680\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "681": {
     "id": 681,
@@ -4257,7 +4611,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__681\">Staatskommission</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "682": {
     "id": 682,
@@ -4269,7 +4624,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__682\">Stubachwerk</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "683": {
     "id": 683,
@@ -4281,7 +4637,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__683\">Mallnitzwerk</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "684": {
     "id": 684,
@@ -4293,7 +4650,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__684\">Schweizer Unterrichtsamt</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "685": {
     "id": 685,
@@ -4305,7 +4663,8 @@
     "tei_code": "",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q306376"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q306376",
+    "works": []
   },
   "686": {
     "id": 686,
@@ -4317,7 +4676,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__686\">Kriegsgefangenen- und Zivilinterniertenamt</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "687": {
     "id": 687,
@@ -4329,7 +4689,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_id__687\">Stadtschutzwache</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "688": {
     "id": 688,
@@ -4341,7 +4702,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__688\">k.k. Justizministerium</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "689": {
     "id": 689,
@@ -4353,7 +4715,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__689\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q675735"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q675735",
+    "works": []
   },
   "690": {
     "id": 690,
@@ -4365,7 +4728,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__690\">Hofmuseen</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "691": {
     "id": 691,
@@ -4377,7 +4741,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__691\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "692": {
     "id": 692,
@@ -4389,7 +4754,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__692\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "694": {
     "id": 694,
@@ -4401,7 +4767,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__694\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "695": {
     "id": 695,
@@ -4413,7 +4780,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__695\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "696": {
     "id": 696,
@@ -4425,7 +4793,14 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__696\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": [
+      {
+        "id": 416,
+        "value": "Test book (TO BE DELETED)",
+        "order": "321.00000000000000000000"
+      }
+    ]
   },
   "697": {
     "id": 697,
@@ -4437,7 +4812,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__697\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "730": {
     "id": 730,
@@ -4449,7 +4825,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__730\">Staatsschuldenkontrollkommission</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "731": {
     "id": 731,
@@ -4461,7 +4838,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__731\">Staatsrechnungshof</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "732": {
     "id": 732,
@@ -4473,7 +4851,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__732\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "733": {
     "id": 733,
@@ -4485,7 +4864,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__733\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "734": {
     "id": 734,
@@ -4497,7 +4877,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__734\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "735": {
     "id": 735,
@@ -4509,7 +4890,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__735\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "768": {
     "id": 768,
@@ -4521,7 +4903,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__768\">Österreichische Staatstheater</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "770": {
     "id": 770,
@@ -4533,7 +4916,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__770\">Burgtheater</rs>",
     "mpr_org_id": "",
     "gnd_url": "https://d-nb.info/gnd/1031490280",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q109377820"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q109377820",
+    "works": []
   },
   "771": {
     "id": 771,
@@ -4545,7 +4929,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__771\">Operntheater</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "772": {
     "id": 772,
@@ -4557,7 +4942,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__772\">Schönbrunner Schlosstheater </rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "803": {
     "id": 803,
@@ -4569,7 +4955,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__803\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "804": {
     "id": 804,
@@ -4581,7 +4968,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__804\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "805": {
     "id": 805,
@@ -4593,7 +4981,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__805\">Spullerseewerk</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "806": {
     "id": 806,
@@ -4605,7 +4994,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__806\">Vorarlberger Landtag</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "808": {
     "id": 808,
@@ -4617,7 +5007,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__808\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "809": {
     "id": 809,
@@ -4629,7 +5020,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__809\">",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "810": {
     "id": 810,
@@ -4641,7 +5033,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__810\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "811": {
     "id": 811,
@@ -4653,7 +5046,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__811\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q697145"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q697145",
+    "works": []
   },
   "812": {
     "id": 812,
@@ -4665,7 +5059,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__812\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "https://d-nb.info/gnd/1001454-8",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q299015"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q299015",
+    "works": []
   },
   "813": {
     "id": 813,
@@ -4677,7 +5072,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__813\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "814": {
     "id": 814,
@@ -4689,7 +5085,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__814\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "815": {
     "id": 815,
@@ -4701,7 +5098,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__815\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "816": {
     "id": 816,
@@ -4713,7 +5111,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__816\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "817": {
     "id": 817,
@@ -4725,7 +5124,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__817\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "818": {
     "id": 818,
@@ -4737,7 +5137,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__818\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "819": {
     "id": 819,
@@ -4749,7 +5150,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__819\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "850": {
     "id": 850,
@@ -4761,7 +5163,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__850\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q309119"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q309119",
+    "works": []
   },
   "851": {
     "id": 851,
@@ -4773,7 +5176,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__851\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "852": {
     "id": 852,
@@ -4785,7 +5189,8 @@
     "tei_code": "",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "853": {
     "id": 853,
@@ -4797,7 +5202,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__853\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "854": {
     "id": 854,
@@ -4809,7 +5215,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__854\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "855": {
     "id": 855,
@@ -4821,7 +5228,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__855\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "856": {
     "id": 856,
@@ -4833,7 +5241,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__856\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "857": {
     "id": 857,
@@ -4845,7 +5254,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__857\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "858": {
     "id": 858,
@@ -4857,7 +5267,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__858\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "859": {
     "id": 859,
@@ -4869,7 +5280,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__859\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "860": {
     "id": 860,
@@ -4881,7 +5293,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__860\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "861": {
     "id": 861,
@@ -4893,7 +5306,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__861\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "862": {
     "id": 862,
@@ -4905,7 +5319,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__862\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "863": {
     "id": 863,
@@ -4917,7 +5332,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__863\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "864": {
     "id": 864,
@@ -4929,7 +5345,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__864\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "865": {
     "id": 865,
@@ -4941,7 +5358,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__865\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "866": {
     "id": 866,
@@ -4953,7 +5371,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__866\">",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "867": {
     "id": 867,
@@ -4965,7 +5384,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__867\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "868": {
     "id": 868,
@@ -4977,7 +5397,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__868\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "869": {
     "id": 869,
@@ -4989,7 +5410,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__869\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "870": {
     "id": 870,
@@ -5001,7 +5423,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__870\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "871": {
     "id": 871,
@@ -5013,7 +5436,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__871\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "872": {
     "id": 872,
@@ -5025,7 +5449,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__872\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "873": {
     "id": 873,
@@ -5037,7 +5462,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__873\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "874": {
     "id": 874,
@@ -5049,7 +5475,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__874\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "875": {
     "id": 875,
@@ -5061,7 +5488,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__875\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "877": {
     "id": 877,
@@ -5073,7 +5501,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__877\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q817039"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q817039",
+    "works": []
   },
   "878": {
     "id": 878,
@@ -5085,7 +5514,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__878\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "879": {
     "id": 879,
@@ -5097,7 +5527,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__879\">",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "880": {
     "id": 880,
@@ -5109,7 +5540,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__880\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "881": {
     "id": 881,
@@ -5121,7 +5553,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__881\">",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "882": {
     "id": 882,
@@ -5133,7 +5566,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__882\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "883": {
     "id": 883,
@@ -5145,7 +5579,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__883\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q466663"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q466663",
+    "works": []
   },
   "884": {
     "id": 884,
@@ -5157,7 +5592,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__884\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "885": {
     "id": 885,
@@ -5169,7 +5605,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__885\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "886": {
     "id": 886,
@@ -5181,7 +5618,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__886\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "887": {
     "id": 887,
@@ -5193,7 +5631,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__887\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "888": {
     "id": 888,
@@ -5205,7 +5644,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__888\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "889": {
     "id": 889,
@@ -5217,7 +5657,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__889\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "890": {
     "id": 890,
@@ -5229,7 +5670,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__890\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "892": {
     "id": 892,
@@ -5241,7 +5683,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__892\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "893": {
     "id": 893,
@@ -5253,7 +5696,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__893\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "894": {
     "id": 894,
@@ -5265,7 +5709,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__894\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "895": {
     "id": 895,
@@ -5277,7 +5722,8 @@
     "tei_code": "",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "896": {
     "id": 896,
@@ -5289,7 +5735,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__896\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "897": {
     "id": 897,
@@ -5301,7 +5748,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__897\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "898": {
     "id": 898,
@@ -5313,7 +5761,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__898\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "https://d-nb.info/gnd/4747423-3",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q697173"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q697173",
+    "works": []
   },
   "899": {
     "id": 899,
@@ -5325,7 +5774,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__899\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "900": {
     "id": 900,
@@ -5337,7 +5787,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__900\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "901": {
     "id": 901,
@@ -5349,7 +5800,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__901\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "902": {
     "id": 902,
@@ -5361,7 +5813,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__902\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "903": {
     "id": 903,
@@ -5373,7 +5826,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__903\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "904": {
     "id": 904,
@@ -5385,7 +5839,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__904\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "905": {
     "id": 905,
@@ -5397,7 +5852,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__905\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "906": {
     "id": 906,
@@ -5409,7 +5865,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__906\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "907": {
     "id": 907,
@@ -5421,7 +5878,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__907\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "908": {
     "id": 908,
@@ -5433,7 +5891,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__908\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "909": {
     "id": 909,
@@ -5445,7 +5904,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__909\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "911": {
     "id": 911,
@@ -5457,7 +5917,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__911\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "912": {
     "id": 912,
@@ -5469,7 +5930,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__912\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "913": {
     "id": 913,
@@ -5481,7 +5943,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__913\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "914": {
     "id": 914,
@@ -5493,7 +5956,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__914\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "915": {
     "id": 915,
@@ -5505,7 +5969,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__915\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "916": {
     "id": 916,
@@ -5517,7 +5982,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__916\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "918": {
     "id": 918,
@@ -5529,7 +5995,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__918\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "https://d-nb.info/gnd/402315-8",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q877487"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q877487",
+    "works": []
   },
   "919": {
     "id": 919,
@@ -5541,7 +6008,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__919\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "920": {
     "id": 920,
@@ -5553,7 +6021,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__920\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "921": {
     "id": 921,
@@ -5565,7 +6034,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__921\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q660082"
+    "wikidata_url": "https://www.wikidata.org/wiki/Q660082",
+    "works": []
   },
   "922": {
     "id": 922,
@@ -5577,7 +6047,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__922\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "923": {
     "id": 923,
@@ -5589,7 +6060,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__923\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "924": {
     "id": 924,
@@ -5601,7 +6073,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__924\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "925": {
     "id": 925,
@@ -5613,7 +6086,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__925\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "926": {
     "id": 926,
@@ -5625,7 +6099,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__926\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "927": {
     "id": 927,
@@ -5637,7 +6112,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__927\">Dreierkommission für Sachdemobilisierung</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "928": {
     "id": 928,
@@ -5649,7 +6125,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__928\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "929": {
     "id": 929,
@@ -5661,7 +6138,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__929\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "930": {
     "id": 930,
@@ -5673,7 +6151,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__930\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "931": {
     "id": 931,
@@ -5685,7 +6164,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__931\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "932": {
     "id": 932,
@@ -5697,7 +6177,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__932\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "933": {
     "id": 933,
@@ -5709,7 +6190,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__933\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "934": {
     "id": 934,
@@ -5721,7 +6203,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__934\">Kriegsspitales Meidling</rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "967": {
     "id": 967,
@@ -5733,7 +6216,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__967\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "968": {
     "id": 968,
@@ -5745,7 +6229,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__968\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "969": {
     "id": 969,
@@ -5757,7 +6242,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__969\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "970": {
     "id": 970,
@@ -5769,7 +6255,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__970\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "971": {
     "id": 971,
@@ -5781,7 +6268,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__971\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "972": {
     "id": 972,
@@ -5793,7 +6281,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__972\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "973": {
     "id": 973,
@@ -5805,7 +6294,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__973\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "975": {
     "id": 975,
@@ -5817,7 +6307,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__975\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "976": {
     "id": 976,
@@ -5829,7 +6320,8 @@
     "tei_code": "",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "1009": {
     "id": 1009,
@@ -5841,7 +6333,8 @@
     "tei_code": "",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "1010": {
     "id": 1010,
@@ -5853,7 +6346,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__1010\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "1012": {
     "id": 1012,
@@ -5865,7 +6359,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__1012\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "1013": {
     "id": 1013,
@@ -5877,7 +6372,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__1013\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "1014": {
     "id": 1014,
@@ -5889,7 +6385,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id_1014\">",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "1015": {
     "id": 1015,
@@ -5901,7 +6398,8 @@
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__1015\">",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   },
   "1016": {
     "id": 1016,
@@ -5910,9 +6408,23 @@
     "note": "",
     "source": "",
     "krp_org_id": "krp_org_id__1016",
+    "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__1016\">",
+    "mpr_org_id": "",
+    "gnd_url": "",
+    "wikidata_url": "",
+    "works": []
+  },
+  "1017": {
+    "id": 1017,
+    "order": "518.00000000000000000000",
+    "label": "",
+    "note": "",
+    "source": "",
+    "krp_org_id": "krp_org_id__1017",
     "tei_code": "",
     "mpr_org_id": "",
     "gnd_url": "",
-    "wikidata_url": ""
+    "wikidata_url": "",
+    "works": []
   }
 }

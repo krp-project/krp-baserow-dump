@@ -6172,5 +6172,19 @@
     "gnd_url": "",
     "latitude": "",
     "longitude": ""
+  },
+  "819": {
+    "id": 819,
+    "order": "451.00000000000000000000",
+    "label": "Hotels de l‘Europe",
+    "krp_place_id": "krp_place_id__819",
+    "alternative_name": "",
+    "tei_code": "<rs type=\"place\" ref=\"#krp_place_id__819\"></rs>",
+    "mpr_place_id": "",
+    "geonames_url": "",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q16831871",
+    "gnd_url": "",
+    "latitude": "",
+    "longitude": ""
   }
 }
