@@ -3058,6 +3058,10 @@
         <place xml:id="krp_place_id__818">
           <placeName>St. Johann im Pongau</placeName>
         </place>
+        <place xml:id="krp_place_id__819">
+          <placeName>Hotels de l‘Europe</placeName>
+          <idno type="URL" subtype="WIKIDATA">http://www.wikidata.org/entity/Q16831871</idno>
+        </place>
       </listPlace>
     </body>
   </text>

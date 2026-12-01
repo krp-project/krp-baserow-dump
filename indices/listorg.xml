@@ -1553,6 +1553,9 @@ in München</orgName>
         <org xml:id="krp_org_id__1016">
           <orgName>Deutsches Volksblatt</orgName>
         </org>
+        <org xml:id="krp_org_id__1017">
+          <orgName></orgName>
+        </org>
       </listOrg>
     </body>
   </text>
