@@ -289,6 +289,9 @@ for event in events:
         tei_event_idno_mpr = etree.SubElement(tei_event, f"{{{TEI_NS}}}idno", type="URL", subtype="MPR")
         tei_event_idno_mpr.text = f"https://mpr.acdh.oeaw.ac.at/entity/{event["mpr_event_id"]}/"
 
+    if event["other_url"] and event["other_url"] != "0":
+        tei_event.set("ref", event["other_url"])
+
 output_path = os.path.join(OUTPUT_DIR, "listevent.xml")
 
 pi = etree.ProcessingInstruction("xml-model",
