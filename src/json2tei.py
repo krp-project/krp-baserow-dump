@@ -302,3 +302,44 @@ root.addprevious(pi)
 tree = etree.ElementTree(root)
 
 tree.write(output_path, encoding="utf-8", xml_declaration=True, pretty_print=True)
+
+# listBibl
+
+input_path = os.path.join(INPUT_DIR, "works.json")
+
+with open(input_path, "r", encoding="utf-8") as json_file:
+    data = json.load(json_file)
+
+works = data.values()
+
+root = build_root("Werksregister zum Projekt „Die Protokolle des österreichischen Kabinettsrates 1919–1920“")
+
+tei_text = etree.SubElement(root, f"{{{TEI_NS}}}text")
+
+tei_body = etree.SubElement(tei_text, f"{{{TEI_NS}}}body")
+
+tei_listbibl = etree.SubElement(tei_body, f"{{{TEI_NS}}}listBibl")
+
+for work in works:
+
+    tei_bibl = etree.SubElement(tei_listbibl, f"{{{TEI_NS}}}bibl",
+                                 attrib={f"{{{XML_NS}}}id": work["krp_work_id"]})
+
+    tei_title = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}title")
+    tei_title.text = work["label"]
+
+    if work["publisher"]:
+        tei_publisher = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}publisher")
+        tei_publisher.set("ref", f"#krp_org_id__{work["publisher"][0]["id"]}")
+        tei_publisher.text = work["publisher"][0]["value"]
+
+output_path = os.path.join(OUTPUT_DIR, "listbibl.xml")
+
+pi = etree.ProcessingInstruction("xml-model",
+                                 "href='http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng' " \
+                                 "type='application/xml' schematypens='http://relaxng.org/ns/structure/1.0'")
+root.addprevious(pi)
+
+tree = etree.ElementTree(root)
+
+tree.write(output_path, encoding="utf-8", xml_declaration=True, pretty_print=True)
