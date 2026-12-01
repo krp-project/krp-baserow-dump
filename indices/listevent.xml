@@ -53,6 +53,7 @@
         </event>
         <event xml:id="krp_event_id__77" notBefore-iso="1920-05-14" notAfter-iso="1920-05-14">
           <eventName>Botschafterkonferenz in Paris 14.05.1920</eventName>
+          <idno type="URL" subtype="MPR">https://mpr.acdh.oeaw.ac.at/entity/19418/</idno>
         </event>
       </listEvent>
     </body>
