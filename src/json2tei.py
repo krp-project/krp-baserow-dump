@@ -333,6 +333,13 @@ for work in works:
         tei_publisher.set("ref", f"#krp_org_id__{work["publisher"][0]["id"]}")
         tei_publisher.text = work["publisher"][0]["value"]
 
+    if work["author"]:
+        tei_author = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}author")
+        tei_author.set("ref", f"#krp_person_id__{work["author"][0]["id"]}")
+
+        tei_author_persname = etree.SubElement(tei_author, f"{{{TEI_NS}}}persName")
+        tei_author_persname.text = work["author"][0]["value"]
+
 output_path = os.path.join(OUTPUT_DIR, "listbibl.xml")
 
 pi = etree.ProcessingInstruction("xml-model",

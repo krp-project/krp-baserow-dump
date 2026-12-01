@@ -980,6 +980,9 @@
         <bibl xml:id="krp_work_id__416">
           <title>Test book (TO BE DELETED)</title>
           <publisher ref="#krp_org_id__696">Salzburger Zeitung</publisher>
+          <author ref="#krp_person_id__7">
+            <persName>Ellenbogen, Wilhelm Dr.</persName>
+          </author>
         </bibl>
         <bibl xml:id="krp_work_id__417">
           <title>Vollzugsanweisung der Staatsämter für Finanzen, für Handel und Gewerbe, Industrie und Bauten und für Land- und Forstwirtschaft, betreffend Abänderung der Zölle für verschiedene Waren</title>
