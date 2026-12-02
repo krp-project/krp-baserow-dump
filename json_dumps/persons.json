@@ -1396,7 +1396,7 @@
   "46": {
     "id": 46,
     "order": "46.00000000000000000000",
-    "label": "Dorrek, Dr. Karl",
+    "label": "Dorrek, Karl Dr.",
     "note": "",
     "gnd_url": "https://d-nb.info/gnd/1059154609",
     "occupation": "Ministerialrat im Staatsamt für Finanzen",
@@ -1558,7 +1558,7 @@
   "52": {
     "id": 52,
     "order": "52.00000000000000000000",
-    "label": "Günther [Ritter von Ollenburg], Alexander",
+    "label": "Günther, Alexander [Ritter von Ollenburg]",
     "note": "",
     "gnd_url": "",
     "occupation": "Sektionschef im Staatsamt des Äußern",
@@ -1724,7 +1724,7 @@
   "59": {
     "id": 59,
     "order": "58.00000000000000000000",
-    "label": "Homann, Emil [Freiherr v. Herimberg Dr.mont.h.c.?",
+    "label": "Homann, Emil [Freiherr v. Herimberg Dr.mont.h.c.]",
     "note": "",
     "gnd_url": "https://d-nb.info/gnd/1012046095",
     "occupation": "Leiter des liquidierenden Kriegsministeriums",
@@ -1746,7 +1746,7 @@
   "507": {
     "id": 507,
     "order": "58.50000000000000000000",
-    "label": "Hugelmann, Dr. Karl Gottfried",
+    "label": "Hugelmann, Karl Gottfried Dr.",
     "note": "",
     "gnd_url": "",
     "occupation": "Ministerialsekretär im Staatsamt für soziale Verwaltung",
@@ -2168,7 +2168,7 @@
   "73": {
     "id": 73,
     "order": "72.00000000000000000000",
-    "label": "Pokorny, Dr. Gustav",
+    "label": "Pokorny, Gustav Dr.",
     "note": "Anmerkung: (Wilhelm ist ausgeschlossen, da er 1918 in Pension ging",
     "gnd_url": "",
     "occupation": "Ministerialrat im Staatsamt für Handel und Gewerbe, Industrie und Bauten [zuvor Sektionsrat Ministerium für öffentliche Arbeiten]",
@@ -2814,7 +2814,7 @@
   "548": {
     "id": 548,
     "order": "95.00000000000000000000",
-    "label": "Hutchinson,",
+    "label": "Hutchinson, Lincoln",
     "note": "",
     "gnd_url": "",
     "occupation": "Vertreter der amerikanischen Mission",
@@ -2886,7 +2886,7 @@
   "99": {
     "id": 99,
     "order": "98.00000000000000000000",
-    "label": "Weinczierl, Dr. Johann [von]",
+    "label": "Weinczierl, Johann [von] Dr.",
     "note": "",
     "gnd_url": "",
     "occupation": "Ministerialrat; Staatsamt für Handel und Gewerbe, Industrie und Bauten",
@@ -2930,7 +2930,7 @@
   "101": {
     "id": 101,
     "order": "100.00000000000000000000",
-    "label": "Pollak, Dr. Karl",
+    "label": "Pollak, Karl Dr.",
     "note": "",
     "gnd_url": "",
     "occupation": "Ministerialrat im Staatsamt für Finanzen",
@@ -3336,7 +3336,7 @@
   "113": {
     "id": 113,
     "order": "112.00000000000000000000",
-    "label": "Glück, Gustav? Dr.",
+    "label": "Glück, Gustav Dr.",
     "note": "",
     "gnd_url": "",
     "occupation": "Hofmuseum, Mitglied des Beirates für Verwertung Kunstschätze",
@@ -3650,7 +3650,7 @@
   "123": {
     "id": 123,
     "order": "122.00000000000000000000",
-    "label": "Causey",
+    "label": "Causey,",
     "note": "",
     "gnd_url": "",
     "occupation": "",
@@ -3672,7 +3672,7 @@
   "125": {
     "id": 125,
     "order": "124.00000000000000000000",
-    "label": "Gregory",
+    "label": "Gregory,",
     "note": "",
     "gnd_url": "",
     "occupation": "Chef der amerikanischen Lebensmittelkommission",
@@ -3716,7 +3716,7 @@
   "126": {
     "id": 126,
     "order": "125.00000000000000000000",
-    "label": "Buttler (Butler)",
+    "label": "Buttler (Butler),",
     "note": "",
     "gnd_url": "",
     "occupation": "englische Lebensmittelkommission",
@@ -4036,7 +4036,7 @@
   "140": {
     "id": 140,
     "order": "139.00000000000000000000",
-    "label": "Boschan",
+    "label": "Boschan,",
     "note": "",
     "gnd_url": "",
     "occupation": "Ministerialrat Staatsamt für Äußeres",
@@ -4080,7 +4080,7 @@
   "143": {
     "id": 143,
     "order": "142.00000000000000000000",
-    "label": "Mauelère",
+    "label": "Mauelère,",
     "note": "",
     "gnd_url": "",
     "occupation": "französisches Mitglied der Reparationskommission, General",
@@ -4796,7 +4796,7 @@
   "209": {
     "id": 209,
     "order": "176.00000000000000000000",
-    "label": "Stockhammer",
+    "label": "Stockhammer,",
     "note": "",
     "gnd_url": "",
     "occupation": "Ministerialrat Staatsamt für Verkehrswesen",
@@ -5528,7 +5528,7 @@
   "242": {
     "id": 242,
     "order": "208.00000000000000000000",
-    "label": "Jüptner",
+    "label": "Jüptner,",
     "note": "",
     "gnd_url": "",
     "occupation": "Oberfinanzrat [III]",
@@ -5660,7 +5660,7 @@
   "248": {
     "id": 248,
     "order": "214.00000000000000000000",
-    "label": "Vielgut",
+    "label": "Vielgut,",
     "note": "",
     "gnd_url": "",
     "occupation": "Direktor Papierindustrie",
@@ -5904,7 +5904,7 @@
   "259": {
     "id": 259,
     "order": "225.00000000000000000000",
-    "label": "Speiser",
+    "label": "Speiser,",
     "note": "",
     "gnd_url": "",
     "occupation": "Stadtrat der Gemeinde Wien",
@@ -6020,7 +6020,7 @@
   "269": {
     "id": 269,
     "order": "233.00000000000000000000",
-    "label": "Gottlieb-Billroth, Dr. Otto",
+    "label": "Gottlieb-Billroth, Otto Dr.",
     "note": "",
     "gnd_url": "https://d-nb.info/gnd/116794305",
     "occupation": "Sektionschef Staatsamt für Finanzen [III]",
@@ -6098,7 +6098,7 @@
   "271": {
     "id": 271,
     "order": "235.00000000000000000000",
-    "label": "Mörth, Dr. Karl",
+    "label": "Mörth, Karl Dr.",
     "note": "",
     "gnd_url": "",
     "occupation": "Ministerialrat Staatsamt für Handel und Gewerbe, Industrie und Bauten",
@@ -6400,7 +6400,7 @@
   "284": {
     "id": 284,
     "order": "248.00000000000000000000",
-    "label": "Logan",
+    "label": "Logan,",
     "note": "",
     "gnd_url": "",
     "occupation": "Colonel; Mitglied Reparationskommission",
@@ -6912,7 +6912,7 @@
   "299": {
     "id": 299,
     "order": "263.00000000000000000000",
-    "label": "Ludwig (Anton Joseph) Viktor, Erzherzog von Österreich",
+    "label": "Ludwig Anton Joseph Viktor, Erzherzog von Österreich",
     "note": "",
     "gnd_url": "",
     "occupation": "jüngster Bruder Kaiser Franz Josephs",
@@ -7066,7 +7066,7 @@
   "305": {
     "id": 305,
     "order": "269.00000000000000000000",
-    "label": "Linder, Ing. Leo",
+    "label": "Linder, Leo Ing",
     "note": "",
     "gnd_url": "",
     "occupation": "Generaldirektor Industriewerke",
@@ -7166,7 +7166,7 @@
   "543": {
     "id": 543,
     "order": "273.50000000000000000000",
-    "label": "Oldofredi",
+    "label": "Oldofredi,",
     "note": "",
     "gnd_url": "",
     "occupation": "Sektionsrat und Vertreter Deutsch-Südmährens bei der Pariser Friedenskonferenz",
@@ -7808,7 +7808,7 @@
   "332": {
     "id": 332,
     "order": "296.00000000000000000000",
-    "label": "Kurz",
+    "label": "Kurz,",
     "note": "",
     "gnd_url": "",
     "occupation": "technischer Direktor der staatlichen Industriewerke",
@@ -7852,7 +7852,7 @@
   "334": {
     "id": 334,
     "order": "298.00000000000000000000",
-    "label": "de L‘Epine",
+    "label": "de L‘Epine,",
     "note": "",
     "gnd_url": "",
     "occupation": "französischer Kapitän",
@@ -8320,7 +8320,7 @@
   "553": {
     "id": 553,
     "order": "311.50000000000000000000",
-    "label": "Pantz, Dr. Anton [von]",
+    "label": "Pantz, Anton [von] Dr.",
     "note": "",
     "gnd_url": "https://d-nb.info/gnd/127926186",
     "occupation": "Sektionschef im Staatsamt für Land- und Forstwirtschaft",
@@ -9010,7 +9010,7 @@
   "464": {
     "id": 464,
     "order": "337.00000000000000000000",
-    "label": "Lers",
+    "label": "Lers,",
     "note": "",
     "gnd_url": "",
     "occupation": "ungarischer Staatssekretär",
@@ -9032,7 +9032,7 @@
   "465": {
     "id": 465,
     "order": "338.00000000000000000000",
-    "label": "Pozzi",
+    "label": "Pozzi,",
     "note": "",
     "gnd_url": "",
     "occupation": "Hofrat, Zentralgrenzkommission",
@@ -9104,7 +9104,7 @@
   "469": {
     "id": 469,
     "order": "342.00000000000000000000",
-    "label": "Schüch",
+    "label": "Schüch,",
     "note": "",
     "gnd_url": "",
     "occupation": "Oberst, Delegierter der Abgrenzungskommission für die ungarische Grenze",
@@ -9192,7 +9192,7 @@
   "472": {
     "id": 472,
     "order": "345.00000000000000000000",
-    "label": "Kohler",
+    "label": "Kohler,",
     "note": "",
     "gnd_url": "",
     "occupation": "Hauptmann, Gehilfe des Delegierten für die Abgrenzungskommission für die italienische Grenze",
@@ -9458,7 +9458,7 @@
   "764": {
     "id": 764,
     "order": "356.00000000000000000000",
-    "label": "Karl I.",
+    "label": "Habsburg-Lothringen, Karl [Karl I. Kaiser]",
     "note": "",
     "gnd_url": "",
     "occupation": "Kaiser",
@@ -9734,7 +9734,7 @@
   "777": {
     "id": 777,
     "order": "368.00000000000000000000",
-    "label": "Napoleon I.",
+    "label": "Bonaparte, Napoleon I.",
     "note": "",
     "gnd_url": "",
     "occupation": "",
@@ -9800,7 +9800,7 @@
   "780": {
     "id": 780,
     "order": "371.00000000000000000000",
-    "label": "Reif",
+    "label": "Reif,",
     "note": "",
     "gnd_url": "",
     "occupation": "Vizepräsidenten der Kriegsgetreideanstalt",
@@ -9954,7 +9954,7 @@
   "820": {
     "id": 820,
     "order": "379.00000000000000000000",
-    "label": "Spalovsky",
+    "label": "Spalovsky,",
     "note": "",
     "gnd_url": "",
     "occupation": "",
@@ -10108,7 +10108,7 @@
   "827": {
     "id": 827,
     "order": "386.00000000000000000000",
-    "label": "Sochor",
+    "label": "Sochor,",
     "note": "",
     "gnd_url": "",
     "occupation": "",
@@ -10130,7 +10130,7 @@
   "828": {
     "id": 828,
     "order": "387.00000000000000000000",
-    "label": "Dillon",
+    "label": "Dillon,",
     "note": "",
     "gnd_url": "",
     "occupation": "englische Vertreter der Internationalen Donaukommission",
@@ -10614,7 +10614,7 @@
   "915": {
     "id": 915,
     "order": "410.00000000000000000000",
-    "label": "Feucht",
+    "label": "Feucht,",
     "note": "",
     "gnd_url": "",
     "occupation": "Lokomotivführer Südbahn",
@@ -10966,7 +10966,7 @@
   "1063": {
     "id": 1063,
     "order": "430.00000000000000000000",
-    "label": "Léhar",
+    "label": "Léhar,",
     "note": "",
     "gnd_url": "",
     "occupation": "Oberst",
@@ -11164,7 +11164,7 @@
   "1137": {
     "id": 1137,
     "order": "440.00000000000000000000",
-    "label": "Gluth,",
+    "label": "Gluth, Friedrich",
     "note": "",
     "gnd_url": "",
     "occupation": "Hauptmann",
@@ -11296,7 +11296,7 @@
   "1149": {
     "id": 1149,
     "order": "448.00000000000000000000",
-    "label": "Lenoble",
+    "label": "Lenoble,",
     "note": "",
     "gnd_url": "",
     "occupation": "Oberst, Mitglied der französischen Mission",
@@ -11318,7 +11318,7 @@
   "1150": {
     "id": 1150,
     "order": "449.00000000000000000000",
-    "label": "Langen, Ing. Friedrich",
+    "label": "Langen, Friedrich Ing.",
     "note": "",
     "gnd_url": "",
     "occupation": "",
@@ -11472,7 +11472,7 @@
   "1157": {
     "id": 1157,
     "order": "456.00000000000000000000",
-    "label": "Fries",
+    "label": "Fries,",
     "note": "",
     "gnd_url": "",
     "occupation": "Ministerialrat, Vorsitzender der Preisprüfungskommission",
@@ -11494,7 +11494,7 @@
   "1158": {
     "id": 1158,
     "order": "457.00000000000000000000",
-    "label": "Landesberger",
+    "label": "Landesberger,",
     "note": "",
     "gnd_url": "",
     "occupation": "Mitglied der Friedensdelegation in St. Germain",
@@ -11582,7 +11582,7 @@
   "1162": {
     "id": 1162,
     "order": "461.00000000000000000000",
-    "label": "Bialoruski",
+    "label": "Bialoruski,",
     "note": "",
     "gnd_url": "",
     "occupation": "Rechnungsdirektor der Staatskanzlei, Hofrat",
@@ -11670,7 +11670,7 @@
   "1166": {
     "id": 1166,
     "order": "465.00000000000000000000",
-    "label": "Eduard Heinl",
+    "label": "Heinl, Eduard",
     "note": "",
     "gnd_url": "https://d-nb.info/gnd/119485907",
     "occupation": "Abgeordneter, Vorsitzender der deutschösterreichischen Hauptstelle für Volksbekleidung",
@@ -11692,7 +11692,7 @@
   "1167": {
     "id": 1167,
     "order": "466.00000000000000000000",
-    "label": "Minkus",
+    "label": "Minkus,",
     "note": "",
     "gnd_url": "",
     "occupation": "Präsident des Giro- und Kassenvereins",
@@ -11758,7 +11758,7 @@
   "1171": {
     "id": 1171,
     "order": "469.00000000000000000000",
-    "label": "Otto",
+    "label": "Otto,",
     "note": "",
     "gnd_url": "",
     "occupation": "Staatszentralkassa Otto",
@@ -11780,7 +11780,7 @@
   "1172": {
     "id": 1172,
     "order": "470.00000000000000000000",
-    "label": "Kux",
+    "label": "Kux,",
     "note": "",
     "gnd_url": "",
     "occupation": "Bankdirektor",
@@ -12000,7 +12000,7 @@
   "1216": {
     "id": 1216,
     "order": "482.00000000000000000000",
-    "label": "",
+    "label": "Rumpler, Helmut",
     "note": "",
     "gnd_url": "",
     "occupation": "",
@@ -12088,7 +12088,7 @@
   "1252": {
     "id": 1252,
     "order": "486.00000000000000000000",
-    "label": "",
+    "label": "Harmat, Ulrike",
     "note": "",
     "gnd_url": "",
     "occupation": "",
@@ -12105,12 +12105,18 @@
     "mpr_person_id": "0",
     "works": [],
     "works - contributor": [],
-    "works - editor": []
+    "works - editor": [
+      {
+        "id": 463,
+        "value": "Das kaiserliche Erbe. Die Republikanisierung des Vermögens des Kaiserhauses und des Hofes 1918-1921",
+        "order": "368.00000000000000000000"
+      }
+    ]
   },
   "1253": {
     "id": 1253,
     "order": "487.00000000000000000000",
-    "label": "",
+    "label": "Barta, Ilsebill",
     "note": "",
     "gnd_url": "",
     "occupation": "",
@@ -12125,7 +12131,13 @@
     "place_of_birth": [],
     "place_of_death": [],
     "mpr_person_id": "0",
-    "works": [],
+    "works": [
+      {
+        "id": 463,
+        "value": "Das kaiserliche Erbe. Die Republikanisierung des Vermögens des Kaiserhauses und des Hofes 1918-1921",
+        "order": "368.00000000000000000000"
+      }
+    ],
     "works - contributor": [],
     "works - editor": []
   },
@@ -12148,6 +12160,286 @@
     "place_of_death": [],
     "mpr_person_id": "0",
     "works": [],
+    "works - contributor": [],
+    "works - editor": []
+  },
+  "1256": {
+    "id": 1256,
+    "order": "489.00000000000000000000",
+    "label": "Reventlow, Rolf",
+    "note": "",
+    "gnd_url": "",
+    "occupation": "",
+    "source": "",
+    "krp_person_id": "krp_person_id__1256",
+    "wikidata_url": "",
+    "date_of_birth": null,
+    "date_of_death": null,
+    "Geburtsort": "",
+    "Sterbeort": "",
+    "tei_code": "",
+    "place_of_birth": [],
+    "place_of_death": [],
+    "mpr_person_id": "0",
+    "works": [
+      {
+        "id": 462,
+        "value": "Zwischen Alliierten und Bolschewiken. Arbeiterräte in Österreich 1918 bis 1923",
+        "order": "367.00000000000000000000"
+      }
+    ],
+    "works - contributor": [],
+    "works - editor": []
+  },
+  "1257": {
+    "id": 1257,
+    "order": "490.00000000000000000000",
+    "label": "Mutschlechner, Martin",
+    "note": "",
+    "gnd_url": "",
+    "occupation": "",
+    "source": "",
+    "krp_person_id": "krp_person_id__1257",
+    "wikidata_url": "",
+    "date_of_birth": null,
+    "date_of_death": null,
+    "Geburtsort": "",
+    "Sterbeort": "",
+    "tei_code": "",
+    "place_of_birth": [],
+    "place_of_death": [],
+    "mpr_person_id": "0",
+    "works": [
+      {
+        "id": 463,
+        "value": "Das kaiserliche Erbe. Die Republikanisierung des Vermögens des Kaiserhauses und des Hofes 1918-1921",
+        "order": "368.00000000000000000000"
+      }
+    ],
+    "works - contributor": [],
+    "works - editor": []
+  },
+  "1258": {
+    "id": 1258,
+    "order": "491.00000000000000000000",
+    "label": "Hafner, Gerhard",
+    "note": "",
+    "gnd_url": "",
+    "occupation": "",
+    "source": "",
+    "krp_person_id": "krp_person_id__1258",
+    "wikidata_url": "",
+    "date_of_birth": null,
+    "date_of_death": null,
+    "Geburtsort": "",
+    "Sterbeort": "",
+    "tei_code": "",
+    "place_of_birth": [],
+    "place_of_death": [],
+    "mpr_person_id": "0",
+    "works": [
+      {
+        "id": 465,
+        "value": "Die Minderheitenregelungen im Staatsvertrag von St. Germain-en-Laye 1919",
+        "order": "370.00000000000000000000"
+      }
+    ],
+    "works - contributor": [],
+    "works - editor": []
+  },
+  "1259": {
+    "id": 1259,
+    "order": "492.00000000000000000000",
+    "label": "Kohl, Gerhard",
+    "note": "",
+    "gnd_url": "",
+    "occupation": "",
+    "source": "",
+    "krp_person_id": "krp_person_id__1259",
+    "wikidata_url": "",
+    "date_of_birth": null,
+    "date_of_death": null,
+    "Geburtsort": "",
+    "Sterbeort": "",
+    "tei_code": "",
+    "place_of_birth": [],
+    "place_of_death": [],
+    "mpr_person_id": "0",
+    "works": [],
+    "works - contributor": [],
+    "works - editor": [
+      {
+        "id": 465,
+        "value": "Die Minderheitenregelungen im Staatsvertrag von St. Germain-en-Laye 1919",
+        "order": "370.00000000000000000000"
+      }
+    ]
+  },
+  "1260": {
+    "id": 1260,
+    "order": "493.00000000000000000000",
+    "label": "Olechowski, Thomas",
+    "note": "",
+    "gnd_url": "",
+    "occupation": "",
+    "source": "",
+    "krp_person_id": "krp_person_id__1260",
+    "wikidata_url": "",
+    "date_of_birth": null,
+    "date_of_death": null,
+    "Geburtsort": "",
+    "Sterbeort": "",
+    "tei_code": "",
+    "place_of_birth": [],
+    "place_of_death": [],
+    "mpr_person_id": "0",
+    "works": [
+      {
+        "id": 466,
+        "value": "Der Vertrag von St. Germain und die österreichische Bundesverfassung",
+        "order": "371.00000000000000000000"
+      }
+    ],
+    "works - contributor": [],
+    "works - editor": [
+      {
+        "id": 465,
+        "value": "Die Minderheitenregelungen im Staatsvertrag von St. Germain-en-Laye 1919",
+        "order": "370.00000000000000000000"
+      }
+    ]
+  },
+  "1261": {
+    "id": 1261,
+    "order": "494.00000000000000000000",
+    "label": "Rathkolb, Oliver",
+    "note": "",
+    "gnd_url": "",
+    "occupation": "",
+    "source": "",
+    "krp_person_id": "krp_person_id__1261",
+    "wikidata_url": "",
+    "date_of_birth": null,
+    "date_of_death": null,
+    "Geburtsort": "",
+    "Sterbeort": "",
+    "tei_code": "",
+    "place_of_birth": [],
+    "place_of_death": [],
+    "mpr_person_id": "0",
+    "works": [],
+    "works - contributor": [],
+    "works - editor": [
+      {
+        "id": 465,
+        "value": "Die Minderheitenregelungen im Staatsvertrag von St. Germain-en-Laye 1919",
+        "order": "370.00000000000000000000"
+      }
+    ]
+  },
+  "1262": {
+    "id": 1262,
+    "order": "495.00000000000000000000",
+    "label": "Wakounig, Marija",
+    "note": "",
+    "gnd_url": "",
+    "occupation": "",
+    "source": "",
+    "krp_person_id": "krp_person_id__1262",
+    "wikidata_url": "",
+    "date_of_birth": null,
+    "date_of_death": null,
+    "Geburtsort": "",
+    "Sterbeort": "",
+    "tei_code": "",
+    "place_of_birth": [],
+    "place_of_death": [],
+    "mpr_person_id": "0",
+    "works": [],
+    "works - contributor": [],
+    "works - editor": [
+      {
+        "id": 465,
+        "value": "Die Minderheitenregelungen im Staatsvertrag von St. Germain-en-Laye 1919",
+        "order": "370.00000000000000000000"
+      }
+    ]
+  },
+  "1263": {
+    "id": 1263,
+    "order": "496.00000000000000000000",
+    "label": "Ziegerhofer, Anita",
+    "note": "",
+    "gnd_url": "",
+    "occupation": "",
+    "source": "",
+    "krp_person_id": "krp_person_id__1263",
+    "wikidata_url": "",
+    "date_of_birth": null,
+    "date_of_death": null,
+    "Geburtsort": "",
+    "Sterbeort": "",
+    "tei_code": "",
+    "place_of_birth": [],
+    "place_of_death": [],
+    "mpr_person_id": "0",
+    "works": [],
+    "works - contributor": [],
+    "works - editor": []
+  },
+  "1264": {
+    "id": 1264,
+    "order": "497.00000000000000000000",
+    "label": "Hafner, Herta",
+    "note": "",
+    "gnd_url": "",
+    "occupation": "",
+    "source": "",
+    "krp_person_id": "krp_person_id__1264",
+    "wikidata_url": "",
+    "date_of_birth": null,
+    "date_of_death": null,
+    "Geburtsort": "",
+    "Sterbeort": "",
+    "tei_code": "",
+    "place_of_birth": [],
+    "place_of_death": [],
+    "mpr_person_id": "0",
+    "works": [
+      {
+        "id": 467,
+        "value": "Der sozio-ökonomische Wandel der österreichischen Staatsangestellten 1914 - 1924",
+        "order": "372.00000000000000000000"
+      }
+    ],
+    "works - contributor": [],
+    "works - editor": []
+  },
+  "1265": {
+    "id": 1265,
+    "order": "498.00000000000000000000",
+    "label": "Bruckmüller, Ernst",
+    "note": "",
+    "gnd_url": "",
+    "occupation": "",
+    "source": "",
+    "krp_person_id": "krp_person_id__1265",
+    "wikidata_url": "",
+    "date_of_birth": null,
+    "date_of_death": null,
+    "Geburtsort": "",
+    "Sterbeort": "",
+    "tei_code": "",
+    "place_of_birth": [],
+    "place_of_death": [],
+    "mpr_person_id": "0",
+    "works": [
+      {
+        "id": 468,
+        "value": "Republik-Denkmal",
+        "order": "373.00000000000000000000"
+      }
+    ],
     "works - contributor": [],
     "works - editor": []
   }

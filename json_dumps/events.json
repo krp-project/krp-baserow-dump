@@ -208,5 +208,47 @@
     "start_date": "1919-02-16",
     "end_date": "1919-02-16",
     "other_url": ""
+  },
+  "81": {
+    "id": 81,
+    "order": "16.00000000000000000000",
+    "label": "Kommunistischer Putschversuch am 17.04.1919 (Gründonnerstagsrevolte)",
+    "note": "",
+    "krp_event_id": "krp_event_id__81",
+    "tei_code": "<rs type=\"event\" ref=\"#krp_event_id__81\">",
+    "mpr_event_id": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "start_date": "1919-04-17",
+    "end_date": null,
+    "other_url": ""
+  },
+  "82": {
+    "id": 82,
+    "order": "17.00000000000000000000",
+    "label": "Friedenskonferenz in Paris",
+    "note": "",
+    "krp_event_id": "krp_event_id__82",
+    "tei_code": "<rs type=\"event\" ref=\"#krp_event_id__82\">",
+    "mpr_event_id": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "start_date": "1919-01-18",
+    "end_date": "1920-01-21",
+    "other_url": ""
+  },
+  "83": {
+    "id": 83,
+    "order": "18.00000000000000000000",
+    "label": "Landtagswahl Vorarlberg 1919",
+    "note": "",
+    "krp_event_id": "krp_event_id__83",
+    "tei_code": "<rs type=\"event\" ref=\"#krp_event_id__83\">",
+    "mpr_event_id": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "start_date": "1919-04-27",
+    "end_date": null,
+    "other_url": ""
   }
 }
