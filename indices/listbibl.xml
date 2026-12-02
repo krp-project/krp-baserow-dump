@@ -981,7 +981,10 @@
           <title>Test book (TO BE DELETED)</title>
           <publisher ref="#krp_org_id__696">Salzburger Zeitung</publisher>
           <author ref="#krp_person_id__7">
-            <persName>Ellenbogen, Wilhelm Dr.</persName>
+            <persName>
+              <forename>Wilhelm</forename>
+              <surname>Ellenbogen</surname>
+            </persName>
           </author>
         </bibl>
         <bibl xml:id="krp_work_id__417">
