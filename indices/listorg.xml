@@ -446,7 +446,7 @@
           <orgName>Tiroler Landesregierung [ab 21.12.1918]</orgName>
         </org>
         <org xml:id="krp_org_id__242">
-          <orgName>Kärntner Landesregierung [11.11.1919-]</orgName>
+          <orgName>Kärntner Landesregierung [11.11.1918-]</orgName>
         </org>
         <org xml:id="krp_org_id__243">
           <orgName>deutsche Reichsregierung</orgName>
@@ -1530,10 +1530,10 @@ in München</orgName>
           <orgName>Oberste Verwaltung des Hofärars</orgName>
         </org>
         <org xml:id="krp_org_id__976">
-          <orgName></orgName>
+          <orgName>Verlag der ÖAW</orgName>
         </org>
         <org xml:id="krp_org_id__1009">
-          <orgName></orgName>
+          <orgName>Verlag Österreich</orgName>
         </org>
         <org xml:id="krp_org_id__1010">
           <orgName>Österreichische Propagandastelle</orgName>
@@ -1554,7 +1554,18 @@ in München</orgName>
           <orgName>Deutsches Volksblatt</orgName>
         </org>
         <org xml:id="krp_org_id__1017">
-          <orgName></orgName>
+          <orgName>Europa Verlag</orgName>
+        </org>
+        <org xml:id="krp_org_id__1018">
+          <orgName>amerikanischer Kongress</orgName>
+          <idno type="URL" subtype="GND">https://d-nb.info/gnd/35622-0</idno>
+          <idno type="URL" subtype="WIKIDATA">http://www.wikidata.org/entity/Q11268</idno>
+        </org>
+        <org xml:id="krp_org_id__1019">
+          <orgName>Verlagsgemeinschaft Österreich Lexikon</orgName>
+        </org>
+        <org xml:id="krp_org_id__1020">
+          <orgName>Servitenkonvent Wien</orgName>
         </org>
       </listOrg>
     </body>
