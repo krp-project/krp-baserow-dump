@@ -4800,13 +4800,7 @@
     "mpr_org_id": "",
     "gnd_url": "",
     "wikidata_url": "",
-    "works": [
-      {
-        "id": 416,
-        "value": "Test book (TO BE DELETED)",
-        "order": "321.00000000000000000000"
-      }
-    ]
+    "works": []
   },
   "697": {
     "id": 697,
@@ -6509,6 +6503,19 @@
     "source": "",
     "krp_org_id": "krp_org_id__1021",
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__1021\"></rs>",
+    "mpr_org_id": "",
+    "gnd_url": "",
+    "wikidata_url": "",
+    "works": []
+  },
+  "1022": {
+    "id": 1022,
+    "order": "523.00000000000000000000",
+    "label": "Militärtöchtererziehungsinstitut",
+    "note": "",
+    "source": "",
+    "krp_org_id": "krp_org_id__1022",
+    "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__1022\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
     "wikidata_url": "",

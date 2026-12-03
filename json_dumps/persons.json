@@ -245,13 +245,7 @@
     "place_of_birth": [],
     "place_of_death": [],
     "mpr_person_id": "0",
-    "works": [
-      {
-        "id": 416,
-        "value": "Test book (TO BE DELETED)",
-        "order": "321.00000000000000000000"
-      }
-    ],
+    "works": [],
     "works - contributor": [],
     "works - editor": []
   },
