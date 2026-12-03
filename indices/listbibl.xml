@@ -975,18 +975,19 @@
           <title>Gesetz vom 21. März 1919, wirksam für das Land Kärnten, betreffend die Wahlordnung für den verfassunggebenden Landtag, Wahlkreis und Wahlkörper</title>
         </bibl>
         <bibl xml:id="krp_work_id__416" type="book">
-          <title level="m">Test book (TO BE DELETED)</title>
-          <title level="s">Some series</title>
-          <biblScope unit="volume">XV</biblScope>
-          <publisher ref="#krp_org_id__696">Salzburger Zeitung</publisher>
-          <date type="published" when-iso="1920"/>
-          <author ref="#krp_person_id__7">
+          <author ref="#krp_person_id__7" n="1">
             <persName>
               <forename>Wilhelm</forename>
               <surname>Ellenbogen</surname>
             </persName>
           </author>
+          <title level="m">Test book (TO BE DELETED)</title>
+          <title level="s">Some series</title>
+          <biblScope unit="volume">XV</biblScope>
+          <publisher ref="#krp_org_id__696">Salzburger Zeitung</publisher>
+          <date type="published" when-iso="1920"/>
           <idno type="ISBN">1234567891234</idno>
+          <idno type="URL" subtype="MPR">https://mpr.acdh.oeaw.ac.at/entity/16463/</idno>
         </bibl>
         <bibl xml:id="krp_work_id__417">
           <title>Vollzugsanweisung der Staatsämter für Finanzen, für Handel und Gewerbe, Industrie und Bauten und für Land- und Forstwirtschaft, betreffend Abänderung der Zölle für verschiedene Waren</title>
@@ -1124,131 +1125,137 @@
           <title>Kaiserliche Ermächtigung vom 28. Juni 1918 (Mehrbezüge Hochschulprofessoren)</title>
         </bibl>
         <bibl xml:id="krp_work_id__462" type="book">
-          <title level="m">Zwischen Alliierten und Bolschewiken. Arbeiterräte in Österreich 1918 bis 1923</title>
-          <publisher ref="#krp_org_id__1017">Europa Verlag</publisher>
-          <date type="published" when-iso="1969"/>
-          <author ref="#krp_person_id__1256">
+          <author ref="#krp_person_id__1256" n="1">
             <persName>
               <forename>Rolf</forename>
               <surname>Reventlow</surname>
             </persName>
           </author>
+          <title level="m">Zwischen Alliierten und Bolschewiken. Arbeiterräte in Österreich 1918 bis 1923</title>
+          <publisher ref="#krp_org_id__1017">Europa Verlag</publisher>
+          <date type="published" when-iso="1969"/>
+          <ref target="https://permalink.obvsg.at/AC00931037"/>
           <date type="accessed" when-iso="2026-12-02"/>
         </bibl>
         <bibl xml:id="krp_work_id__463" type="article_in_collection">
-          <title level="a">Das kaiserliche Erbe. Die Republikanisierung des Vermögens des Kaiserhauses und des Hofes 1918-1921</title>
-          <title level="m">Das Erbe der Habsburgermonarchie in den Nachfolgestaaten</title>
-          <title level="s">Die Habsburgermonarchie 1848-1918</title>
-          <publisher ref="#krp_org_id__976">Verlag der ÖAW</publisher>
-          <date type="published" when-iso="2025"/>
-          <author ref="#krp_person_id__1253">
+          <author ref="#krp_person_id__1253" n="1">
             <persName>
               <forename>Ilsebill</forename>
               <surname>Barta</surname>
             </persName>
           </author>
-          <author ref="#krp_person_id__1257">
+          <author ref="#krp_person_id__1257" n="2">
             <persName>
               <forename>Martin</forename>
               <surname>Mutschlechner</surname>
             </persName>
           </author>
-          <editor ref="#krp_person_id__1252">
+          <title level="a">Das kaiserliche Erbe. Die Republikanisierung des Vermögens des Kaiserhauses und des Hofes 1918-1921</title>
+          <editor ref="#krp_person_id__1252" n="1">
             <persName>
               <forename>Ulrike</forename>
               <surname>Harmat</surname>
             </persName>
           </editor>
-          <biblScope unit="page" from="33" to="96">33-96</biblScope>
-          <biblScope unit="volume">Sonderband</biblScope>
+          <title level="m">Das Erbe der Habsburgermonarchie in den Nachfolgestaaten</title>
+          <title level="s">Die Habsburgermonarchie 1848-1918</title>
+          <publisher ref="#krp_org_id__976">Verlag der ÖAW</publisher>
+          <date type="published" when-iso="2025"/>
           <idno type="ISBN">9783700194323</idno>
+          <biblScope unit="volume">Sonderband</biblScope>
+          <biblScope unit="page" from="33" to="96">33-96</biblScope>
+          <ref target="https://permalink.obvsg.at/AC17420429"/>
           <date type="accessed" when-iso="2026-12-02"/>
         </bibl>
         <bibl xml:id="krp_work_id__464">
           <title>Gesetz über die Arbeitslosenversicherung</title>
         </bibl>
         <bibl xml:id="krp_work_id__465" type="article_in_collection">
-          <title level="a">Die Minderheitenregelungen im Staatsvertrag von St. Germain-en-Laye 1919</title>
-          <title level="m">Zwischen Rechts- und Zeitgeschichte. Festschrift für Ilse Reiter-Zatloukal</title>
-          <publisher ref="#krp_org_id__1009">Verlag Österreich</publisher>
-          <date type="published" when-iso="2025"/>
-          <author ref="#krp_person_id__1258">
+          <author ref="#krp_person_id__1258" n="1">
             <persName>
               <forename>Gerhard</forename>
               <surname>Hafner</surname>
             </persName>
           </author>
-          <editor ref="#krp_person_id__1259">
+          <title level="a">Die Minderheitenregelungen im Staatsvertrag von St. Germain-en-Laye 1919</title>
+          <editor ref="#krp_person_id__1259" n="1">
             <persName>
               <forename>Gerhard</forename>
               <surname>Kohl</surname>
             </persName>
           </editor>
-          <editor ref="#krp_person_id__1260">
+          <editor ref="#krp_person_id__1260" n="2">
             <persName>
               <forename>Thomas</forename>
               <surname>Olechowski</surname>
             </persName>
           </editor>
-          <editor ref="#krp_person_id__1261">
+          <editor ref="#krp_person_id__1261" n="3">
             <persName>
               <forename>Oliver</forename>
               <surname>Rathkolb</surname>
             </persName>
           </editor>
-          <editor ref="#krp_person_id__1262">
+          <editor ref="#krp_person_id__1262" n="4">
             <persName>
               <forename>Marija</forename>
               <surname>Wakounig</surname>
             </persName>
           </editor>
-          <biblScope unit="page" from="117" to="146">117-146</biblScope>
+          <title level="m">Zwischen Rechts- und Zeitgeschichte. Festschrift für Ilse Reiter-Zatloukal</title>
+          <publisher ref="#krp_org_id__1009">Verlag Österreich</publisher>
+          <date type="published" when-iso="2025"/>
           <idno type="ISBN">9783704696915</idno>
+          <biblScope unit="page" from="117" to="146">117-146</biblScope>
+          <ref target="https://permalink.obvsg.at/AC17671199"/>
           <date type="accessed" when-iso="2026-12-02"/>
         </bibl>
         <bibl xml:id="krp_work_id__466" type="article_in_journal">
-          <title level="a">Der Vertrag von St. Germain und die österreichische Bundesverfassung</title>
-          <title level="j">Beiträge zur Rechtsgeschichte Österreichs</title>
-          <publisher ref="#krp_org_id__976">Verlag der ÖAW</publisher>
-          <date type="published" when-iso="2019"/>
-          <author ref="#krp_person_id__1260">
+          <author ref="#krp_person_id__1260" n="1">
             <persName>
               <forename>Thomas</forename>
               <surname>Olechowski</surname>
             </persName>
           </author>
-          <biblScope unit="page" from="374" to="383">374-383</biblScope>
+          <title level="a">Der Vertrag von St. Germain und die österreichische Bundesverfassung</title>
+          <title level="j">Beiträge zur Rechtsgeschichte Österreichs</title>
+          <publisher ref="#krp_org_id__976">Verlag der ÖAW</publisher>
+          <date type="published" when-iso="2019"/>
+          <idno type="ISSN">2221-8890</idno>
           <biblScope unit="volume">9. Jahrgang</biblScope>
           <biblScope unit="issue">Heft 2</biblScope>
-          <idno type="ISSN">2221-8890</idno>
+          <biblScope unit="page" from="374" to="383">374-383</biblScope>
+          <ref target="https://permalink.obvsg.at/AC15554964"/>
           <date type="accessed" when-iso="2026-12-02"/>
         </bibl>
         <bibl xml:id="krp_work_id__467" type="doctoral_thesis">
-          <title level="m">Der sozio-ökonomische Wandel der österreichischen Staatsangestellten 1914 - 1924</title>
-          <publisher ref="#krp_org_id__250">Universität Wien</publisher>
-          <date type="published" when-iso="1991"/>
-          <author ref="#krp_person_id__1264">
+          <author ref="#krp_person_id__1264" n="1">
             <persName>
               <forename>Herta</forename>
               <surname>Hafner</surname>
             </persName>
           </author>
+          <title level="m">Der sozio-ökonomische Wandel der österreichischen Staatsangestellten 1914 - 1924</title>
+          <publisher ref="#krp_org_id__250">Universität Wien</publisher>
+          <date type="published" when-iso="1991"/>
+          <ref target="https://permalink.obvsg.at/AC00240323"/>
           <date type="accessed" when-iso="2026-12-02"/>
         </bibl>
         <bibl xml:id="krp_work_id__468" type="encyclopedia_entry">
-          <title level="a">Republik-Denkmal</title>
-          <title level="m">Österreich Lexikon</title>
-          <publisher ref="#krp_org_id__1019">Verlagsgemeinschaft Österreich Lexikon</publisher>
-          <date type="published" when-iso="2004"/>
-          <author ref="#krp_person_id__1265">
+          <author ref="#krp_person_id__1265" n="1">
             <persName>
               <forename>Ernst</forename>
               <surname>Bruckmüller</surname>
             </persName>
           </author>
-          <biblScope unit="page" from="39" to="39">39</biblScope>
-          <biblScope unit="volume">Band III R-Z</biblScope>
+          <title level="a">Republik-Denkmal</title>
+          <title level="m">Österreich Lexikon</title>
+          <publisher ref="#krp_org_id__1019">Verlagsgemeinschaft Österreich Lexikon</publisher>
+          <date type="published" when-iso="2004"/>
           <idno type="ISBN">3854983859</idno>
+          <biblScope unit="volume">Band III R-Z</biblScope>
+          <biblScope unit="page" from="39" to="39">39</biblScope>
+          <ref target="https://permalink.obvsg.at/AC04256371"/>
           <date type="accessed" when-iso="2026-12-02"/>
         </bibl>
         <bibl xml:id="krp_work_id__469">
