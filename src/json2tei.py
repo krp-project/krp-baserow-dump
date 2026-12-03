@@ -302,3 +302,167 @@ root.addprevious(pi)
 tree = etree.ElementTree(root)
 
 tree.write(output_path, encoding="utf-8", xml_declaration=True, pretty_print=True)
+
+# listBibl
+
+input_path = os.path.join(INPUT_DIR, "works.json")
+
+with open(input_path, "r", encoding="utf-8") as json_file:
+    data = json.load(json_file)
+
+works = data.values()
+
+root = build_root("Werksregister zum Projekt „Die Protokolle des österreichischen Kabinettsrates 1919–1920“")
+
+tei_text = etree.SubElement(root, f"{{{TEI_NS}}}text")
+
+tei_body = etree.SubElement(tei_text, f"{{{TEI_NS}}}body")
+
+tei_listbibl = etree.SubElement(tei_body, f"{{{TEI_NS}}}listBibl")
+
+for work in works:
+
+    tei_bibl = etree.SubElement(tei_listbibl, f"{{{TEI_NS}}}bibl",
+                                attrib={f"{{{XML_NS}}}id": work["krp_work_id"]})
+
+    if work["author"]:
+        for author in work["author"]:
+            tei_author = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}author")
+            tei_author.set("ref", f"#krp_person_id__{author["id"]}")
+            tei_author.set("n", str(work["author"].index(author) + 1))
+
+            tei_author_persname = etree.SubElement(tei_author, f"{{{TEI_NS}}}persName")
+
+            m = re.match(r"^([\w\s\(\)\[\]-]+),\s([\w-]+).*$", author["value"])
+
+            if m:
+                if m.group(2) not in ["Dr", "Ing", "Mag", "Prof"]:
+                    tei_author_forename = etree.SubElement(tei_author_persname, f"{{{TEI_NS}}}forename")
+                    tei_author_forename.text = m.group(2)
+
+                tei_author_surname = etree.SubElement(tei_author_persname, f"{{{TEI_NS}}}surname")
+                tei_author_surname.text = m.group(1)
+
+            else:
+                tei_author_persname.text = author["value"]
+
+    tei_title = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}title")
+    tei_title.text = work["label"]
+
+    if work["item_type"]:
+        tei_bibl.set("type", work["item_type"]["value"])
+
+        if work["item_type"]["value"] == "book" or work["item_type"]["value"] == "doctoral_thesis":
+            tei_title.set("level", "m")
+        elif work["item_type"]["value"] == "article_in_collection" or work["item_type"]["value"] == "article_in_journal" or work["item_type"]["value"] == "encyclopedia_entry":
+            tei_title.set("level", "a")
+
+    if work["editor"]:
+        for editor in work["editor"]:
+            tei_editor = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}editor")
+            tei_editor.set("ref", f"#krp_person_id__{editor["id"]}")
+            tei_editor.set("n", str(work["editor"].index(editor) + 1))
+
+            tei_editor_persname = etree.SubElement(tei_editor, f"{{{TEI_NS}}}persName")
+
+            m = re.match(r"^([\w\s\(\)\[\]-]+),\s([\w-]+).*$", editor["value"])
+
+            if m:
+                if m.group(2) not in ["Dr", "Ing", "Mag", "Prof"]:
+                    tei_editor_forename = etree.SubElement(tei_editor_persname, f"{{{TEI_NS}}}forename")
+                    tei_editor_forename.text = m.group(2)
+
+                tei_editor_surname = etree.SubElement(tei_editor_persname, f"{{{TEI_NS}}}surname")
+                tei_editor_surname.text = m.group(1)
+
+            else:
+                tei_editor_persname.text = editor["value"]
+
+    if work["publication_title"]:
+        tei_title_higher = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}title")
+        tei_title_higher.text = work["publication_title"]
+
+        if work["item_type"]["value"] == "article_in_journal":
+            tei_title_higher.set("level", "j")
+        else:
+            tei_title_higher.set("level", "m")
+
+    if work["series"]:
+        tei_title_series = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}title", level="s")
+        tei_title_series.text = work["series"]
+
+    if work["series_number"]:
+        tei_series_no = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}biblScope", unit="volume")
+        tei_series_no.text = work["series_number"]
+
+    if work["publisher"]:
+        for publisher in work["publisher"]:
+            tei_publisher = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}publisher")
+            tei_publisher.set("ref", f"#krp_org_id__{publisher["id"]}")
+            tei_publisher.text = publisher["value"]
+
+    if work["date"]:
+        tei_bibl_published = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}date", type="published")
+
+        if re.match(r"^\d{4}$", work["date"]) or re.match(r"^\d{4}-\d{2}$", work["date"]) or re.match(r"^\d{4}-\d{2}-\d{2}$", work["date"]):
+            tei_bibl_published.set("when-iso", work["date"])
+        else:
+            tei_bibl_published.text = work["date"]
+
+    if work["issn"]:
+
+        m = re.match(r"^(\d{4})(\d{4})$", work["issn"])
+        if m:
+            tei_bibl_issn = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}idno", type="ISSN")
+            tei_bibl_issn.text = f"{m.group(1)}-{m.group(2)}"
+
+    if work["isbn"]:
+        tei_bibl_isbn = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}idno", type="ISBN")
+        tei_bibl_isbn.text = work["isbn"]
+
+    if work["volume"]:
+        tei_volume = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}biblScope", unit="volume")
+        tei_volume.text = work["volume"]
+
+    if work["issue"]:
+        tei_issue = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}biblScope", unit="issue")
+        tei_issue.text = work["issue"]
+
+    if work["pages"]:
+        tei_page = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}biblScope", unit="page")
+        tei_page.text = work["pages"]
+
+        m = re.match(r"^(\d+)-(\d+)$", work["pages"])
+        m_single = re.match(r"^(\d+)$", work["pages"])
+        if m:
+            tei_page.set("from", m.group(1))
+            tei_page.set("to", m.group(2))
+        if m_single:
+            tei_page.set("from", m_single.group(1))
+            tei_page.set("to", m_single.group(1))
+
+    if work["doi"]:
+        tei_bibl_idno_doi = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}idno", type="URL", subtype="DOI")
+        tei_bibl_idno_doi.text = work["doi"]
+
+    if work["url"]:
+        tei_bibl_ref = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}ref", target=work["url"])
+
+    if (work["url"] or work["doi"]) and work["accessed"]:
+        tei_bibl_accessed = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}date", type="accessed")
+        tei_bibl_accessed.set("when-iso", work["accessed"])
+
+    if work["mpr_work_id"] and work["mpr_work_id"] != "0":
+        tei_bibl_idno_mpr = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}idno", type="URL", subtype="MPR")
+        tei_bibl_idno_mpr.text = f"https://mpr.acdh.oeaw.ac.at/entity/{work["mpr_work_id"]}/"    
+
+output_path = os.path.join(OUTPUT_DIR, "listbibl.xml")
+
+pi = etree.ProcessingInstruction("xml-model",
+                                 "href='http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng' " \
+                                 "type='application/xml' schematypens='http://relaxng.org/ns/structure/1.0'")
+root.addprevious(pi)
+
+tree = etree.ElementTree(root)
+
+tree.write(output_path, encoding="utf-8", xml_declaration=True, pretty_print=True)

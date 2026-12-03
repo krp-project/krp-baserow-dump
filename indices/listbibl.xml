@@ -1,0 +1,1540 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href='http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng' type='application/xml' schematypens='http://relaxng.org/ns/structure/1.0'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Werksregister zum Projekt „Die Protokolle des österreichischen Kabinettsrates 1919–1920“</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher key="https://d-nb.info/gnd/1001454-8">Österreichische Akademie der Wissenschaften</publisher>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Converted from Baserow data dumped as JSON to https://github.com/krp-project/krp-baserow-dump</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <listBibl>
+        <bibl xml:id="krp_work_id__1">
+          <title>Tschechoslowakische Verfassung</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__2">
+          <title>Staatsvertrag von Saint-Germain-en-Laye</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__34">
+          <title>„Arzneitaxe zu der österreichischen Pharmakopöe Ed. VIII für begünstigte Parteien“</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__35">
+          <title>österreichischen Pharmakopöe Ed. VIII für begünstigte Parteien“</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__36">
+          <title>Haager Prozessübereinkommen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__37">
+          <title>Berner Urheberschutzkonvention</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__38">
+          <title>Gesetz, womit Artikel 7 des Gesetzes vom 14. März 1919, St. G. Bl. Nr. 180, über die Staatsregierung ergänzt wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__39">
+          <title>Gesetz, betreffend die Ermächtigung der Regierung zu zoll- und handelspolitischen Verfügungen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__40">
+          <title>Vollzugsanweisung der Staatsämter für Finanzen, für Handel und Gewerbe, Industrie und Bauten und für Land- und Forstwirtschaft über die Zollbehandlung des Warenverkehrs mit Ungarn</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__41">
+          <title>Vollzugsanweisung des Staatsamtes für Justiz über die Beschränkung der Kündigung bestimmter Dienstverhältnisse</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__42">
+          <title>Kaiserliche Verordnung, betreffend Ausnahmsbestimmungen für begünstigte Bauten während der Dauer der durch den Krieg hervorgerufenen außerordentlichen Verhältnisse</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__43">
+          <title>Gemeindewahlordnung für Kärnten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__44">
+          <title>Gesetz, wirksam für das Land Steiermark, betreffend die Einhebung von städtischen Verbrauchsabgaben im Gebiete der Landeshauptstadt Graz</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__45">
+          <title>Kundmachung der Landesregierung vom 1. Oktober 1919, Z. XI b-383/8, betreffend die der Gemeinde Mitterbach im Gerichtsbezirke Lilienfeld erteilte Bewilligung zur Einhebung von 100 Prozent der direkten Steuern des Jahres 1918 übersteigenden Umlagen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__46">
+          <title>Wehrgesetz</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__47">
+          <title>Gesetz, betreffend Kreditoperationen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__48">
+          <title>Gesetz, mit welchem Zuschläge zu dem Minimaleinkommen und zu den Ruhegenüssen der katholischen Seelsorger sowie zu dem Minimaleinkommen der Dignitäre und Kanoniker bei den Metropolitan- und Kathedralkapiteln der katholischen Kirche festgestellt werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__49">
+          <title>Gesetz, betreffend die Aufhebung des Hofdekrets vom 4. Oktober 1833, J. G. S. Nr. 2633, und des Artikels V des Gesetzes vom 1. August 1895, R. G. Bl. Nr. 112</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__50">
+          <title>Gesetz vom 25. Jänner 1914, betreffend das Dienstverhältnis der Staatsbeamten und der Staatsdienerschaft (Dienstpragmatik)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__51">
+          <title>Gesetz über die Abänderung des Gesetzes über das deutschösterreichische Staatsbürgerrecht und über die zeitweise Unzulässigkeit von Aufnahmen in den Heimatverband</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__52">
+          <title>Vollzugsanweisung des Deutschösterreichischen Staatsamtes für soziale Fürsorge, betreffend die Unterstützung der arbeitslosen Arbeiter</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__53">
+          <title>Vollzugsanweisung des Deutschösterreichischen Staatsamtes für soziale Fürsorge, betreffend die Unterstützung der arbeitslosen Angestellten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__54">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung, betreffend die Unterstützung der arbeitslosen Arbeiter und Angestellten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__55">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung, betreffend die Unterstützung der arbeitslosen Arbeiter und Angestellten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__56">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung über einen außerordentlichen Zuschuß zur Unterstützung arbeitsloser Arbeiter und Angestellten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__57">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung über die Form der Nachweisung bei Geltendmachung des Anspruches auf die Arbeitslosenunterstützung (I. Durchführungsverordnung zum Arbeitslosenversicherungsgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__58">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung über die Sprengel und Standorte der Industriellen Bezirkskommissionen (II. Durchführungsverordnung zum Arbeitslosenversicherungsgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__59">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung über Begünstigungen bei der Gewährung der Arbeitslosenunterstützung (III. Durchführungsverordnung zum Arbeitslosenversicherungsgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__60">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung über das Ausmaß der Unterstützung (IV. Durchführungsverordnung zum Arbeitslosenversicherungsgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__61">
+          <title>Vollzugsanweisung des Statsamtes für soziale Verwaltung über die Ausschließung jener Arbeitslosen aus der Arbeitslosenunterstützung, deren Lebensunterhalt nicht gefährdet ist (V. Durchführungsverordnung zum Arbeitslosenversicherungsgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__62">
+          <title>Gesetz vom 11. März 1920, betreffend die provisorische Regelung der Dienst- und Ruhebezüge der niederösterreichischen Gemeindeärzte und deren Hinterbliebenen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__63">
+          <title>Kundmachung des k.k. Statthalters vom 19. März 1910, Z. Xb-44/3, mit welcher die Neueinteilung des Erzherzogtums Österreich unter der Enns in staatliche Fortstinspektions- und Forstaufsichtsbezirke, beziehungsweise die Dislokation des forsttechnischen Personals der politischen Verwaltung in Niederösterreich verlautbart wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__64">
+          <title>Gesetz vom 11. März 1920, betreffend die Einhebung einer Beerdigungsgebühr in der Gemeinde Krems an der Donau</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__65">
+          <title>Gesetz vom 11. März 1920, betreffend die Einhebung einer Beerdigungsgebühr in der Gemeinde Gloggnitz</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__66">
+          <title>Gesetz vom 11. März 1920, betreffend die Einhebung einer Beerdigungsgebühr in der Gemeinde Laa an der Thaya</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__67">
+          <title>Gesetz vom 11. März 1920, betreffend die Einhebung einer Beerdigungsgebühr in der Gemeinde Stockerau</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__68">
+          <title>Gesetz vom 11. März 1920, betreffend die Einhebung einer Beerdigungsgebühr in der Gemeinde Waidhofen an der Thaya</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__69">
+          <title>Gesetz vom 11. März 1920, betreffend die Einhebung einer Beerdigungsgebühr in der Gemeinde Himberg</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__70">
+          <title>Gesetz vom 11. März 1920, betreffend die Einhebung einer Beerdigungsgebühr in der Gemeinde Melk</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__71">
+          <title>Gesetz vom 11. März 1920, betreffend die Einhebung einer Beerdigungsgebühr in der Gemeinde Ybbs an der Donau</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__72">
+          <title>Notenwechsel zwischen der Republik Österreich und dem Fürstentum Liechtenstein, betreffend die Regelung der Handels- und Verkehrsbeziehungen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__73">
+          <title>Gesetz über die Neufestsetzung der staatlichen Salzverschleißpreise und der bei der Einfuhr von Salz zu entrichtenden Lizenzgebühr</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__74">
+          <title>Gesetz zur Regelung der dienstlichen Stellung und der Bezüge der Landesschulinspektoren</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__75">
+          <title>Gesetz, betreffend die Enteignung und weitere Inanspruchnahme von Liegenschaften aus Anlaß der Sachabrüstung (Sachabrüstungs-Enteignungsgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__76">
+          <title>Gesetz, betreffend die Fortführung der Donauregulierungsarbeiten in Österreich unter der Enns</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__77">
+          <title>Gesetz über die Parteienvertretung durch Frauen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__78">
+          <title>Kaiserliches Patent, womit eine Gewerbe-Ordnung für den ganzen Umfang des Reiches, mit Ausnahme des venetianischen Verwaltungsgebietes und der Militärgränze, erlassen, und vom 1. Mai 1860 angefangen in Wirksamkeit gesetzt wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__79">
+          <title>Gesetz, wirksam für die Königreiche Böhmen, Dalmatien, Galizien und Lodomerien mit den Herzogthümern Auschwitz und Zator und dem Großherzogthume Krakau, für die Erzherzogthümer Oesterreich unter und ob der Enns, für die Herzogthümer Ober- und Nieder-Schlesien, Steiermark, Kärnthen und Krain, Salzburg und Bukowina, für die Markgrafschaft Mähren, für die gefürstete Grafschaft Tirol und das Land Vorarlberg, für die gefürstete Grafschaft Görz und Gradiska, für die Markgrafschaft Istrien und die Stadt Triest mit ihrem Gebiete, womit die grundsätzlichen Bestimmungen zur Regelung des Gemeindewesens vorgezeichnet werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__80">
+          <title>Vollzugsanweisung der Staatsregierung über die Regelung des Reise- und Sommerverkehres</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__81">
+          <title>Vollzugsanweisung der Staatsregierung, mit welcher die Vollzugsanweisung vom 29. April 1919, St. G. Bl. Nr. 252, ergänzt wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__82">
+          <title>Gesetz, enthaltend die im Reichsgesetze in Betreff der Regelung der polizeilichen Abschaffung und des Schubwesens vom 27. Juli 1871, RGBl. Nr. 88, der Landesgesetzgebung vorbehaltenen Bestimmungen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__83">
+          <title>Gesetz vom 26. Februar 1920, betreffend die Festsetzung der Schubgebühren im Lande Kärnten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__84">
+          <title>Gesetz über die Entrichtung einer Abgabe von Spielen in öffentlichen Lokalen zur Fürsorge für Kriegsbeschädigte, Kriegerwitwen und Kriegerwaisen (Spielabgabengesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__85">
+          <title>Gesetz über die Volksvertretung</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__86">
+          <title>Vollzugsanweisung der Staatsregierung zur Durchführung der die Ruhe-(Versorgungs)genüsse der Zivilstaatsangestellten und ihrer Hinterbliebenen und die Teuerungsmaßnahmen für diese Personen betreffenden Bestimmungen des Gesetzes vom 18. März 1920, St. G. Bl. Nr. 132 (Pensionistengesetz), I., II. und VII. Hauptstück</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__87">
+          <title>Vollzugsanweisung der Staatsregierung, betreffend die Durchführung des Gesetzes vom 18. März 1920, St. G. Bl. Nr. 131 (Hinterbliebenenversorgungsnovelle)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__88">
+          <title>Gesetz über die Regelung von Ruhe(Versorgungs)genüssen der Staatsangestellten und ihrer Hinterbliebenen sowie der katholischen Seelsorger, ferner über Teuerungsmaßnahmen für Pensionisten (Pensionistengesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__89">
+          <title>Gesetz vom 9. März 1920, wirksam für Niederösterreich, betreffend die Regulierung des Moosbaches in den Katastralgemeinden Diesendorf und Asperhofen (Ortsgemeinde Asperhofen)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__90">
+          <title>Kundmachung der niederösterreichischen Landesregierung vom 3. Oktober 1920, Z. X-1277/18, mit welcher das von der Gemeinde Gerersdorf mit dem niederösterreichischen Landesrate und der Staatsverwaltung abgeschlossene Übereinkommen, betreffend die Regulierung des Pielachflusses in den Katastralgemeinden Loipersdorf und Völlerndorf, verlautbart wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__91">
+          <title>Gesetz vom 21. März 1919, wirksam für das Land Kärnten, betreffend die Einberufung des verfassungsgebenden Landtages</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__92">
+          <title>Londoner Vertrag</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__93">
+          <title>Gesetz über die Gebühren der österreichischen Wehrmacht (Heeresgebührengesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__94">
+          <title>Gesetz über die Errichtung und Unterbringung von Volkspflegestätten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__95">
+          <title>Vollzugsanweisung des Staatsamtes für Inneres und Unterricht im Einvernehmen mit den Staatsämtern für soziale Verwaltung, für Finanzen, für Justiz, für Land- und Forstwirtschaft sowie für Handel und Gewerbe, Industrie und Bauten, betreffend den Schutz der Kunst- und Kulturdenkmale, sowie der wissenschaftlichen Sammlungen bei der Inanspruchnahme von Gebäuden für Volkspflegestätten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__96">
+          <title>Gesetz, wirksam für das Land Steiermark, betreffend das Diensteinkommen der Volks- und Bürgerschullehrerschaft, ihre Versetzung in den Ruhestand und die Versorgung ihrer Hinterbliebenen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__97">
+          <title>Gesetz vom 26. Februar 1920, womit § 19, Punkt 2 des Gesetzes vom 4. Juli 1919, LGBl. Nr. 115, betreffend das Diensteinkommen der Volks- und Bürgerschullehrerschaft , ihre Versetzung in den Ruhestand und die Versorgung ihrer Hinterbliebenen, abgeändert wird.</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__98">
+          <title>Gesetz zur Regelung der Errichtung, der Erhaltung und des Besuches der öffentlichen Volksschulen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__99">
+          <title>Gesetz, wirksam für das Land Salzburg, betreffend die Verbauung der Hinterseeralm in Wiestal</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__100">
+          <title>Kaiserliche Verordnung, betreffend Vergeltungsmaßregeln auf rechtlichem und wirtschaftlichem Gebiete anläßlich der kriegerischen Ereignisse</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__101">
+          <title>Beschluss des Niederösterreichischen Landtages vom 4. Dezember 1919, durch welche 58. Bezirksstraßenausschüssen die Einhebung vom 30 % der Gesamtsumme der direkten Steuern ihres Bezirkes übersteigenden Bezirksstraßenumlagen für das Jahr 1919</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__102">
+          <title>Beschluss des Niederösterreichischen Landtages vom 17. Dezember 1919, durch welche 8. Bezirksstraßenausschüssen die Einhebung vom 30 % der Gesamtsumme der direkten Steuern ihres Bezirkes übersteigenden Bezirksstraßenumlagen für das Jahr 1919</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__103">
+          <title>Gesetz, betreffend die Übernahme der Staatsgewalt in den Ländern</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__104">
+          <title>Gesetz über die Errichtung von Einigungsämtern für Streitigkeiten aus bestimmten Lieferungsverträgen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__105">
+          <title>Gesetz, wodurch Bestimmungen zur Regelung der äußeren Rechtsverhältnisse der katholischen Kirche erlassen werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__106">
+          <title>Verordnung des Ministeriums für Cultus und Unterricht und, bezüglich der Militärgränze, des Armee-Ober-Commando, wirksam für den ganzen Umfang des Reiches, mit Ausnahme des lombardisch-venetianischen Königreiches, betreffend die Veräußerung und Belastung des Vermögens katholischer Kirchen, Pfründen und geistlicher Institute</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__107">
+          <title>Vollzugsanweisung der Staatsregierung, betreffend Zuständigkeit des Staatsamtes für Verkehrswesen für alle Kraftfahrangelegenheiten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__108">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung über die Erhaltung des Arbeiterstandes in gewerblichen Betrieben</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__109">
+          <title>Gesetz, betreffend die Landesverweisung und die Übernahme des Vermögens des Hauses Habsburg-Lothringen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__110">
+          <title>Gesetz, betreffend die Landesverweisung und die Übernahme des Vermögens des Hauses Habsburg-Lothringen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__111">
+          <title>Kaiserliches Patent, wirksam für alle Kronländer, mit Ausnahme der Militärgränze, wodurch ein neues Gesetz über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen eingeführt wird, welches im lombardisch-venetianischen Königreiche, in der serbischen Wojwodschaft und dem Temeser Banate am 1. November 1854, und in jedem der übrigen Kronländer mit dem Tage in Geltung zu treten hat, an welchem daselbst die Wirksamkeit der neuen Gerichts-Organisation beginnen wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__112">
+          <title>Gesetz über den Kriegsgeschädigtenfonds</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__113">
+          <title>Gesetz, betreffend die teilweise Änderung des Dienstverhältnisses der Kanzleioffizianten und Kanzleioffiziantinnen, der Kanzleigehilfen und Kanzleigehilfinnen, ständigen Aushilfsdiener und Landpostdiener</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__114">
+          <title>Gesetz, womit einige Bestimmungen der Gesetze vom 18. Dezember 1919, St. G. Bl. Nr. 570, 571 und 572, abgeändert und ergänzt werden (Nachtrag zum Besoldungsübergangsgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__115">
+          <title>Vollzugsanweisung der Staatsregierung zur Durchführung des Gesetzes vom 22. März 1920, St. G. Bl. Nr. 134 (Nachtrag zum Besoldungsübergangsgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__116">
+          <title>Gesetz, betreffend die Neuordnung der Agrarbehörden sowie die Kosten des Agrarverfahrens und das von Amts wegen einzuleitende Zusammenlegungsverfahren</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__117">
+          <title>Gesetz, betreffend Zuschüsse zu den Provisionen der Bergwerksbruderladen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__118">
+          <title>Gesetz, betreffend Teuerungszulagen zu Unfallsrenten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__119">
+          <title>Gesetz über die Gewährung von erhöhten Teuerungszulagen zu den auf Grund des Gesetzes vom 25. April 1919, St. G. Bl. Nr. 245 (Invalidenentschädigungsgesetz), gebührenden Renten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__120">
+          <title>Gesetz zur vorläufigen Regelung der Besoldung der Zivilstaatsbeamten, Unterbeamten und Diener und der Volksbeauftragten. (Besoldungsübergangsgesetz.)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__121">
+          <title>Gesetz, betreffend die Neuregelung des Dienstverhältnisses und der Dienstbezüge der Gendarmie (Gendarmeriedienstgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__122">
+          <title>Gesetz, betreffend die Schaumweinsteuer</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__123">
+          <title>Vollzugsanweisung der Staatsregierung über den Wortlant des Effektenumsatzsteuergesetzes</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__124">
+          <title>Gesetz, betreffend die Änderung einiger Vorschriften über Stempel- und unmittelbare Gebühren sowie über den Spielkartenstempel</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__125">
+          <title>Gesetz, womit einige Bestimmungen des Strafgesetzes abgeändert werden (Strafgesetznovelle vom Jahre 1920)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__126">
+          <title>Kundmachung der Landesregierung vom 1. Mai 1919, Z. 8211, betreffend die Weitereinhebung der Wertzuwachsabgabe in Kärnten im Jahre 1919</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__127">
+          <title>Gesetz vom 11. März 1920, betreffend die Weitereinhebung der Wertzuwachsabgabe im Jahre 1920</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__128">
+          <title>Gesetz, betreffend die Gewährung von Befreiungen von den Stempel- und unmittelbaren Gebühren auf dem Gebiete der Landeskultur</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__129">
+          <title>Kaiserliches Patent, wirksam für Oesterreich ob und unter der Enns, Böhmen, Mähren, Schlesien, Salizien und Lodomerien, Krakau, Steiermark, Kärnthen, Krain, Salzburg, Bukowina, Tirol mit Vorarlberg, Istrien, Görz und Gradiska, und die Stadt Triest mit ihrem Gebiete, wodurch die Bestimmungen über die Regulirung und Ablösung der Holz-, Weide- und Forstprodukten-Bezugsrechte, dann einiger Servituts- und gemeinschaftlichen Besitz- und Benützungsrechte festgesetzt werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__130">
+          <title>Gesetz, wirksam für das Land Salzburg. Ergänzungsregulierung, Ablösung und Sicherung der in Durchführung des kaiserlichen Patentes vom 5. Juli 1853, RGBl. Vergleich regulierten Holz- und Forstproduzentenbezugs- und Weiderechte</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__131">
+          <title>Verordnung der Landesregierung in Salzburg vom 22. Dezember 1919, Zl. 29.179, zum Landesgesetze vom 11. April 1919, LG. u. VBl. Nr. 47, betreffend die Ergänzungsregulierung, Ablösung und Sicherung der in Durchführung des kaiserlichen Patentes vom 5. Juli 1853, RGBl. Nr. 130, durch Erkenntnis oder Vergleich regulierten Holz- und Forstproduktenbezugs- und Weiderechte und zum Landesgesetze vom 2. Mai 1919, LG. u. VBl. Nr. 57, betreffend die Zuständigkeit der Agrarbehörden zur Behandlung der nach dem genannten Patente der Ablösung oder Regulierung unterliegenden Rechte.</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__132">
+          <title>Vollzugsanweisung des Deutschösterreichischen Staatsrates, betreffend die Anforderung von Wohnungen durch die Gemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__133">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung, womit die Vollzugsanweisung vom 13. November 1918, St. G. Bl. Nr. 22, betreffend die Anforderung von Wohnungen durch die Gemeinden, ergänzt wird (Ersatzanforderung)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__134">
+          <title>Vollzugsanweisung des Staatsamtes für Verkehrswesen, womit die in der Postordnung und in den §§ 5 und 6 der Posttaxordnung festgesetzten Postgebühren abgeändert werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__135">
+          <title>Gesetz vom 28. April 1920 betreffend die Ermächtigung der Gemeinde Wien zu einer Kreditoperation</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__136">
+          <title>Vollzugsanweisung der Staatsregierung, womit Ausnahmen von dem im § 2 des Gesetzes vom 17. Oktober 1919, St. G. Bl. Nr. 481, ausgesprochenen Verbote weiterer Aufnahmen in den Heimatverband österreichischer Gemeinden zugelassen werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__137">
+          <title>Gesetz über die Erhöhung der in den §§ 16 und 17 des Gesetzes vom 5. März 1919, St. G. Bl. Nr. 162, festgesetzten Entschädigung und der im § 2 des Gesetzes vom 28. November 1919, St. G. Bl. Nr. 543, festgesetzten Teuerungszulagen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__138">
+          <title>Vollzugsanweisung der Staatsregierung, betreffend die Verwaltung der ehemals hofärarischen Theater</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__139">
+          <title>Vollzugsanweisung des Staatsamtes für Handel und Gewerbe, Industrie und Bauten, betreffend die Regelung des Verbrauches von Zeitungsdruckpapier</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__140">
+          <title>Gesetz vom 10. März 1920, betreffend die Ablösung, Regelung und Neuregelung der Wald-, Weide- und Felddienstbarkeiten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__141">
+          <title>Kompensationsvertrag mit Jugoslawien 1919</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__142">
+          <title>Gesetz vom 9. März 1920, womit einige Bestimmungen des Gesetzes vom 30. Oktober 1919, LG. u. VBl. Nr. 434, betreffend die Regelung der Rechtsverhältnisse des Lehrstandes an den öffentlichen Volks- und Bürgerschulen des Landes Niederösterreich mit Ausschluss des Schulbezirkes Wien, abgeändert werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__143">
+          <title>Gesetz zur vorläufigen Regelung der Versorgungsgenüsse der Witwen und Waisen der Zivilstaatsbeamten, Staatslehrpersonen, Unterbeamten und Diener, dann der Personen des militärischen Berufsstandes, auf welche die Gesetze vom 18. Dezember 1919, St. G. Bl. Nr. 570, 571 und 572, und vom 20. Dezember 1919, St. G. Bl. Nr. 603, Anwendung finden (Hinterbliebenenversorgungsnovelle)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__144">
+          <title>Gesetz vom 30. Oktober 1919, womit Bestimmungen des Gesetzes vom 31. Juli 1917, LGBl. Nr. 158, betreffend die Regelung der Rechtsverhältnisse des Lehrstandes an den öffentlichen Volksschulen sowie Bestimmungen des Gesetzes vom 9. Julin 1892, LGBl. Nr. 46, betreffend die Regelung der Personal- und Dienstverhältnisse der der bewaffneten Macht angehörigen Lehrpersonen an öffentlichen Volksschulen für das Land Niederösterreich mit Abschluss des Schulbezirkes Wien, abgeändert werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__145">
+          <title>Vollzugsanweisung der Staatsregierung, womit einige Bestimmungen der Vollzugsanweisung der Staatsregierung vom 9. Jänner 1920, St. G. Bl. Nr. 22, zur vorläufigen Regelung der Entlohnung des Kanzleihilfspersonals und der Aushilfsdiener bei den staatlichen Behörden, Ämtern und Anstalten abgeändert und ergänzt werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__146">
+          <title>Gesetz über die Änderung des Dienstverhältnisses der Diener (Unterbeamten) des Justizressorts als Vollstreckungsorgane</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__147">
+          <title>Kundmachung der steiermärkischen Landesversammlung von Steiermark vom 28. April 1919 über die Teilung der Gemeinde St. Josef bei Stainz in die selbständigen Gemeinden Oisnitz und St. Josef bei Stainz</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__148">
+          <title>Vollzugsanweisung des Staatsamtes für Heereswesen im Einvernehmen mit dem Staatsamte für Finanzen und dem Staatsamte für Inneres und Unterricht, betreffend die Beteilung der aus der Kriegsgefangenschaft oder Zivilinternierung heimkehrenden mittellosen Deutschösterreicher mit Zivilkleidern aus Staatsmitteln. (Heimkehrerbekleidungsvorschrift.)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__149">
+          <title>Gesetz, mit welchem vorläufige Erhöhungen des Minimaleinkommens und der Ruhegenüsse der katholischen Seelsorger sowie des Minimaleinkommens der Dignitäre und Kanoniker bei den Metropolitan- und Kathedralkapiteln der katholischen Kirche festgestellt werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__150">
+          <title>Kaiserliches Patent, womit die Angelegenheiten der evangelischen Kirche augsburgischen und helvetischen Bekenntnisses, insbesondere die staatsrechtlichen Beziehungen derselben in dem Erzherzogthume Oesterreich ob und unter der Enns, dem Herzogthume Salzburg, dem Herzogthume Steiermark, den Herzogthümern Kärnthen und Krain, der gefürsteten Grafschaft Görz und Gradisca, der Markgrafschaft Istrien und der Stadt Triest mit ihrem Gebiete, in der gefürsteten Grafschaft Tirol und Vorarlberg, dem Königreiche Böhmen, der Markgrafschaft Mähren, dem Herzogthume Ober- und Nieder-Schlesien, den Königreichen Galizien und Lodomerien mit den Herzogthümern Auschwitz und Zator, dem Großherzogthume Krakau und dem Herzogthume Bukowina geregelt werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__151">
+          <title>Gesetz über die Mitwirkung der Nationalversammlung an der Regelung von Eisenbahntarifen, Post-, Telegraphen- und Telephongebühren und Preisen der Monopolgegenstände sowie von Bezügen der in staatlichen Betrieben Beschäftigten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__152">
+          <title>Vollzugsanweisung des Staatsamtes für Kriegs- und Übergangswirtschaft, betreffend die Regelung des Verbrauches von Zeitungsdruckpapier</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__153">
+          <title>Gesetz über die Regelung des Verkehres mit Getreide und Mahlprodukten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__154">
+          <title>Gesetz, mit welchem die Regierung ermächtigt wird, aus Anlaß der durch den Kriegszustand verursachten außerordentlichen Verhältnisse die notwendigen Verfügungen auf wirtschaftlichem Gebiete zu treffen (Kriegswirtschaftlichen Ermächtigungsgesetzes)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__155">
+          <title>Gesetz, betreffend Änderungen des Verfahrens in bürgerlichen Rechtsangelegenheiten (Zweite Gerichtsentlastungsnovelle)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__156">
+          <title>Gesetz, betreffend die Errichtung von Betriebsräten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__157">
+          <title>Gesetz, betreffend die Stellung und die Bezüge der Professoren an den staatlichen Hochschulen und gleichgehaltenen staatlichen Unterrichtsanstalten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__158">
+          <title>Gesetz zur vorläufigen Regelung der Besoldung der Lehrerschaft an staatlichen mittleren und niederen Unterrichtsanstalten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__159">
+          <title>Gesetz, womit einige Bestimmungen der Gesetze vom 18. Dezember 1919, St. G. Bl. Nr. 570, 571 und 572, und des Gesetzes vom 22. März 1920, St. G. Bl. Nr. 134, abgeändert und ergänzt werden (zweiter Nachtrag zum Besoldungsübergangsgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__160">
+          <title>Gesetz über die Verwendbarkeit der von der Gemeinde Wien auf Grund des mit dem niederösterreichischen Landesgesetze vom 28. April 1920, L. G. Bl. Nr. 235, bewilligten Anlehens auszugebenden Schatzscheine zur fruchtbringenden Anlegung von Stiftungs-, Pupillar- und ähnlichen Kapitalien</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__161">
+          <title>Finanzgesetz für das Verwaltungsjahr 1919/20 (1. Juli 1919 bis 30. Juni 1920)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__162">
+          <title>Gesetz über Maßnahmen für die Behandlung ehemals österreichischer Zivilstaats(Staatsbahn)angestellter aus Anlaß ihrer Übernahme in den Dienst der Republik Österreich</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__163">
+          <title>Kundmachung des Handelsministers und des Eisenbahnministers, betreffend die Errichtung eines Eisenbahnministeriums und die Erlassung eines neuen Organisationsstatutes für die staatliche Eisenbahnverwaltung in den im Reichsrathe vertretenen Königreichen und Ländern</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__164">
+          <title>Verordnung des Gesamtministeriums, betreffend die Vergebung staatlicher Lieferungen und Arbeiten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__165">
+          <title>Gesetz vom 29. April 1920, betreffend Änderungen des Gemeindestatuts und der Gemeindewahlordnung für die Stadt Wien</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__166">
+          <title>Gesetz vom 29. April 1920, betreffend die Einhebung einer Beerdigungsgebühr in der Gemeinde Hohenberg</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__167">
+          <title>Gesetz vom 29. April 1920, betreffend die Einhebung einer Beerdigungsgebühr in der Gemeinde Tulln</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__168">
+          <title>Gesetz vom 29. April 1920, betreffend die Einhebung einer Beerdigungsgebühr in der Gemeinde Hainburg an der Donau</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__169">
+          <title>Gesetz vom 29. April 1920, betreffend die Einhebung einer Beerdigungsgebühr in der Gemeinde Mödling</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__170">
+          <title>Gesetz vom 29. April 1920, betreffend die Einhebung einer Beerdigungsgebühr in der Gemeinde Tulln</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__171">
+          <title>Gesetz vom 29. April 1920, betreffend die Einhebung einer Totenbeschaugebühr in der Gemeinde Mautern</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__172">
+          <title>Gesetz vom 29. April 1920, betreffend die Einhebung einer Totenbeschaugebühr in der Gemeinde Stein an der Donau</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__173">
+          <title>Gesetz vom 29. April 1920, betreffend die Einhebung einer Totenbeschaugebühr in der Gemeinde Vitis</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__174">
+          <title>Gesetz vom 29. April 1920, betreffend die Einhebung einer Totenbeschaugebühr in der Gemeinde Lilienfeld</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__175">
+          <title>Gesetz vom 29. April 1920, betreffend die Einhebung einer Totenbeschaugebühr in der Gemeinde Schweiggers</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__176">
+          <title>Gesetz vom 29. April 1920, betreffend die Einhebung einer Totenbeschaugebühr in der Gemeinde Oberstrahlbach</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__177">
+          <title>Gesetz vom 29. April 1920, betreffend die Einhebung einer Totenbeschaugebühr in der Gemeinde Thenneberg</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__178">
+          <title>Gesetz vom 29. April 1920, betreffend die Einhebung einer Totenbeschaugebühr in der Gemeinde Petzelsdorf</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__179">
+          <title>Gesetz vom 29. April 1920, betreffend die Einhebung einer Totenbeschaugebühr in der Gemeinde Etzen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__180">
+          <title>Gesetz vom 29. April 1920, betreffend die Einhebung einer Totenbeschaugebühr in der Gemeinde Waidhofen an der Thaya</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__181">
+          <title>Gesetz vom 29. April 1920, betreffend die Einhebung einer Totenbeschaugebühr in der Gemeinde Natschbach</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__182">
+          <title>Gesetz vom 29. April 1920, betreffend die Teilung der Ortsgemeinde Muckendorf in zwei neue Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__183">
+          <title>Gesetz vom 29. April 1920, betreffend die Teilung der Ortsgemeinde Posselsdorf in zwei neue Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__184">
+          <title>Gesetz vom 29. April 1920, betreffend die Teilung der Ortsgemeinde Sittendorf in zwei neue Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__185">
+          <title>Gesetz vom 29. April 1920, betreffend die Teilung der Ortsgemeinde Reidlingberg-Pyhrafeld in zwei neue Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__186">
+          <title>Gesetz vom 29. April 1920, betreffend die Teilung der Ortsgemeinde Gopprechts in zwei neue Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__187">
+          <title>Gesetz vom 29. April 1920, betreffend die Teilung der Ortsgemeinde Walkenstein in zwei neue Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__188">
+          <title>Gesetz vom 29. April 1920, betreffend die Teilung der Ortsgemeinde Unter-Waltersdorf in zwei neue Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__189">
+          <title>Gesetz vom 29. April 1920, betreffend die Bildung einer Ortsgemeinde Ungerbach</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__190">
+          <title>Gesetz über die Staats- und Regierungsform von Deutschösterreich</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__191">
+          <title>Gesetz über die Staatsregierung</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__192">
+          <title>Gesetz, betreffend das Urheberecht an Werken der Literatur, Kunst und Photographie</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__225">
+          <title>Vollzugsanweisung des Staatsamtes für Inneres und Unterricht, betreffend die Taxen für die an den Mittelschulen stattfindenden Prüfungen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__226">
+          <title>Vertrag zwischen der tschecho-slowakischen Republik und der Republik Österreich über Staatsbürgerschaft und Minderheitsschutz</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__227">
+          <title>Vollzugsanweisung der Staatsregierung über die Einführung der Sommerzeit für das Jahr 1920</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__228">
+          <title>Gesetz über die Regelung des Dienstverhältnisses der Steuerexekutoren</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__229">
+          <title>Verordnung der steiermärkischen Landesregierung, betreffend die Lieferungspflicht des Wald- und Jagdbesitzes zur allgemeinen Fleischversorgung</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__230">
+          <title>Verordnung des Ministeriums des Innern, giltig für alle Kronländer, mit Ausnahme der Militärgränze, betreffend die unbefugte Führung des k. k. Reichsadlers oder eines Landeswapens</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__231">
+          <title>Gesetz, betreffend die Regelung des Apothekenwesens</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__232">
+          <title>Gesetz über die Führung des Staatshaushaltes vom 1. Jänner bis 30. Juni 1920</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__233">
+          <title>Gesetz vom 19. März 1911, mit welchem einige Bestimmungen des Gesetzes vom 19. April 1894, LG. u. VBl. Nr. 20, betreffend die Herstellung und Erhaltung der öffentlichen nicht ärarischen Straßen und Wege, abgeändert und ergänzt werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__234">
+          <title>Gesetz vom 29. April 1920, mit welchen der Absatz 3 des §7 des Straßengesetzes (Gesetz vom 19. März 1911, LGBl. Nr. 63) abgeändert wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__235">
+          <title>Gesetz über die Anforderung von Grundstücken für die gemeinnützige Verwendung als Spiel-, Sport- oder Turnplätze (Spielplatzanforderungsgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__236">
+          <title>Gesetz, betreffend die Bestandverträge über Grundstücke, die als Spiel-, Sport- oder Turnplätze in gemeinnütziger Weise verwendet werden (Spielplatzschutzgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__237">
+          <title>Gesetz, betreffend die Krankenversicherung der Staatsbediensteten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__238">
+          <title>Gesetz vom 29. April 1920, wirksam für das Land Niederösterreich, betreffend die Verbauung des Haßbaches in der Gemeinde Kirchau</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__239">
+          <title>Vollzugsanweisung des Staatsamtes für Finanzen über die Einführung eines neuen Verschleißtarifes und die Änderung der Verbrauchsabgabe und Lizenzgebühr für künstliche Süßstoffe</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__240">
+          <title>Gesetz über das Zollrecht und das Zollverfahren (Zollgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__241">
+          <title>Gesetz, betreffend die Stellung und Bezüge der Professoren in den vom Staate erhaltenen Hebammenlehranstalten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__242">
+          <title>Gesetz über die Schaffung einer Staatskommission für Rennangelegenheiten und einschlägige Zuchtfragen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__243">
+          <title>Vollzugsanweisung der Staatsregierung, betreffend das Inkrafttreten gewisser internationaler Kollektivverträge</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__244">
+          <title>Gesetz, womit einige Bestimmungen des Beschlusses der Provisorischen Nationalversammlung für Deutschösterreich über die grundlegenden Einrichtungen der Staatsgewalt vom 30. Oktober 1918, St. G. Bl. Nr. 1, abgeändert oder ergänzt werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__245">
+          <title>Vollzugsanweisung der Staatsregierung, betreffend die vorläufige Regelung der Versorgungsgenüsse der Witwen und Waisen der Staatseisenbahnbediensteten, die nach dem 1. Jänner 1920 in den Ruhestand getreten oder nach dem 31. Dezember 1919 in Aktivität gestorben sind</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__246">
+          <title>Vollzugsanweisung der Staatsregierung, betreffend die vorläufige Regelung von Ruhe(Versorgungs)genüssen der Staatseisenbahnbediensteten und ihrer Hinterbliebenen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__247">
+          <title>Gesetz, betreffend den Religionsunterricht an den öffentlichen allgemeinen Volksschulen und an den öffentlichen Bürgerschulen in Tirol</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__248">
+          <title>Gesetz, womit ein Landesschule-Gesetz für Tirol erlassen wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__249">
+          <title>Gesetz, betreffend vorläufige Bestimmungen über die bewaffnete Macht</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__250">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung über die Einhebung und Abführung der Beiträge zur Arbeitslosenversicherung (VI. Durchführungsverordnung zum Arbeitslosenversicherungsgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__251">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung über die Einhebung der Beiträge zur Arbeitslosenversicherung im Verwaltungsjahre 1920/21 (VII. Durchführungsverordnung zum Arbeitslosenversicherungsgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__252">
+          <title>Gesetz über die Errichtung von Kammern für Arbeiter und Angestellte (Arbeiterkammern)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__253">
+          <title>Gesetz über die Gewährung eines Zuschusses zu den Unterhaltsbeiträgen an die Angehörigen von Kriegsgefangenen und über Änderungen und Ergänzungen zu den Gesetzen vom 27. Juli 1917, R. G. Bl. Nr. 313, und vom 31. März 1918, R. G. Bl. Nr. 126 (Unterhaltsbeitragsnovelle)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__254">
+          <title>Gesetz, betreffend die Gewährung eines Zuschusses zu den Unterhaltsbeiträgen und Zuwendungen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__255">
+          <title>Gesetz über die staatliche Entschädigung der Kriegs-Invaliden, -Witwen und -Waisen (Invalidenentschädigungsgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__256">
+          <title>Gesetz, betreffend die Aufrechterhaltung der Dampfschiffahrt auf der Donau</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__257">
+          <title>Gesetz vom 28. April 1920, wirksam für das Land Salzburg, betreffend die Einhebung einer Landes- und Gemeindeabgabe vom unverdienten Wertzuwachs an Liegenschaften</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__258">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung über die Erhaltung des Arbeiterstandes in gewerblichen Betrieben</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__259">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung im Einvernehmen mit dem Staatsamte für Justiz über den Schutz von Dienstnehmern bei Verlegung von Unternehmungen ins Ausland</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__260">
+          <title>Verordnung der Landesregierung, betreffend die Regelung des Verkehres mit Holz</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__261">
+          <title>Vollzugsanweisung des Staatsamtes für Land- und Forstwirtschaft im Einvernehmen mit den beteitigten Staatsämtern, betreffend die Aufbringung von Holz und die Regelung des Verkehres mit Holz</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__262">
+          <title>Verordnung der Tiroler Landesregierung, betreffend die Regelung des Verkehres mit Holz</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__263">
+          <title>Legalisirungsvertrag, zwischen Oesterreich-Ungarn und dem Deutschen Reiche</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__264">
+          <title>Vollzugsanweisung des Staatsamtes für Handel und Gewerbe, Industrie und Bauten im Einvernehmen mit den beteiligten Staatsämtern, betreffend die Durchführungsbestimmungen zum Sachabrüstungsenteignungsgesetze</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__265">
+          <title>Kaiserliche Verordnung über die Versorgung der Bevölkerung mit Bedarssgegenständen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__266">
+          <title>Gesetz, womit ein Gemeinde-Statut und eine Gemeinde-Wahlordnung für die Landeshauptstadt Salzburg erlassen werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__267">
+          <title>Gesetz, wirksam für das Land Oberösterreich, betreffen die Regelung der Rechtsverhältnisse des Lehrstandes an den allgemeinen öffentlichen Volks- und Bürgerschulen in Oberösterreich</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__268">
+          <title>Gesetz, wirksam für das Land Oberösterreich, betreffend die Besorgung des Religionsunterrichtes an den allgemeinen öffentlichen Volks- und Bürgerschulen in Oberösterreich</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__269">
+          <title>Vollzugsanweisung des Staatssekretärs für Handel und Gewerbe, Industrie und Bauten im Einvernehmen mit dem Staatssekretär für Justiz, betreffend die Errichtung eines Einigungsamtes für Streitigkeiten aus Lieferungsverträgen in Salzburg</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__270">
+          <title>Gesetz, betreffend die Regelung der Zahntechnik (Zahntechnikergesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__271">
+          <title>Verordnung des Finanzministeriums, betreffend die Herstellung von Tabakersatz- und Zusatzmitteln vom 1. August 1918 angefangen und die Verwendung von Stempelmarken zur Entrichtung der Tabakersatz-Lizenzgebühr</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__272">
+          <title>Gesetz über die Führung des Staatshaushaltes vom 1. bis 31. Juli 1920</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__273">
+          <title>Gesetz, betreffend die Erhöhung des zur Unfallversicherung anrechenbaren Arbeitsverdienstes (V. Novelle zum Unfallversicherungsgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__274">
+          <title>Gesetz, betreffend Änderung der Lohnklasseneinteilung in der Krankenversicherung der Arbeiter</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__275">
+          <title>Gesetz vom 31. Mai 1920, wirksam für das Land Salzburg, über die Wegfreiheit im Berglande</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__276">
+          <title>Gesetz, womit die Bestimmungen der Gesetze vom 19. September 1898, R. G. Bl. Nr. 167, 173, 174 und 175, betreffend die Regelung der Bezüge der Professoren an Universitäten und denselben gleichgehaltenen Hochschulen und Lehranstalten, dann des Lehrpersonals an den staatlichen Mittelschulen, an den staatlichen Lehrer- und Lehrerinnenbildungsanstalten und an den mit diesen verbundenen Übungsschulen, sowie an den staatlichen gewerblichen Unterrichtsanstalten, weiters das Gesetz vom 15. April 1896, R. G. Bl. Nr. 63, betreffs der Bezüge der Professoren an den staatlichen Hebammenlehranstalten, endlich die Gesetze vom 1. Mai 1889, R. G. Bl. Nr. 68, und vom 26. Jänner 1902, R. G. Bl. Nr. 24 und 25, betreffend die Bezüge und Pensionsbehandlung des Lehrpersonals an den katholischen Diözesan-, beziehungsweise griechisch-orientalischen theologischen Lehranstalten abgeändert, beziehungsweise ergänzt werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__309">
+          <title>Gesetz, betreffend die Einführung einer Strafproceß-Ordnung</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__310">
+          <title>Gesetz, betreffend die Bildung der Geschwornenlisten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__311">
+          <title>Gesetz über die Änderung einiger Bestimmungen des Gesetzes vom 23. Mai 1873, R. G. Bl. Nr. 121, betreffend die Bildung der Geschwornenlisten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__312">
+          <title>Gesetz, womit die Strafprozeßordnung vom 23. Mai 1873, R. G. Bl. Nr. 119, das Einführungsgesetz dazu und das Gesetz über die Bildung der Geschwornenlisten vom 23. Mai 1873, R. G. Bl. Nr. 121, in der Fassung vom 23. Jänner 1919, St. G. Bl. Nr. 37, abgeändert werden (Strafprozeßnovelle vom Jahre 1920)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__313">
+          <title>Gesetz vom 8. Juni 1920, betreffend die gewerblichen Fortbildungsschulen im Lande Salzburg</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__314">
+          <title>Gesetz, betreffend die Dienstverhältnisse der unter Artikel IV des Gesetzes vom 25. Jänner 1914, R. G. Bl. Nr. 15, fallenden Postdienerschaft mit Dienstprüfung</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__315">
+          <title>Gesetz, womit die Gesetzgebungsperiode der Konstituierenden Nationalversammlung abgekürzt wird und einstweilige Bestimmungen für die Wahl der Staatsregierung getroffen werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__316">
+          <title>Gesetz, wirksam für das Erzherzogtum Österreich ob der Enns, betreffend die Einhebung von Gemeindeauflagen auf Bier und gebrannte geistige Flüssigkeiten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__317">
+          <title>Gesetz, vom 18. Dezember 1919, betreffend die Einhebung einer Gemeindeabgabe vom Wertzuwachse von Liegenschaften im Gebiete der Stadt Wien</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__318">
+          <title>Gesetz vom 29. Juli 1920, betreffend die Einführung einer Gemeindeabgabe vom gemeinen Bodenwerte (Bodenwertabgabe) im Gebiete der Stadt St. Pölten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__319">
+          <title>Vollzugsanweisung des Deutschösterreichischen Staatsamtes für Volksernährung im Einvernehmen mit dem Staatsamte der Finanzen, betreffend die Errichtung der Deutschösterreichischen Brauerstelle</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__320">
+          <title>Vollzugsanweisung des Deutschösterreichischen Staatsrates, betreffend Abänderungen und Ergänzungen der Superarbitrierungsvorschrift</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__321">
+          <title>Vollzugsanweisung des Staatsamtes der Finanzen, betreffend weitere zeitweilige Beschränkungen des Zahlungsverkehrs</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__322">
+          <title>Vollzugsanweisung des Deutschösterreichischen Staatsamtes der Finanzen im Einvernehmen mit den beteiligten Staatsämtern über die aus Anlaß des Verbotes der Einfuhr von Banknoten der Oesterreichisch-ungarischen Bank und der Überweisungen von Kronenbeträgen nach Deutschösterreich zu treffenden Maßnahmen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__323">
+          <title>Vollzugsanweisung des Staatsamtes für Volksgesundheit, betreffend die Anzeigepflicht bei Tuberkulose</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__324">
+          <title>Vollzugsanweisung des Deutschösterreichischen Staatsamtes für Volksgesundheit, betreffend die Verhütung und Bekämpfung übertragbarer Geschlechtskrankheiten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__326">
+          <title>Vollzugsanweisung des Staatsamtes der Finanzen im Einvernehmen mit den beteiligten Staatsämtern über die Anmeldung und Kontrolle gewisser Vermögenschaften</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__327">
+          <title>Vollzugsanweisung des Staatsamtes für Volksernährung im Einvernehmen mit dem Staatsamt der Finanzen, betreffend die Festsetzung der Zuckerpreise</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__328">
+          <title>Gesetz über die Begnadigung von russischen und finnischen Kriegsgefangenen und internierten Zivilangehörigen und die Nachsicht von Strafen wegen Verletzung des wirtschaftlichen Kampfrechtes im Verhältnisse zu Rußland und Finnland</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__329">
+          <title>Vollzugsanweisung des Staatsamtes der Finanzen im Einvernehmen mit dem Staatsamte für Justiz, betreffend den Banknotenumlauf in Deutschösterreich und die Ordnung damit im Zusammenhange stehender Rechtsverhältnisse</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__330">
+          <title>Gesetz über die Inanspruchnahme von Grundstücken zur Gewinnung von Torf (Abtorfungsgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__331">
+          <title>Vollzugsanweisung der deutschösterreichischen Staatsregierung über die Abänderung und Ergänzung einiger Bestimmungen der Verordnung des Gesamtministeriums vom 3. April 1909, R. G. Bl. Nr. 61, betreffend die Vergebung staatlicher Lieferungen und Arbeiten (Lieferungsverordnung)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__332">
+          <title>Gesetz über die Regelung der Arbeit in den Betrieben zur Erzeugung von Backwaren (Bäckereiarbeitergesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__333">
+          <title>Gesetz über die Abschaffung der nicht im Völkerrecht begründeten Exterritorialität</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__334">
+          <title>Gesetz, betreffend den Ruhegenuß des gewesenen Staatssekretärs für Finanzen Dr. Otto Steinwender</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__335">
+          <title>Gesetz über die Dienstbezüge und Dienstzulagen der vom Volke betrauten Staatsorgane</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__336">
+          <title>Gesetzes vom 23. Dezember 1906, LGBl. Nr. 6 aus 1907, betreffend Einhebung einer Abgabe von der Ausübung des Jagdrechtes zugunsten des steiermärkischen Landesarmenfondes</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__337">
+          <title>Gesetz, betreffend Kreditoperationen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__338">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung, betreffend die Unterstützung der arbeitslosen Arbeiter und Angestellten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__339">
+          <title>Vollzugsanweisung der Staatsregierung, betreffend Festsetzung der Zuständigkeit hinsichtlich der staatshoheitlichen und staatsaufsichtsrechtlichen Angelegenheiten des Luftfahrtwesens</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__340">
+          <title>Gesetz vom 18. Jänner 1872, wirksam für das Herzogthum Steiermark, über die Benützung, Ableitung und Abwehr der Gewässer</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__341">
+          <title>Gesetz, womit die Aufgabe des ehemaligen Staatsgerichtshofes auf den Deutschösterreichischen Verfassungsgerichtshof übertragen und das Gesetz vom 25. Jänner 1919, St. G. Bl. Nr. 48, über die Errichtung eines Deutschösterreichischen Verfassungsgerichtshofes abgeändert und ergänzt wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__342">
+          <title>Gesetz über die Aufhebung des Adels, der weltlichen Ritter- und Damenorden und gewisser Titel und Würden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__343">
+          <title>Gesetz über die Bezüge der Volksbeauftragten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__344">
+          <title>Gesetz über die Abschaffung der Todesstrafe im ordentlichen Verfahren</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__345">
+          <title>Gesetz, betreffend Gebührenbegünstigungen aus Anlaß der Aufhebung und Ablösung der Jagdrechte auf fremdem Grund und Boden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__346">
+          <title>Gesetz vom 21. September 1906, womit ein Jagdgesetz für das Herzogtum Steiermark erlassen wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__347">
+          <title>Gesetz über die Wiederbesiedlung gelegter Bauerngüter und Häusleranwesen (Wiederbesiedlungsgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__348">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung im Einvernehmen mit den Staatsämtern für Inneres und Unterricht, für Justiz und für Finanzen zum Gesetze über den Schutz von Ziehkindern und unehelichen Kindern (Ziehkinderordnung)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__349">
+          <title>Gesetz über die Errichtung eines deutschösterreichischen Verfassungsgerichtshofes</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__350">
+          <title>Gesetz über die Kriegsgefangenen- und Zivilinterniertenfürsorge</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__351">
+          <title>Vollzugsanweisung des Staatsamtes für Justiz über die Einführung von Legitimationen für Rechtsanwälte</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__352">
+          <title>Vollzugsanweisung des Staatsamtes für Verkehrswesen im Einvernehmen mit dem Staatsamte für Handel und Gewerbe, Industrie und Bauten, betreffend die Aufhebung der Einschränkungen im Kraftwagenverkehre</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__353">
+          <title>Gesetz, betreffend eine besondere Brotauflage im Jahre 1919</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__354">
+          <title>Gesetz, betreffend die Zusammenlegung landwirthschaftlicher Grundstücke</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__355">
+          <title>Gesetz, betreffend die Theilung gemeinschaftlicher Grundstücke und die Regulirung der hierauf bezüglichen gemeinschaftlichen Benützungs- und Verwaltungsrechte</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__356">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung, womit die Vollzugsanweisung vom 9. April 1919, St. G. Bl. Nr. 223, betreffend die Anforderung von Wohnungen durch die Gemeinden, ergänzt wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__357">
+          <title>Gesetz über die Gewährung von Gebührenbefreiungen aus Anlaß der Vereinheitlichung des Krankenkassenwesens</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__358">
+          <title>Gesetz, betreffend die definitive Anstellung der Bezirksschulinspektoren</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__359">
+          <title>Staatsgrundgesetz über die allgemeinen Rechte der Staatsbürger für die im Reichsrathe vertretenen Königreiche und Länder</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__360">
+          <title>Verordnung des Ministeriums für Kultus und Unterricht, womit eine definitive Schul- und Unterrichtsordnung für allgemeine Volksschulen und für Bürgerschulen erlassen wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__361">
+          <title>Vollzugsanweisung des Staatsamtes für Volksernährung, betreffend die Preise für Zuckerrübe im Betriebsjahre 1919/20 und den Verkehr mit Rübenzucker</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__362">
+          <title>Gesetz, betreffend das Dienstverhältnis der Lehrerschaft an staatlichen mittleren und niederen Unterrichtsanstalten (Lehrerdienstpragmatik)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__363">
+          <title>Grundgesetz über die richterliche Gewalt</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__364">
+          <title>Militärversorgungsgesetz</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__365">
+          <title>Kriegsministeriumserlass Abt. 10, Nr. 352.000</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__366">
+          <title>Gesetz, betreffend die Ausübung der Strafgerichtsbarkeit über die Heeresangehörigen im Frieden (2. Strafprozeßnovelle vom Jahre 1920)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__367">
+          <title>Gesetz über die Unterstellung der aktiven Heeresangehörigen unter die allgemeinen Strafgesetze</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__368">
+          <title>Gesetz über die Übernahme von Angestellten der Militärjustiz in den Ziviljustizdienst</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__369">
+          <title>ABGB. § 162</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__370">
+          <title>Gesetz vom 20. März 1919, womit eine neue Landtagswahlordnung für Niederösterreich erlassen wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__371">
+          <title>Beschluss des Oberösterreichischen Landesausschusses vom 30. November 1918, betreffend Forteinhebung der Lustbarkeitsabgabe in der Stadtgemeinde Wels</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__372">
+          <title>Beschluss des Oberösterreichischen Landesausschusses vom 30. November 1918, betreffend Forteinhebung des Kriegszuschlages zur Gemeindebierauflage in der Stadtgemeinde Wels im Jahre 1919</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__373">
+          <title>Beschluss des Oberösterreichischen Landesausschusses vom 30. November 1918, betreffend Forteinhebung des Kriegszuschlages zur Mietzinsauflage in der Stadtgemeinde Wels in den Jahren 1919 und 1920</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__374">
+          <title>Beschluss des Niederösterreichischen Landesausschusse vom 8. Oktober 1918, betreffend Einhebung einer 100 % übersteigenden Umlage in der Gemeinde Kirchberg am Wechsel</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__375">
+          <title>Beschluss der Provisorischen Landesversammlung von Steiermark vom 29. Jänner 1919, betreffend Erhöhung des Musikgefälles in den Städten und Märkten Steiermarks</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__376">
+          <title>Beschluss der Provisorische Landesversammlung des Landes Steiermark in der Sitzung am 24. Jänner 1919; Gesetz, womit einzelne Bestimmungen des Gesetzes vom 23. Dezember 1906, LGBl. Nr. 6 aus 1907, betreffend Einhebung einer Abgabe von der Ausübung des Jagdrechtes zugunsten des steiermärkischen Landesarmenfonds, abgeändert werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__377">
+          <title>Beschluss der Provisorische Landesversammlung des Landes Salzburg, betreffend Abänderung einiger Bestimmungen des Gesetzes über die Schulaufsicht</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__378">
+          <title>Beschluss der Provisorischen Landesversammlung in Salzburg, betreffend die Erlassung neuer Bestimmungen über das Diensteinkommen der Lehrpersonen der öffentlichen Volks- und Bürgerschulen, Versetzung dieser Lehrpersonen in den Ruhestand und die Versorgungsgenüsse für ihre Hinterbliebenen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__379">
+          <title>Vollzugsanweisung des Staatsamtes für Handel und Gewerbe, Industrie und Bauten, betreffend die Regelung des Verbrauches von Zeitungsdruckpapier</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__380">
+          <title>Gesetz vom 13. März 1919, wirksam für das Land Steiermark, über die Durchführung von Neuwahlen in den Landtag</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__381">
+          <title>Gesetz vom 28. Jänner 1919, wirksam für das Land Steiermark, womit das Gesetz vom 18. Jänner 1872, LGBl Nr. 8, über die Benützung, Ableitung und Abwehr der Gewässer, ergänzt und abgeändert wird.</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__382">
+          <title>Gesetz vom 28. März 1919, womit eine neue Gemeindewahlordnung für die Stadt Wiener Neustadt erlassen wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__383">
+          <title>Gesetz vom 28. Jänner 1919, betreffend die Durchführung der Landtags- und Gemeinderatswahlen in Wiener Neustadt</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__384">
+          <title>Gesetz vom 28. Jänner 1919, wirksam für das Land Steiermark, mit Ausnahme der Landeshauptstadt Graz, womit Vorschriften über den Bau von Kleinhäusern erlassen werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__385">
+          <title>Gesetz, wirksam für das Land Steiermark, womit einzelne Bestimmungen des Gesetzes vom 21. September 1906, LGBl. Nr. 5 aus 1907 (Jagdgesetz), abgeändert werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__386">
+          <title>Gesetz, wirksam für das Land Steiermark, betreffend die Einhebung von Gebühren für Beerdigungen auf Gemeindefriedhöfen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__387">
+          <title>Gesetzesbeschluss der Provisorischen Landesversammlung in Kärnten, betreffend Bezüge der Lehrer an den allgemeinen Volks- und Bürgerschulen in Kärnten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__388">
+          <title>Verordnung der Landesregierung für Tirol vom 25. Februar 1919, betreffend die Beschränkung der Einreise nach Tirol</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__389">
+          <title>Verordnung der Landesregierung in Salzburg vom 18. März 1919, ZL. 5809, betreffend die Beschränkung der Einreise in das Land Salzburg</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__390">
+          <title>Verordnung der autonomen Landesregierung in Salzburg vom 17. März 1919, ZL. 3799/E, betreffend die Verabreichung von Speisen in Haftbetrieben und Festsetzung von Höchstpreisen für dieselben</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__391">
+          <title>Gesetz, betreffend den Gewerbeantritt durch berufswechselnde Militärpersonen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__392">
+          <title>Gesetz, betreffend die Regelung der Rechtsverhältnisse des Lehrstandes an den öffentlichen Volksschulen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__393">
+          <title>Gesetz vom 12. März 1919, wirksam für Niederösterreich, womit die §§ 31, 78 und 111 des Gesetzes vom 31. Juli 1917, L. G. Bl. Nr. 158, betreffend die Regelung der Rechtsverhältnisse des Lehrstandes an öffentlichen Volksschulen abgeändert, beziehungsweise aufgehoben werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__394">
+          <title>Verordnung des Finanzministeriums, betreffend Zuwendungen an Staatsbedienstete des Ruhestandes, an Witwen und Waisen nach Staatsbediensteten sowie an Personen, die Gnadengaben beziehen aus Anlaß der durch den Krieg geschaffenen außergewöhnlichen Verhältnisse</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__395">
+          <title>Ergänzung des Salzburger Landesgesetzes vom 10. März 1885 über die Verwendung von Privathengsten zum Beschälen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__396">
+          <title>Gesetz, über die Ausübung der Gerichtsbarkeit und die Zuständigkeit der ordentlichen Gerichte in bürgerlichen Rechtssachen (Jurisdictionsnorm)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__397">
+          <title>Vollzugsanweisung des Staatsamtes für Justiz im Einvernehmen mit dem Staatsamte für Finanzen zur Durchführung des Gesetzes vom 17. Februar 1920, St. G. Bl. Nr. 82, über die Änderung des Dienstverhältnisses der Diener (Unterbeamten) des Justizressorts als Vollstreckungsorgane</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__398">
+          <title>Gesetz, betreffend die Pensionsversicherung von Angestellten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__399">
+          <title>Kundmachung der Landesregierung für Oberösterreich vom 24. Mai 1920, Z. 11152/2, betreffend die Forteinhebung einer Lustbarkeitsabgabe in Ried im Innkreis</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__400">
+          <title>Kundmachung der niederösterreichischen Landesregierung vom 18. Mai 1920, Z. XIb-651/1, betreffend die der Gemeinde St. Johann am Steinfelde im Gerichtsbezirke Neunkirchen erteilte Bewilligung zur Einhebung von 100 Prozent der direkten Steuern des Jahres 1919 übersteigenden Umlagen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__401">
+          <title>Kundmachung der niederösterreichischen Landesregierung vom 22. Mai 1920, Z. XIb-662/1, betreffend die der Gemeinde Paudorg im Gerichtsbezirke Lautern erteilte Bewilligung zur Einhebung von 100 Prozent der direkten Steuern des Jahres 1919 übersteigenden Umlagen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__402">
+          <title>Kundmachung der niederösterreichischen Landesregierung vom 22. März 1920, Z. XIb-661/1, betreffend die der Gemeinde Raach im Gerichtsbezirke Gloggnitz erteilte Bewilligung zur Einhebung von 100 Prozent der direkten Steuern des Jahres 1919 übersteigenden Umlagen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__403">
+          <title>Kundmachung der niederösterreichischen Landesregierung, vom 18. Mai 1920, Z. XIb-652/6, betreffend die der Gemeinde Eschenau im Gerichtsbezirke Lilienfeld erteilte Bewilligung zur Einhebung von 100 Prozent der direkten Steuern des Jahres 1918 übersteigenden Umlagen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__404">
+          <title>Kundmachung der niederösterreichischen Landesregierung vom 18. Mai 1920, Z. XIb-83/2, betreffend die der Gemeinde Ulrichskirchen im Gerichtsbezirke Woltersdorf erteilte Bewilligung zur Einhebung von 100 Prozent der direkten Steuern des Jahres 1919 übersteigenden Umlagen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__405">
+          <title>Kundmachung der niederösterreichischen Landesregierung vom 18. Mai 1920, Z. XIb-653/4, betreffend die der Gemeinde Feistritz am Wechsel im Gerichtsbezirke Aspang erteilte Bewilligung zur Einhebung von 100 Prozent der direkten Steuern des Jahres 1919 übersteigenden Umlagen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__406">
+          <title>Kundmachung der niederösterreichischen Landesregierung vom 18. Mai 1920. Z. XIb-648/2, betreffend die der Gemeinde Göstling im Gemeindebezirke Gaming erteilte Bewilligung zur Einhebung von 100 Prozent der direkten Steuern des Jahres 1919 übersteigenden Umlagen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__407">
+          <title>Kundmachung der niederösterreichischen Landesregierung vom 22. Mai 1920, Z. XIb-215/3, betreffend die der Gemeinde Albrechtsberg im Gerichtsbezirke Ottenschlag erteilte Bewilligung zur Einhebung von 100 Prozent der direkten Steuern des Jahres 1919 übersteigenden Umlagen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__408">
+          <title>Bundesgesetz über die Rechtsverhältnisse der Handelsagenten (Handelsagentengesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__409">
+          <title>Gesetz vom 28. August 1870, über die Benützung, Leitung und Abwehr der Gewässer</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__410">
+          <title>Gesetz über Steuerbegünstigungen aus Anlaß volkswirtschaftlich wichtiger Investitionen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__411">
+          <title>Gesetzesbeschluss der Provisorischen Landesversammlung des Landes Kärnten über eine Änderung des Kärntner Wasserrechtsgesetzes</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__412">
+          <title>ABGB. § 1002</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__413">
+          <title>Erlass des Ministers für Kultus und Unterricht vom 5. November 1917, Z.25064, betreffend die Formeln des Diensteides und der Pflichtangelobung nach der Lehrerdienstpragmatik</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__414">
+          <title>Gesetz vom 21. März 1919, wirksam für das Land Kärnten, betreffend die Einberufung des verfassunggebenden Landtages</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__415">
+          <title>Gesetz vom 21. März 1919, wirksam für das Land Kärnten, betreffend die Wahlordnung für den verfassunggebenden Landtag, Wahlkreis und Wahlkörper</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__416" type="book">
+          <author ref="#krp_person_id__7" n="1">
+            <persName>
+              <forename>Wilhelm</forename>
+              <surname>Ellenbogen</surname>
+            </persName>
+          </author>
+          <title level="m">Test book (TO BE DELETED)</title>
+          <title level="s">Some series</title>
+          <biblScope unit="volume">XV</biblScope>
+          <publisher ref="#krp_org_id__696">Salzburger Zeitung</publisher>
+          <date type="published" when-iso="1920"/>
+          <idno type="ISBN">1234567891234</idno>
+          <idno type="URL" subtype="MPR">https://mpr.acdh.oeaw.ac.at/entity/16463/</idno>
+        </bibl>
+        <bibl xml:id="krp_work_id__417">
+          <title>Vollzugsanweisung der Staatsämter für Finanzen, für Handel und Gewerbe, Industrie und Bauten und für Land- und Forstwirtschaft, betreffend Abänderung der Zölle für verschiedene Waren</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__418">
+          <title>Gesetz vom 17. Juni 1920, betreffend die Einhebung von Getränkeauflagen in Wiener-Neustadt</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__419">
+          <title>Vollzugsanweisung der Staatsregierung über die Regelung des Reiseverkehres im Jahre 1920</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__420">
+          <title>Vollzugsanweisung des Staatsamtes für Finanzen über Stempel- und Gebührenbefreiungen aus Anlaß des Umtausches der ungestempelten Noten der Oesterreichisch-ungarischen Bank zu 1 K und zu 2 K gegen deutschösterreichisch gestempelte Banknoten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__421">
+          <title>Gesetz vom 16. Juni 1920, betreffend die Bewilligung zur Einhebung von Getränkeauflagen für das Jahr 1920 in der Gemeinde Liesing</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__422">
+          <title>Gesetz vom 27. Februar 1920, womit einige Bestimmungen der Gemeindeordnung für die Landeshauptstadt Klagenfurt abgeändert werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__423">
+          <title>Gesetz vom 11. März 1920, betreffend die Teilung der Gemeinde Nödersdorf in drei selbständige Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__424">
+          <title>Gesetz vom 11. März 1920, betreffend die Teilung der Gemeinde Matzelsdorf in drei selbständige Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__425">
+          <title>Gesetz vom 11. März 1920, betreffend Teilung der Ortsgemeinde Sallapulka in zwei selbständige Ortsgemeinde</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__426">
+          <title>Gesetz vom 11. März 1920, betreffend die Teilung der Ortsgemeinde Pernegg in zwei neue Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__427">
+          <title>Gesetz vom 11. März 1920, betreffend die Teilung der Ortsgemeinde Thumritz in zwei selbständige Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__428">
+          <title>Gesetz vom 11. März 1920, betreffend die Teilung der Gemeinde Rodingersdorf in zwei selbständige Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__429">
+          <title>Gesetz vom 11. März 1920, betreffend die Teilung der Gemeinde Klein-Burgstall in zwei selbständige Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__430">
+          <title>Gesetz vom 11. März 1920, betreffend die Teilung der Gemeinde Hippersdorf in zwei selbständige Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__431">
+          <title>Gesetz vom 11. März 1920, betreffend die Abtrennung der Katastralgemeinde Pfaffenreith von der Gemeinde Goggitsch</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__432">
+          <title>Gesetz vom 11. März 1920, betreffend die Teilung der Ortsgemeinde Lauterbach in zwei neue Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__433">
+          <title>Gesetz vom 11. März 1920, betreffend die Teilung der Ortsgemeinde Lembach in zwei neue Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__434">
+          <title>Gesetz vom 11. März 1920, betreffend die Teilung der Gemeinde Hagenberg in zwei selbständige Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__435">
+          <title>Gesetz vom 11. März 1920, betreffend die Teilung der Ortsgemeinde Lautern in zwei selbständige Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__436">
+          <title>Gesetz vom 11. März 1920, betreffend die Teilung der Ortsgemeinde Ullrichs im Gemeindebezirke Schrems in zwei neue Ortsgemeinden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__437">
+          <title>Gesetz vom 11. März 1920, betreffend die Abtrennung der Katastralgemeinde Lohmanns von der Ortsgemeinde Reitzenschlag</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__438">
+          <title>Gesetz vom 11. März 1920, betreffend die Abtrennung der Katastralgemeinde Pürstendorf von der Gemeinde Niederleis</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__439">
+          <title>Vollzugsanweisung der Staatsregierung über den Mobiliarverteilungsausschuß</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__440">
+          <title>Gesetz über die Kundmachung von Gesetzen und Verordnungen durch das Staatsgesetzblatt</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__441">
+          <title>Verordnung des Gesamtministeriums, womit Ausnahmen von den bestehenden Gesetzen verfügt werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__442">
+          <title>Gesetz über die Erklärung des 12. November und des 1. Mai als allgemeine Ruhe- und Festtage</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__443">
+          <title>Vollzugsanweisung der Staatsregierung über die Einführung der Sommerzeit für das Jahr 1919</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__444">
+          <title>Beschluss des Niederösterreichischen Landesausschusses vom 10. September 1918, betreffend Einhebung einer 100 % übersteigenden Umlage in den Schulsprengeln Schandachen, Illmanns und Illmanns der Katastralgemeinde Schandachen im Jahre 1918??</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__445">
+          <title>Beschluss des Niederösterreichischen Landesausschusses vom 24. September 1918, betreffend Einhebung einer 100 % übersteigenden Umlage in den nach Steinbach eingeschulten Gemeindeteilen der gleichnamigen Gemeinde im Jahre 1918??</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__446">
+          <title>Beschluss des Niederösterreichischen Landesausschusses vom 18. Juni 1918, betreffend Einhebung einer 100 % übersteigenden Umlage auf die Hauszins- und Erwerbsteuer im Markte Türnitz für das Jahr 1917??</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__447">
+          <title>Beschluss des Niederösterreichischen Landesausschusses vom 18. Juni 1918, betreffend Einhebung einer 100 % übersteigenden Umlage auf die Hauszins- und Erwerbsteuer im Markte Türnitz für das Jahr 1918??</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__448">
+          <title>Beschluss des Niederösterreichischen Landesausschusses vom 22. Oktober 1918, betreffend Einhebung einer 100 % übersteigenden Umlage in den nach Waidhofen an der Thaya eingeschulten Gemeindeteilen der Katastralgemeinde Klein-Eberhards durch die Ortsgemeinde Jarolden für das Jahr 1918??</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__449">
+          <title>Beschluss des Niederösterreichischen Landesausschusses vom 23. August 1918, betreffend Einhebung einer 100 % übersteigenden Umlage in der Gemeinde Schrattenbach für das Jahr 1918??</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__450">
+          <title>Beschluss des Niederösterreichischen Landesausschusses vom 15. Oktober 1918, betreffend Einhebung einer 100 % übersteigenden Umlage in den Schulsprengeln Kirchberg, Trattebach und Ottertal der Gemeinde Molzegg für das Jahr 1918??</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__451">
+          <title>Beschluss des niederösterreichischen Landesausschusses vom 8. Oktober 1918, betreffend Einhebung einer 100 % übersteigenden Umlage in den Schulsprengeln Kirchberg am Wechsel und Feistritz am Wechsel der Gemeinde Feistritz am Wechsel für das Jahr 1918??</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__452">
+          <title>Beschluss des Niederösterreichischen Landesausschusses vom 2. Oktober 1918, betreffend Einhebung einer 100 % übersteigenden Umlage in den Schulsprengeln St. Peter am Neuwald und Mariensee durch die Ortsgemeinde Amt Aspang im Jahre 1918??</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__453">
+          <title>Beschluss des Niederösterreichischen Landesausschusses vom 10. September 1918, betreffend Einhebung einer 100 % übersteigenden Umlage in den nach Purgstall eingeschulten Gemeindeteilen der Gemeinde Feichsen für das Jahr 1918??</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__454">
+          <title>Beschluss des Niederösterreichischen Landesrates vom 4. Februar 1919, betreffend Einhebung einer 100 % übersteigenden Umlage in den nach Süßenbach eingeschulten Gemeindeteilen der Gemeinde Limbach für das Jahr 1919??</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__455">
+          <title>Beschluss des Kärntnerischen Landesausschusses vom 3. November 1918, betreffend Einhebung einer 200 % übersteigenden Umlage in den nach Obermillstatt eingeschulten Gemeindeteilen der Gemeinde Obermillstatt für das Jahr 1918??</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__456">
+          <title>Beschluss des Kärntnerischen Landesausschusses vom 10. November 1918, betreffend Einhebung einer 200 % übersteigenden Umlage in den nach Görtschach-Förolach eingeschulten Gemeindeteilen der Gemeinde Görtschach für das Jahr 1919??</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__457">
+          <title>Beschluss des Kärntnerischen Landesausschusses vom 30. Oktober 1918, betreffend Einhebung einer 200 % übersteigenden Umlage in den nach Gnesau, Zedlitzdorf und Patergassen eingeschulten Gemeindeteilen der  Gemeinde Gnesau für das Jahr 1919??</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__458">
+          <title>Beschluss des Kärntnerischen Landesausschusses vom 25. Oktober 1918, betreffend Einhebung einer 200 % übersteigenden Umlage in der Gemeinde Mühldorf und einer Auflage von 10 K von jedem in dieser Gemeinde zum Verbrauche gelangenden Hektoliter gebrannter geistiger Flüssigkeiten ohne Unterschied der Gradhältigkeit für das Jahr 1919??</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__459">
+          <title>Gesetzesbeschluss der Provisorischen Landesversammlung des Landes Salzburg über die Errichtung einer Doppelbürgerschule in Bischofshofen??</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__460">
+          <title>Gesetz vom 10. Jänner 1870, wonach von Fall zu Fall durch ein Landesgesetz festzustellen ist, an welchen Orten und mit welchen Mitteln Bürgerschulen zu errichten sind</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__461">
+          <title>Kaiserliche Ermächtigung vom 28. Juni 1918 (Mehrbezüge Hochschulprofessoren)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__462" type="book">
+          <author ref="#krp_person_id__1256" n="1">
+            <persName>
+              <forename>Rolf</forename>
+              <surname>Reventlow</surname>
+            </persName>
+          </author>
+          <title level="m">Zwischen Alliierten und Bolschewiken. Arbeiterräte in Österreich 1918 bis 1923</title>
+          <publisher ref="#krp_org_id__1017">Europa Verlag</publisher>
+          <date type="published" when-iso="1969"/>
+          <ref target="https://permalink.obvsg.at/AC00931037"/>
+          <date type="accessed" when-iso="2026-12-02"/>
+        </bibl>
+        <bibl xml:id="krp_work_id__463" type="article_in_collection">
+          <author ref="#krp_person_id__1253" n="1">
+            <persName>
+              <forename>Ilsebill</forename>
+              <surname>Barta</surname>
+            </persName>
+          </author>
+          <author ref="#krp_person_id__1257" n="2">
+            <persName>
+              <forename>Martin</forename>
+              <surname>Mutschlechner</surname>
+            </persName>
+          </author>
+          <title level="a">Das kaiserliche Erbe. Die Republikanisierung des Vermögens des Kaiserhauses und des Hofes 1918-1921</title>
+          <editor ref="#krp_person_id__1252" n="1">
+            <persName>
+              <forename>Ulrike</forename>
+              <surname>Harmat</surname>
+            </persName>
+          </editor>
+          <title level="m">Das Erbe der Habsburgermonarchie in den Nachfolgestaaten</title>
+          <title level="s">Die Habsburgermonarchie 1848-1918</title>
+          <publisher ref="#krp_org_id__976">Verlag der ÖAW</publisher>
+          <date type="published" when-iso="2025"/>
+          <idno type="ISBN">9783700194323</idno>
+          <biblScope unit="volume">Sonderband</biblScope>
+          <biblScope unit="page" from="33" to="96">33-96</biblScope>
+          <ref target="https://permalink.obvsg.at/AC17420429"/>
+          <date type="accessed" when-iso="2026-12-02"/>
+        </bibl>
+        <bibl xml:id="krp_work_id__464">
+          <title>Gesetz über die Arbeitslosenversicherung</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__465" type="article_in_collection">
+          <author ref="#krp_person_id__1258" n="1">
+            <persName>
+              <forename>Gerhard</forename>
+              <surname>Hafner</surname>
+            </persName>
+          </author>
+          <title level="a">Die Minderheitenregelungen im Staatsvertrag von St. Germain-en-Laye 1919</title>
+          <editor ref="#krp_person_id__1259" n="1">
+            <persName>
+              <forename>Gerhard</forename>
+              <surname>Kohl</surname>
+            </persName>
+          </editor>
+          <editor ref="#krp_person_id__1260" n="2">
+            <persName>
+              <forename>Thomas</forename>
+              <surname>Olechowski</surname>
+            </persName>
+          </editor>
+          <editor ref="#krp_person_id__1261" n="3">
+            <persName>
+              <forename>Oliver</forename>
+              <surname>Rathkolb</surname>
+            </persName>
+          </editor>
+          <editor ref="#krp_person_id__1262" n="4">
+            <persName>
+              <forename>Marija</forename>
+              <surname>Wakounig</surname>
+            </persName>
+          </editor>
+          <title level="m">Zwischen Rechts- und Zeitgeschichte. Festschrift für Ilse Reiter-Zatloukal</title>
+          <publisher ref="#krp_org_id__1009">Verlag Österreich</publisher>
+          <date type="published" when-iso="2025"/>
+          <idno type="ISBN">9783704696915</idno>
+          <biblScope unit="page" from="117" to="146">117-146</biblScope>
+          <ref target="https://permalink.obvsg.at/AC17671199"/>
+          <date type="accessed" when-iso="2026-12-02"/>
+        </bibl>
+        <bibl xml:id="krp_work_id__466" type="article_in_journal">
+          <author ref="#krp_person_id__1260" n="1">
+            <persName>
+              <forename>Thomas</forename>
+              <surname>Olechowski</surname>
+            </persName>
+          </author>
+          <title level="a">Der Vertrag von St. Germain und die österreichische Bundesverfassung</title>
+          <title level="j">Beiträge zur Rechtsgeschichte Österreichs</title>
+          <publisher ref="#krp_org_id__976">Verlag der ÖAW</publisher>
+          <date type="published" when-iso="2019"/>
+          <idno type="ISSN">2221-8890</idno>
+          <biblScope unit="volume">9. Jahrgang</biblScope>
+          <biblScope unit="issue">Heft 2</biblScope>
+          <biblScope unit="page" from="374" to="383">374-383</biblScope>
+          <ref target="https://permalink.obvsg.at/AC15554964"/>
+          <date type="accessed" when-iso="2026-12-02"/>
+        </bibl>
+        <bibl xml:id="krp_work_id__467" type="doctoral_thesis">
+          <author ref="#krp_person_id__1264" n="1">
+            <persName>
+              <forename>Herta</forename>
+              <surname>Hafner</surname>
+            </persName>
+          </author>
+          <title level="m">Der sozio-ökonomische Wandel der österreichischen Staatsangestellten 1914 - 1924</title>
+          <publisher ref="#krp_org_id__250">Universität Wien</publisher>
+          <date type="published" when-iso="1991"/>
+          <ref target="https://permalink.obvsg.at/AC00240323"/>
+          <date type="accessed" when-iso="2026-12-02"/>
+        </bibl>
+        <bibl xml:id="krp_work_id__468" type="encyclopedia_entry">
+          <author ref="#krp_person_id__1265" n="1">
+            <persName>
+              <forename>Ernst</forename>
+              <surname>Bruckmüller</surname>
+            </persName>
+          </author>
+          <title level="a">Republik-Denkmal</title>
+          <title level="m">Österreich Lexikon</title>
+          <publisher ref="#krp_org_id__1019">Verlagsgemeinschaft Österreich Lexikon</publisher>
+          <date type="published" when-iso="2004"/>
+          <idno type="ISBN">3854983859</idno>
+          <biblScope unit="volume">Band III R-Z</biblScope>
+          <biblScope unit="page" from="39" to="39">39</biblScope>
+          <ref target="https://permalink.obvsg.at/AC04256371"/>
+          <date type="accessed" when-iso="2026-12-02"/>
+        </bibl>
+        <bibl xml:id="krp_work_id__469">
+          <title>Gesetz über das Verbot der Nachtarbeit der Frauen und Jugendlichen in gewerblichen Betrieben</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__470">
+          <title>Gesetz vom 18. Dezember 1919, wirksam für das Land Vorarlberg, betreffend das Verbot der Begründung von Jagdrechten auf fremden Grund und Boden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__471">
+          <title>Gesetz vom 30. Juni 1919, wirksam für das Land Vorarlberg, betreffend die Entwässerung des Frastanzer Riedes</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__472">
+          <title>Kundmachung des Gesamtministeriums über den Beschluß des Reichsrates über die Kaiserlichen Verordnungen, betreffend die Gewährung von Gebührenbefreiungen für Zwecke der Zeichnung österreichischer Kriegsanleihen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__473">
+          <title>Gesetz über die Außerkraftsetzung des Gesetzes vom 22. November 1918, St. G. Bl. Nr. 36, über die Verwendbarkeit der von der Salzburger Landesversammlung auszugebenden Teilschuldverschreibungen zur fruchtbringenden Anlegung von Stiftungs-, Pupillar- und ähnlichen Kapitalien</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__474">
+          <title>Gesetz vom 5. Mai 1869 womit auf Grund des Artikel 20 des Staatsgrundgesetzes vom 21. Dezember 1867, RGBl. 142, die Befugnisse der verantwortlichen Regierungsgewalt zur Verfügung zeitweiliger und örtlicher Ausnahmen von den bestehenden Gesetzen bestimmt werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__475">
+          <title>Vollzugsanweisung der Staatsregierung vom 18. April über die Aufhebung auf Grund des Gesetzes vom 5. Mai 1869, RGBl. Nr. 66 getroffenen Ausnahmeverfügungen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__476">
+          <title>Vollzugsanweisung des Staatsamtes für Inneres und Unterricht im Einvernehmen mit dem Staatsamte für Handel und Gewerbe, Industrie und Bauten sowie mit dem Staatsamte der Finanzen, betreffend die Anrechnung der militärischen Dienstleistung während des Krieges für Supplenten und Assistenten an staatlichen mittleren Unterrichtsanstalten (einschließlich der gewerblichen Staatslehranstalten)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__477">
+          <title>Vollzugsanweisung des Staatsamtes für Inneres und Unterricht und des Staatsamtes für Justiz über das Recht der Versicherungsanstalten zur Einhebung eines Prämienzuschlages</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__478">
+          <title>Vollzugsanweisung des Staatsamtes für Inneres und Unterricht im Einvernehmen mit dem Staatsamte für Handel und Gewerbe, Industrie und Bauten, sowie dem Staatsamte für Finanzen, mit der die Vollzugsanweisung vom 31. Oktober 1919, St. G. Bl. Nr. 511, betreffend die Anrechnung der militärischen Dienstleistung während des Krieges für Supplenten und Assistenten an staatlichen mittleren Unterrichtsanstalten (einschließlich der gewerblichen Staatslehranstalten), abgeändert wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__479">
+          <title>Einleitung über das Standrecht - Strafprozessordnung</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__480">
+          <title>Vollzugsanweisung der Staatsämter für Volksernährung und für Finanzen, betreffend die Festsetzung der Zuckerpreise</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__481">
+          <title>Vollzugsanweisung des Staatsamtes für Finanzen über Errichtung und Aufgaben des Abrechnungsamtes</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__482">
+          <title>Vollzugsanweisung des Staatsamtes für Finanzen, betreffend die Kennzeichnung der für den Umlauf in der Republik Österreich bestimmten Noten der Oesterreichisch-ungarischen Bank zu 1 K und zu 2 K</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__483">
+          <title>Vollzugsanweisung des Staatsamtes für Justiz über die Aufrechterhaltung von Dienstverhältnissen, die dem Handlungsgehilfengesetz unterliegen, während des Krieges und der Abrüstung</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__484">
+          <title>Vollzugsanweisung des Staatsamtes für Justiz im Einvernehmen mit den beteiligten Staatsämtern über Bilanzen und Abweichungen von statutarischen Bestimmungen (Bilanzverordnung)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__485">
+          <title>Vollzugsanweisung des Staatsamtes für Justiz im Einvernehmen mit den beteiligten Staatsämtern über eine Verlängerung der Geltungsdauer der Stundungsvorschriften</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__486">
+          <title>Vollzugsanweisung der Staatsämter für Justiz und für soziale Verwaltung über Fristen für die Kündigung von Hausbesorgerverträgen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__487">
+          <title>Vollzugsanweisung der Staatsämter für Justiz und für Land- und Forstwirtschaft über den Schutz der Kleinpächter und der Pächter mittlerer landwirtschaftlicher Betriebe (Pächterschutzverordnung)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__488">
+          <title>Vollzugsanweisung der Staatsämter für Justiz und für Land- und Forstwirtschaft über eine Verlängerung des § 9, Absatz 4, der Pächterschutzverordnung</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__489">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung, betreffend die Einteilung der unfallversicherungspflichtigen Betriebe in Gefahrenklassen und die Feststellung der Prozentsätze der Gefahrenklassen für die Zeit vom 1. Jänner 1920 bis zum 31. Dezember 1924</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__490">
+          <title>Gesetz vom 2. Mai 1919, wirksam für das Land Salzburg. Zuständigkeit der Agrarbehörden zur Behandlung der nach dem kaiserlichen Patente vom 5. Juli 1853, R.-G.-Bl. Nr. 130, der Ablösung oder Regulierung unterliegenden Rechte</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__491">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung über die Erhaltung des Arbeiterstandes in gewerblichen Betrieben</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__492">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung über die Unterstützung der arbeitslosen Arbeiter und Angestellten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__493">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung im Einvernehmen mit den Staatsämtern für Inneres und Unterricht und für Justiz wegen Verlängerung der Wirksamkeit und Abänderung der Ministerialverordnung vom 28. März 1918, R. G. Bl. Nr. 114, betreffend Maßnahmen der Wohnungsfürsorge</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__494">
+          <title>Gesetz über die Sicherstellung ausländischer Lebensmittel- und Rohstoffkredite durch Holzausfuhr und Verpfändung von Forstbesitz</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__495">
+          <title>Vollzugsanweisung des Deutschösterreichischen Staatsrates über die Berichtigung von Druckfehlern und sonstigen Unrichtigkeiten im Staatsgesetzblatte sowie über die Herstellung nachträglicher Vervielfältigungen bereits erschienener Stücke des Staatsgesetzblattes</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__496">
+          <title>Vollzugsanweisung des Deutschösterreichischen Staatsrates über die Abkürzung des Verfahrens bei Vornahme der Wahl für die konstituierende Nationalversammlung</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__497">
+          <title>Vollzugsanweisung des Staatsamtes für Volksernährung, betreffend den Verkehr mit Kaffeesurrogaten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__498">
+          <title>Vollzugsanweisung des Staatsamtes für Volksernährung, betreffend die Preise für Zuckerrübe im Betriebsjahre 1919/20 und den Verkehr mit Rübenzucker</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__499">
+          <title>Vollzugsanweisung des Staatsamtes für Volksernährung im Einvernehmen mit den beteiligten Staatsämtern, mit welcher die Vollzugsanweisung des Staatsamtes für Volksernährung im Einvernehmen mit den beteiligten Staatsämtern vom 15. Juli 1919, St. G. Bl. Nr. 367, betreffend Übernahmspreise für einzelne im Jahre 1919 geerntete Getreidegattungen, ergänzt wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__500">
+          <title>Vollzugsanweisung des Staatsamtes für Volksernährung, betreffend die Aufhebung überholter Ernährungsvorschriften</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__501">
+          <title>Vollzugsanweisung des Staatsamtes für Volksernährung, betreffend den Verkehr mit Spirituosen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__502">
+          <title>Vollzugsanweisung des Staatsamtes für Handel und Gewerbe, Industrie und Bauten, mit welcher die Vollzugsanweisung vom 15. Mai 1919, St. G. Bl. Nr. 318, betreffend die Festsetzung eines staatlich genehmigten Preises für Ätznatron, aufgehoben wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__503">
+          <title>Vollzugsanweisung des Staatsamtes für Handel und Gewerbe, Industrie und Bauten, betreffend die Aufhebung der Beschränkungen in der Erzeugung gewisser Waren aus Fasermaterialien</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__504">
+          <title>Vollzugsanweisung des Staatsamtes für Handel und Gewerbe, Industrie und Bauten im Einvernehmen mit dem Staatsamte der Finanzen, betreffend die Festsetzung von Höchstpreisen für Zündhölzchen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__505">
+          <title>Vollzugsanweisung der Staatsämter für Handel und Gewerbe, Industrie und Bauten und für Finanzen im Einvernehmen mit den beteiligten Staatsämtern, betreffend die Einrichtung und den Wirkungskreis der Zentralstelle für Ein-, Aus- und Durchfuhrbewilligungen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__506">
+          <title>Vollzugsanweisung des Staatsamtes für Handel und Gewerbe, Industrie und Bauten, betreffend die Regelung der Preise für Gas und elektrische Energie bei wesentlich geänderten Gestehungskosten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__507">
+          <title>Vollzugsanweisung des Staatsamtes für Handel und Gewerbe, Industrie und Bauten, betreffend die Beschlagnahme von Häuten, Fellen und Leder</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__508">
+          <title>Vollzugsanweisung des Staatsamtes für Handel und Gewerbe, Industrie und Bauten, betreffend das Verbot der Beschwerung von Leder und der Inverkehrsetzung beschwerender Gerbextrakte</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__509">
+          <title>Vollzugsanweisung des Staatsamtes für Handel und Gewerbe, Industrie und Bauten im Einvernehmen mit dem Staatsamte für Justiz, betreffend Preisbeschränkungen für Schuhwaren</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__510">
+          <title>Vollzugsanweisung des Staatsamtes für Handel und Gewerbe, Industrie und Bauten über die Erneuerung der Registrierung von Marken</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__511">
+          <title>Vollzugsanweisung des Staatsamtes für Handel und Gewerbe, Industrie und Bauten im Einvernehmen mit den Staatsämtern für Äußeres, für Inneres und Unterricht, für Finanzen und für Verkehrswesen, betreffend die Regelung des Messewesens</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__512">
+          <title>Vollzugsanweisung des Staatsamtes für Handel und Gewerbe, Industrie und Bauten, betreffend die Bewirtschaftung von Häuten und Fellen, beziehungsweise Leder</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__513">
+          <title>Vollzugsanweisung des Staatsamtes für Handel und Gewerbe, Industrie und Bauten, mit welcher die Vollzugsanweisung vom 22. September 1919, St. G. Bl. Nr. 473, betreffend die Abänderung der geltenden Höchstpreise für Ammoniaksoda und Kristallsoda, aufgehoben wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__515">
+          <title>Gesetz über die Mindestruhezeit, den Ladenschluß und die Sonntagsruhe in Handelsgewerben und anderen Betrieben</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__516">
+          <title>Beschluß der Provisorischen Nationalversammlung für Deutschösterreich über die grundlegenden Einrichtungen der Staatsgewalt</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__517">
+          <title>Gesetz vom 28. März 1919, womit eine neue Gemeindewahlordnung für die Stadt Waidhofen an der Ybbs erlassen wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__518">
+          <title>Gesetz, wirksam für das Land Steiermark, betreffend die Einführung einer Landes- und Gemeindeabgabe vom Wertzuwachse von Liegenschaften</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__519">
+          <title>Gesetz, betreffend die Organisation des öffentlichen Sanitätsdienstes</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__520">
+          <title>Gesetz, betreffend den Verkehr mit Lebensmitteln und einigen Gebrauchsgegenständen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__521">
+          <title>Verordnung des Ministers des Innern, betreffend die Einsetzung eines ständigen Beirathes für Angelegenheiten des Verkehres mit Lebensmitteln und einigen Gebrauchsgegenständen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__522">
+          <title>Vollzugsanweisung des Staatsamtes für Finanzen, betreffend die Regelung des Dienstverhältnisses der Steuerexekutoren</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__523">
+          <title>Gesetz, wirksam für die gefürstete Grafschaft Tirol, womit einige Bestimmungen des Gesetzes vom 7. Juni 1910, L.-G.-Bl. Nr. 52, über die Rechtsverhältnisse des Lehrerstandes an den öffentlichen, allgemeinen Volksschulen und an den öffentlichen Bürgerschulen abgeändert werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__524">
+          <title>Gesetz, wirksam für die gefürstete Grafschaft Tirol, über die Errichtung, die Erhaltung und den Besuch der öffentlichen, allgemeinen Volksschulen und der öffentlichen Bürgerschulen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__525">
+          <title>Gesetz der provisorischen Landesversammlung für das Land Steiermark, betreffend die Aufhebung des Eheverbotes für Lehrerinnen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__526">
+          <title>Gesetz der provisorischen Landesversammlung für das Land Steiermark, womit § 27 des Gesetzes vom 4. Februar 1870, L.-G.-Bl. Nr. 15, zur Regelung der Errichtung, der Erhaltung und des Besuches öffentlicher Volksschulen abgeändert wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__527">
+          <title>Gesetz der provisorischen Landesversammlung für das Land Steiermark, mit welchem bestimmte Geschäfte der Ortspolizei in der Landeshauptstadt Graz behufs Zuweisung an die staalliche Polizeibehörde aus dem Wirkungskreise der Stadtgemeinde ausgeschieden werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__528">
+          <title>Gesetz, betreffend fundierte Bankschuldverschreibungen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__529">
+          <title>Gesetz vom 22. Mai 1919, betreffend die Abänderung der Gemeindewahlordnung in Niederösterreich mit Ausnahme der Städte mit eigenem Statut</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__530">
+          <title>Vollzugsanweisung des Staatsamtes für soziale Verwaltung über die Ausstellung von Arbeitskarten für Kinder</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__531">
+          <title>Gesetz vom 18. März 1919. Abänderung mehrerer Bestimmungen des Gemeindestatutes für die Landeshauptstadt Salzburg vom 8. Dezember 1869, Nr. 41 LGBl.</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__532">
+          <title>Gesetz über die Erhöhung der Wertgrenzen im bürgerlichen Streitverfahren (Streitwertnovelle)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__533">
+          <title>Gesetz über das Verfahren bei der Enteignung von Wirtschaftsbetrieben</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__534">
+          <title>Gesetz, mit welchem die Staatsregierung zur Erlassung vorläufiger neuer Bestimmungen über die Versorgung der Personen des militärischen Berufsstandes und ihrer Hinterbliebenen ermächtigt wird (Militärpensions-Ermächtigungsgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__535">
+          <title>Gesetz, betreffend die Rechtsfolgen von Übertretungen der Vollzugsanweisungen über die Anmeldung und Kontrolle gewisser Vermögenschaften und die Sicherung der Vermögensabgabe</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__536">
+          <title>Gesetz, betreffend Änderungen des Krankenversicherungsgesetzes (vierte Novelle zum Krankenversicherungsgesetz)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__537">
+          <title>Gesetz, betreffend die Ermächtigung der Regierung zu zoll- und handelspolitischen Verfügungen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__538">
+          <title>Gesetz über gemeinwirtschaftliche Unternehmungen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__539">
+          <title>Vollzugsanweisung der Staatsregierung, mit der vorläufige Bestimmungen erlassen werden, durch welche die Versorgung der Personen des militärischen Berufsstandes und ihrer Hinterbliebenen mit der Versorgung der Zivilstaatsangestellten und ihrer Hinterbliebenen in Übereinstimmung gebracht wird</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__540">
+          <title>Gesetz, betreffend die Vereinigung der politischen Ortsgemeinde Urfahr mit der Landeshauptstadt Linz</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__541">
+          <title>Gesetz, mit welchem Maßnahmen für den Zivilstaatsdienst aus Anlaß des Krieges getroffen werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__542">
+          <title>Gesetz, wirksam für das Land Oberösterreich, betreffend die Erlassung einer Gemeindewahlordnung für alle Gemeinden mit Ausnahme der Städte Linz und Steyr</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__543">
+          <title>Gesetz, betreffend die Wahlordnung für den Gemeinderat der Landeshauptstadt Linz</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__544">
+          <title>Gesetz, betreffend die Erlassung einer Wahlordnung für den Gemeinderat der Stadt Steyr</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__545">
+          <title>Gesetz, betreffend die Vornahme der Gemeindewahlen in Oberösterreich im Jahre 1919</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__546">
+          <title>Gesetz der provisorischen Landesversammlung für das Land Steiermark, betreffend die Erlassung einer neuen Gemeindewahlordnung und die Abänderung einiger Bestimmungen der Gemeindeordnung für die Landeshauptstadt Graz</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__547">
+          <title>Gesetz, wirksam für das Land Steiermark, über die Durchführung von Neuwahlen in den Landtag</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__548">
+          <title>Gesetz über die Gemeindewahlordnung für die Gemeinden des Landes Vorarlberg</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__549">
+          <title>Gesetz über die Wahlordnung für den Landtag des Landes Vorarlberg</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__550">
+          <title>Gesetz, betreffend die der Reichsgesetzgebung vorbehaltenen Bestimmungen des Wasserrechtes</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__551">
+          <title>Gesetz über die Umwandlung der Exportakademie in Wien zu einer Hochschule für Welthandel</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__552">
+          <title>Waffenstillstandvertrag von Villa Gusti</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__553">
+          <title>Kundmachung der Landesregierung von Vorarlberg über die Ausschreibung von Landtagswahlen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__554">
+          <title>Vollzugsanweisung des Staatsamtes für Inneres und Unterricht, mit welcher Bestimmungen über die Erlangung des Doktorates der Staatswissenschaften an den rechts- und staatswissenschaftlichen Fakultäten der deutschösterreichischen Universitäten erlassen werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__555">
+          <title>Vollzugsanweisung des Staatsamtes für Inneres und Unterricht, betreffend die Zulassung von Frauen zu den rechts- und staatswissenschaftlichen Studien, zu den theoretischen Staatsprüfungen und zum Doktorate der Rechte und der Staatswissenschaften an den deutschösterreichischen Universitäten</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__556">
+          <title>Vollzugsanweisung der Staatsregierung, betreffend die Übertragung der vom Staatsamte für Handel und Gewerbe, Industrie und Bauten besorgten Geschäfte der staatlichen Fremdenverkehrsförderung auf das Staatsamt für Verkehrswesen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__557">
+          <title>Gesetz, womit die Bestimmungen des Gesetzes vom 5. Februar 1919, St. G. Bl. Nr. 100, betreffend die teilweise Änderung des Dienstverhältnisses der Kanzleioffizianten und Kanzleioffiziantinnen, der Kanzleigehilfen und Kanzleigehilfinnen, ständigen Aushilfsdiener und Landpostdiener, teilweise abgeändert werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__558">
+          <title>Gesetz vom 2. Mai 1919, betreffend die Abänderung der Gemeindeordnung und die Erlassung einer neuen Gemeindewahlordnung für Niederösterreich mit Ausnahme der Städte mit eigenem Statut</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__559">
+          <title>Verordnung des Finanzministeriums im Einvernehmen mit den beteiligten Ministerien, betreffend Zuwendungen an Staatsbedienstete aus Anlaß der durch den Krieg geschaffenen außergewöhnlichen Verhältnisse</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__560">
+          <title>Vollzugsanweisung des Staatsamtes für Justiz im Einvernehmen mit dem Staatsamte der Finanzen, betreffend die Zehrgelder, Ganggelder, Zustellgebühren und Übernachtungsgebühren aus Anlaß von Amtshandlungen außerhalb der Amtsgebäude</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__561">
+          <title>Gesetz, wirksam für das Land Vorarlberg, betreffend die Rheintalentwässerung in den Gebieten der Gemeinden Hohenems, Altach, Götzis und Koblach</title>
+        </bibl>
+      </listBibl>
+    </body>
+  </text>
+</TEI>
