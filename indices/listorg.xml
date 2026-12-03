@@ -1567,6 +1567,9 @@ in München</orgName>
         <org xml:id="krp_org_id__1020">
           <orgName>Servitenkonvent Wien</orgName>
         </org>
+        <org xml:id="krp_org_id__1021">
+          <orgName>Wiener Fondskrankensanstalten</orgName>
+        </org>
       </listOrg>
     </body>
   </text>
