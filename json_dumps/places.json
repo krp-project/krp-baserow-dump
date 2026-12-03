@@ -6186,5 +6186,19 @@
     "gnd_url": "",
     "latitude": "",
     "longitude": ""
+  },
+  "820": {
+    "id": 820,
+    "order": "452.00000000000000000000",
+    "label": "Weizberg",
+    "krp_place_id": "krp_place_id__820",
+    "alternative_name": "",
+    "tei_code": "<rs type=\"place\" ref=\"#krp_place_id__820\">",
+    "mpr_place_id": "",
+    "geonames_url": "https://www.geonames.org/2761528/weizberg.html",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q91243160",
+    "gnd_url": "",
+    "latitude": "47.21667",
+    "longitude": "15.63333"
   }
 }
