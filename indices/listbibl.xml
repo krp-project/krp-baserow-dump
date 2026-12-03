@@ -977,7 +977,7 @@
         <bibl xml:id="krp_work_id__415">
           <title>Gesetz vom 21. März 1919, wirksam für das Land Kärnten, betreffend die Wahlordnung für den verfassunggebenden Landtag, Wahlkreis und Wahlkörper</title>
         </bibl>
-        <bibl xml:id="krp_work_id__416">
+        <bibl xml:id="krp_work_id__416" type="book">
           <title>Test book (TO BE DELETED)</title>
           <publisher ref="#krp_org_id__696">Salzburger Zeitung</publisher>
           <author ref="#krp_person_id__7">
@@ -1122,7 +1122,7 @@
         <bibl xml:id="krp_work_id__461">
           <title>Kaiserliche Ermächtigung vom 28. Juni 1918 (Mehrbezüge Hochschulprofessoren)</title>
         </bibl>
-        <bibl xml:id="krp_work_id__462">
+        <bibl xml:id="krp_work_id__462" type="book">
           <title>Zwischen Alliierten und Bolschewiken. Arbeiterräte in Österreich 1918 bis 1923</title>
           <publisher ref="#krp_org_id__1017">Europa Verlag</publisher>
           <author ref="#krp_person_id__1256">
@@ -1132,7 +1132,7 @@
             </persName>
           </author>
         </bibl>
-        <bibl xml:id="krp_work_id__463">
+        <bibl xml:id="krp_work_id__463" type="article_in_collection">
           <title>Das kaiserliche Erbe. Die Republikanisierung des Vermögens des Kaiserhauses und des Hofes 1918-1921</title>
           <publisher ref="#krp_org_id__976">Verlag der ÖAW</publisher>
           <author ref="#krp_person_id__1253">
@@ -1145,7 +1145,7 @@
         <bibl xml:id="krp_work_id__464">
           <title>Gesetz über die Arbeitslosenversicherung</title>
         </bibl>
-        <bibl xml:id="krp_work_id__465">
+        <bibl xml:id="krp_work_id__465" type="article_in_collection">
           <title>Die Minderheitenregelungen im Staatsvertrag von St. Germain-en-Laye 1919</title>
           <publisher ref="#krp_org_id__1009">Verlag Österreich</publisher>
           <author ref="#krp_person_id__1258">
@@ -1155,7 +1155,7 @@
             </persName>
           </author>
         </bibl>
-        <bibl xml:id="krp_work_id__466">
+        <bibl xml:id="krp_work_id__466" type="article_in_journal">
           <title>Der Vertrag von St. Germain und die österreichische Bundesverfassung</title>
           <publisher ref="#krp_org_id__976">Verlag der ÖAW</publisher>
           <author ref="#krp_person_id__1260">
@@ -1165,7 +1165,7 @@
             </persName>
           </author>
         </bibl>
-        <bibl xml:id="krp_work_id__467">
+        <bibl xml:id="krp_work_id__467" type="doctoral_thesis">
           <title>Der sozio-ökonomische Wandel der österreichischen Staatsangestellten 1914 - 1924</title>
           <publisher ref="#krp_org_id__250">Universität Wien</publisher>
           <author ref="#krp_person_id__1264">
@@ -1175,7 +1175,7 @@
             </persName>
           </author>
         </bibl>
-        <bibl xml:id="krp_work_id__468">
+        <bibl xml:id="krp_work_id__468" type="encyclopedia_entry">
           <title>Republik-Denkmal</title>
           <publisher ref="#krp_org_id__1019">Verlagsgemeinschaft Österreich Lexikon</publisher>
           <author ref="#krp_person_id__1265">

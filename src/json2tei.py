@@ -325,6 +325,9 @@ for work in works:
     tei_bibl = etree.SubElement(tei_listbibl, f"{{{TEI_NS}}}bibl",
                                  attrib={f"{{{XML_NS}}}id": work["krp_work_id"]})
 
+    if work["item_type"]:
+        tei_bibl.set("type", work["item_type"]["value"])
+
     tei_title = etree.SubElement(tei_bibl, f"{{{TEI_NS}}}title")
     tei_title.text = work["label"]
 
