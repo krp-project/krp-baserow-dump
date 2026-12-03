@@ -974,21 +974,6 @@
         <bibl xml:id="krp_work_id__415">
           <title>Gesetz vom 21. März 1919, wirksam für das Land Kärnten, betreffend die Wahlordnung für den verfassunggebenden Landtag, Wahlkreis und Wahlkörper</title>
         </bibl>
-        <bibl xml:id="krp_work_id__416" type="book">
-          <author ref="#krp_person_id__7" n="1">
-            <persName>
-              <forename>Wilhelm</forename>
-              <surname>Ellenbogen</surname>
-            </persName>
-          </author>
-          <title level="m">Test book (TO BE DELETED)</title>
-          <title level="s">Some series</title>
-          <biblScope unit="volume">XV</biblScope>
-          <publisher ref="#krp_org_id__696">Salzburger Zeitung</publisher>
-          <date type="published" when-iso="1920"/>
-          <idno type="ISBN">1234567891234</idno>
-          <idno type="URL" subtype="MPR">https://mpr.acdh.oeaw.ac.at/entity/16463/</idno>
-        </bibl>
         <bibl xml:id="krp_work_id__417">
           <title>Vollzugsanweisung der Staatsämter für Finanzen, für Handel und Gewerbe, Industrie und Bauten und für Land- und Forstwirtschaft, betreffend Abänderung der Zölle für verschiedene Waren</title>
         </bibl>
@@ -1533,6 +1518,45 @@
         </bibl>
         <bibl xml:id="krp_work_id__561">
           <title>Gesetz, wirksam für das Land Vorarlberg, betreffend die Rheintalentwässerung in den Gebieten der Gemeinden Hohenems, Altach, Götzis und Koblach</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__562">
+          <title>Gesetz, wodurch mehrere Bestimmungen des Preßgesetzes und des Gesetzes über das Strafverfahren in Preßsachen vom 17. December 1862, Nr. 6 und 7 des Reichs-Gesetz-Blattes vom Jahre 1863, abgeändert werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__563">
+          <title>Gesetz vom 30. April 1919, betreffend die Bildung einer selbständigen Ortsgemeinde Semmering</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__564">
+          <title>Vollzugsanweisung des Staatsamtes für Justiz über die Bezeichnung der fachmännischen Laienrichter der Gerichtshöfe erster Instanz</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__565">
+          <title>Gesetz vom 30. April 1919, betreffend die erhöhte Anrechnung der Kriegsjahre in die Dienstzeit der Lehrpersonen an öffentlichen Volksschulen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__566">
+          <title>Gesetz vom 3. Juli 1919, womit Bestimmungen des Gesetzes vom 31. Juli 1917, L. G. Bl. Nr. 158, betreffend die Regelung der Rechtsverhältnisse des Lehrstandes an den öffentlichen Volksschulen sowie Bestimmungen des Gesetzes vom 9. Juli 1892, L. G. Bl. Nr. 46, betreffend die Regelung der Personal- und Dienstverhältnisse der der bewaffneten Macht angehörigen Lehrpersonen an öffentlichen Volksschulen für den Schulbezirk Wien, abgeändert werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__567">
+          <title>Gesetz über das Staatswappen und das Staatssiegel der Republik Deutschösterreich</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__568">
+          <title>Gesetz, durch welches die Grundsätze des Unterrichtswesens bezüglich der Volksschulen festgestellt werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__569">
+          <title>Gesetz vom 23. Juli 1919, betreffend die Abänderung einiger Bestimmungen des niederösterreichischen Schulaufsichtsgesetzes vom 25. Dezember 1904, L. G. Bl. Nr. 97</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__570">
+          <title>Gesetz vom 8. April 1919, wirksam für das Land Tirol mit Ausnahme des geschlossenen italienischen Siedelungsgebietes womit einige Bestimmungen des Landesgesetzes vom 28. August 1870, Nr. 64, über die Benützung, Leitung und Abwehr der Gewässer abgeändert werden</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__571">
+          <title>Gesetz vom 17. Juni 1919, betreffend die Funktionsdauer einiger Mitglieder der Ortsschulräte, der Bezirksschulräte, des Landesschulrates und der Landes-Lehrerernennungskommission</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__572">
+          <title>Gesetz, vom 21. März 1919, betreffend die Errichtung einer öffentlichen Mädchenbürgerschule in Hall</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__573">
+          <title>Gesetz vom 31. Juli 1917, betreffend die Regelung der Rechtsverhältnisse des Lehrstandes an den öffentlichen Volksschulen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__574">
+          <title>Vollzugsanweisung der Staatsregierung, betreffend einheitliche Regelung des gesamten staatlichen Vermessungswesens</title>
         </bibl>
       </listBibl>
     </body>

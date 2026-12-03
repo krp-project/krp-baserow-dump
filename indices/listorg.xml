@@ -1570,6 +1570,9 @@ in München</orgName>
         <org xml:id="krp_org_id__1021">
           <orgName>Wiener Fondskrankensanstalten</orgName>
         </org>
+        <org xml:id="krp_org_id__1022">
+          <orgName>Militärtöchtererziehungsinstitut</orgName>
+        </org>
       </listOrg>
     </body>
   </text>
