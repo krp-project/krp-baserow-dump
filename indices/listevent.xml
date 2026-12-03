@@ -55,6 +55,24 @@
         <event xml:id="krp_event_id__77" notBefore-iso="1920-05-14" notAfter-iso="1920-05-14">
           <eventName>Botschafterkonferenz in Paris 14.05.1920</eventName>
         </event>
+        <event xml:id="krp_event_id__78" notBefore-iso="1920-04-07" notAfter-iso="1920-04-12">
+          <eventName>Verhandlungen mit der italienischen Regierung in Rom</eventName>
+        </event>
+        <event xml:id="krp_event_id__79" notBefore-iso="1920-04-21" notAfter-iso="1920-04-21">
+          <eventName>Konferenz der Länder über die Verfassungsreform in Linz</eventName>
+        </event>
+        <event xml:id="krp_event_id__80" notBefore-iso="1919-02-16" notAfter-iso="1919-02-16">
+          <eventName>Wahlen zur Nationalversammlung</eventName>
+        </event>
+        <event xml:id="krp_event_id__81" notBefore-iso="1919-04-17">
+          <eventName>Kommunistischer Putschversuch am 17.04.1919 (Gründonnerstagsrevolte)</eventName>
+        </event>
+        <event xml:id="krp_event_id__82" notBefore-iso="1919-01-18" notAfter-iso="1920-01-21">
+          <eventName>Friedenskonferenz in Paris</eventName>
+        </event>
+        <event xml:id="krp_event_id__83" notBefore-iso="1919-04-27">
+          <eventName>Landtagswahl Vorarlberg 1919</eventName>
+        </event>
       </listEvent>
     </body>
   </text>
