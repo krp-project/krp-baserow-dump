@@ -1141,6 +1141,12 @@
               <surname>Barta</surname>
             </persName>
           </author>
+          <author ref="#krp_person_id__1257">
+            <persName>
+              <forename>Martin</forename>
+              <surname>Mutschlechner</surname>
+            </persName>
+          </author>
         </bibl>
         <bibl xml:id="krp_work_id__464">
           <title>Gesetz über die Arbeitslosenversicherung</title>
