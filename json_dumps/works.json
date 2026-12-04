@@ -12960,7 +12960,7 @@
     "krp_work_id": "krp_work_id__574",
     "source": "https://alex.onb.ac.at/cgi-content/alex?aid=sgb&datum=19190004&seite=00000944&",
     "mpr_work_id": "",
-    "tei-code": "",
+    "tei-code": "<rs type=\"work\" ref=\"#krp_work_id__574\">",
     "item_type": null,
     "author": [],
     "contributor": [],
