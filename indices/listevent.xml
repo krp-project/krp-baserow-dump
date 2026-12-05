@@ -73,6 +73,12 @@
         <event xml:id="krp_event_id__83" notBefore-iso="1919-04-27">
           <eventName>Landtagswahl Vorarlberg 1919</eventName>
         </event>
+        <event xml:id="krp_event_id__84" notBefore-iso="1919-06-15">
+          <eventName>Kommunistischer Putschversuch 15.06.1919</eventName>
+        </event>
+        <event xml:id="krp_event_id__85">
+          <eventName></eventName>
+        </event>
       </listEvent>
     </body>
   </text>
