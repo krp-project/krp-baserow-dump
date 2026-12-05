@@ -250,5 +250,33 @@
     "start_date": "1919-04-27",
     "end_date": null,
     "other_url": ""
+  },
+  "84": {
+    "id": 84,
+    "order": "19.00000000000000000000",
+    "label": "Kommunistischer Putschversuch 15.06.1919",
+    "note": "",
+    "krp_event_id": "krp_event_id__84",
+    "tei_code": "<rs type=\"event\" ref=\"#krp_event_id__84\">",
+    "mpr_event_id": "",
+    "wikidata_url": "https://litkult1920er.aau.at/litkult-lexikon/putschversuch-15-juni-1919/",
+    "gnd_url": "",
+    "start_date": "1919-06-15",
+    "end_date": null,
+    "other_url": ""
+  },
+  "85": {
+    "id": 85,
+    "order": "20.00000000000000000000",
+    "label": "",
+    "note": "",
+    "krp_event_id": "krp_event_id__85",
+    "tei_code": "<rs type=\"event\" ref=\"#krp_event_id__84\">",
+    "mpr_event_id": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "start_date": null,
+    "end_date": null,
+    "other_url": ""
   }
 }
