@@ -1573,6 +1573,12 @@ in München</orgName>
         <org xml:id="krp_org_id__1022">
           <orgName>Militärtöchtererziehungsinstitut</orgName>
         </org>
+        <org xml:id="krp_org_id__1023">
+          <orgName>Obmännerkonferenz</orgName>
+        </org>
+        <org xml:id="krp_org_id__1024">
+          <orgName>Gesandtenkonferenz</orgName>
+        </org>
       </listOrg>
     </body>
   </text>

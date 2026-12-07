@@ -20,8 +20,8 @@
         <event xml:id="krp_event_id__1">
           <eventName>Sokolkongress</eventName>
         </event>
-        <event xml:id="krp_event_id__2">
-          <eventName>Länderkonferenz</eventName>
+        <event xml:id="krp_event_id__2" notBefore-iso="1919-01-31" notAfter-iso="1919-02-01" ref="https://anno.onb.ac.at/cgi-content/anno?aid=bbb&amp;datum=19190222&amp;seite=2&amp;zoom=33&amp;query=%22Dritte.%2BL%C3%A4nderkonferenz%22&amp;ref=anno-search">
+          <eventName>3. Länderkonferenz</eventName>
         </event>
         <event xml:id="krp_event_id__3">
           <eventName>Wiener Armenlotterie</eventName>
@@ -37,7 +37,7 @@
           <idno type="URL" subtype="WIKIDATA">http://www.wikidata.org/entity/Q4115189</idno>
           <idno type="URL" subtype="MPR">https://mpr.acdh.oeaw.ac.at/entity/19418/</idno>
         </event>
-        <event xml:id="krp_event_id__71">
+        <event xml:id="krp_event_id__71" notBefore-iso="1918-11-03">
           <eventName>Waffenstillstand von Villa Gusti</eventName>
         </event>
         <event xml:id="krp_event_id__72" notBefore-iso="1920-06-11" notAfter-iso="1920-06-11">
@@ -52,7 +52,7 @@
         <event xml:id="krp_event_id__76" notBefore-iso="1920-03-03" notAfter-iso="1920-03-03">
           <eventName>Vorfälle in Neunkirchen</eventName>
         </event>
-        <event xml:id="krp_event_id__77" notBefore-iso="1920-05-14" notAfter-iso="1920-05-14">
+        <event xml:id="krp_event_id__77" notBefore-iso="1920-05-14" notAfter-iso="1920-05-14" ref="https://anno.onb.ac.at/cgi-content/anno?aid=nwj&amp;datum=19200517&amp;query=%22Botschafterkonferenz%22&amp;ref=anno-search&amp;seite=1">
           <eventName>Botschafterkonferenz in Paris 14.05.1920</eventName>
         </event>
         <event xml:id="krp_event_id__78" notBefore-iso="1920-04-07" notAfter-iso="1920-04-12">
@@ -73,11 +73,26 @@
         <event xml:id="krp_event_id__83" notBefore-iso="1919-04-27">
           <eventName>Landtagswahl Vorarlberg 1919</eventName>
         </event>
-        <event xml:id="krp_event_id__84" notBefore-iso="1919-06-15">
+        <event xml:id="krp_event_id__84" notBefore-iso="1919-06-15" ref="https://litkult1920er.aau.at/litkult-lexikon/putschversuch-15-juni-1919/">
           <eventName>Kommunistischer Putschversuch 15.06.1919</eventName>
         </event>
-        <event xml:id="krp_event_id__85">
+        <event xml:id="krp_event_id__85" notBefore-iso="1919-01-29" notAfter-iso="1919-01-29">
+          <eventName>70. Sitzung des Staatsrates</eventName>
+        </event>
+        <event xml:id="krp_event_id__86" notBefore-iso="1919-07-01" notAfter-iso="1919-10-31" ref="https://anno.onb.ac.at/cgi-content/anno?aid=olz&amp;datum=19180727&amp;seite=1&amp;zoom=33&amp;query=%22Salzburger%2BVerhandlungen%22&amp;ref=anno-search">
+          <eventName>Salzburger Verhandlungen mit dem Deutschen Reich über Gestaltung der wirtschaftlichen Beziehungen</eventName>
+        </event>
+        <event xml:id="krp_event_id__87" notBefore-iso="1919-02-19" notAfter-iso="1919-03-02" ref="https://www.historisches-lexikon-bayerns.de/Lexikon/Anschlusspl%C3%A4ne_%C3%96sterreichs_und_%C3%B6sterreichischer_Bundesl%C3%A4nder_nach_1918#Der_Vereinigungsplan:_Das_Berliner_Protokoll_vom_2._M%C3%A4rz_1919">
+          <eventName>Berliner Verhandlungen</eventName>
+        </event>
+        <event xml:id="krp_event_id__88" notBefore-iso="1919-11-12">
+          <eventName>Gründung der Republik Deutschösterreich</eventName>
+        </event>
+        <event xml:id="krp_event_id__89">
           <eventName></eventName>
+        </event>
+        <event xml:id="krp_event_id__90" notBefore-iso="1919-03-04" notAfter-iso="1919-03-04">
+          <eventName>Sitzung der Gesandtenkonferenz</eventName>
         </event>
       </listEvent>
     </body>
