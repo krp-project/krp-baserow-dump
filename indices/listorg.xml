@@ -1579,6 +1579,9 @@ in München</orgName>
         <org xml:id="krp_org_id__1024">
           <orgName>Gesandtenkonferenz</orgName>
         </org>
+        <org xml:id="krp_org_id__1025">
+          <orgName>Volksbildungsamt</orgName>
+        </org>
       </listOrg>
     </body>
   </text>

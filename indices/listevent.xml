@@ -53,7 +53,7 @@
           <eventName>Vorfälle in Neunkirchen</eventName>
         </event>
         <event xml:id="krp_event_id__77" notBefore-iso="1920-05-14" notAfter-iso="1920-05-14" ref="https://anno.onb.ac.at/cgi-content/anno?aid=nwj&amp;datum=19200517&amp;query=%22Botschafterkonferenz%22&amp;ref=anno-search&amp;seite=1">
-          <eventName>Botschafterkonferenz in Paris 14.05.1920</eventName>
+          <eventName>Botschafterkonferenz in Paris</eventName>
         </event>
         <event xml:id="krp_event_id__78" notBefore-iso="1920-04-07" notAfter-iso="1920-04-12">
           <eventName>Verhandlungen mit der italienischen Regierung in Rom</eventName>
@@ -88,11 +88,20 @@
         <event xml:id="krp_event_id__88" notBefore-iso="1919-11-12">
           <eventName>Gründung der Republik Deutschösterreich</eventName>
         </event>
-        <event xml:id="krp_event_id__89">
-          <eventName></eventName>
+        <event xml:id="krp_event_id__89" ref="https://anno.onb.ac.at/cgi-content/anno?aid=aze&amp;datum=19190328&amp;seite=1&amp;zoom=33&amp;query=%22Streik%22%20%22Eisenbahn%22&amp;ref=anno-search">
+          <eventName>Eisenbahner-Streik</eventName>
         </event>
         <event xml:id="krp_event_id__90" notBefore-iso="1919-03-04" notAfter-iso="1919-03-04">
           <eventName>Sitzung der Gesandtenkonferenz</eventName>
+        </event>
+        <event xml:id="krp_event_id__91" ref="https://anno.onb.ac.at/cgi-content/anno?aid=aze&amp;datum=19190316&amp;seite=8&amp;zoom=33&amp;query=%22Lebensmittel%22&amp;ref=anno-search">
+          <eventName>Fahndung der Volkswehr nach Lebensmittel in Wien</eventName>
+        </event>
+        <event xml:id="krp_event_id__92" notBefore-iso="1919-04-05" ref="https://anno.onb.ac.at/cgi-content/anno?aid=knz&amp;datum=19190409&amp;seite=3&amp;zoom=33&amp;query=%224.%2BL%C3%A4nderkonferenz%22&amp;ref=anno-search">
+          <eventName>4. Länderkonferenz</eventName>
+        </event>
+        <event xml:id="krp_event_id__93" notBefore-iso="1919-05-20" ref="https://anno.onb.ac.at/cgi-content/anno?aid=nzg&amp;datum=19190521&amp;seite=2&amp;zoom=33&amp;query=%22L%C3%A4nderkonferenz%22%2B%22Sommerverkehr%22&amp;ref=anno-search">
+          <eventName>Länderkonferenz (Salzburg)</eventName>
         </event>
       </listEvent>
     </body>
