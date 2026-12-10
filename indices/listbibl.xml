@@ -1820,7 +1820,7 @@
           <biblScope unit="volume">3</biblScope>
           <biblScope unit="issue">14</biblScope>
           <biblScope unit="page" from="112" to="116">112-116</biblScope>
-          <ref target="www.example.org"/>
+          <ref target="http://www.example.org"/>
           <idno type="URL" subtype="MPR">https://mpr.acdh.oeaw.ac.at/entity/23512/</idno>
         </bibl>
         <bibl xml:id="krp_work_id__663" type="encyclopedia_entry">
@@ -1887,6 +1887,9 @@
           <date type="published" when-iso="1923"/>
           <biblScope unit="page">xvii-xviii</biblScope>
           <idno type="URL" subtype="MPR">https://mpr.acdh.oeaw.ac.at/entity/23512/</idno>
+        </bibl>
+        <bibl xml:id="krp_work_id__665">
+          <title>Gesetz, womit Maßnahmen zur Erleichterung des Übertrittes von Zivilstaatsangestellten in den dauernden Ruhestand getroffen werden. (Pensionsbegünstigungsgesetz.)</title>
         </bibl>
       </listBibl>
     </body>
