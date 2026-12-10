@@ -1821,6 +1821,7 @@
           <biblScope unit="issue">14</biblScope>
           <biblScope unit="page" from="112" to="116">112-116</biblScope>
           <ref target="http://www.example.org"/>
+          <date type="accessed" when-iso="2026-12-10"/>
           <idno type="URL" subtype="MPR">https://mpr.acdh.oeaw.ac.at/entity/23512/</idno>
         </bibl>
         <bibl xml:id="krp_work_id__663" type="encyclopedia_entry">
@@ -1886,6 +1887,8 @@
           <publisher ref="#krp_org_id__93">Arbeiter-Unfallversicherungsanstalt</publisher>
           <date type="published" when-iso="1923"/>
           <biblScope unit="page">xvii-xviii</biblScope>
+          <idno type="URL" subtype="DOI">https://doi.org/10.1093/llc/fqad037</idno>
+          <date type="accessed" when-iso="2026-12-10"/>
           <idno type="URL" subtype="MPR">https://mpr.acdh.oeaw.ac.at/entity/23512/</idno>
         </bibl>
         <bibl xml:id="krp_work_id__665">
