@@ -101,7 +101,13 @@
     "mpr_org_id": null,
     "gnd_url": "https://d-nb.info/gnd/32537-5",
     "wikidata_url": "https://www.wikidata.org/wiki/Q699551",
-    "works": []
+    "works": [
+      {
+        "id": 661,
+        "value": "Test book",
+        "order": "565.00000000000000000000"
+      }
+    ]
   },
   "93": {
     "id": 93,
@@ -114,7 +120,13 @@
     "mpr_org_id": null,
     "gnd_url": "",
     "wikidata_url": "",
-    "works": []
+    "works": [
+      {
+        "id": 664,
+        "value": "Test contribution",
+        "order": "568.00000000000000000000"
+      }
+    ]
   },
   "94": {
     "id": 94,
@@ -127,7 +139,13 @@
     "mpr_org_id": null,
     "gnd_url": "",
     "wikidata_url": "",
-    "works": []
+    "works": [
+      {
+        "id": 662,
+        "value": "Test article",
+        "order": "566.00000000000000000000"
+      }
+    ]
   },
   "8": {
     "id": 8,
@@ -6555,6 +6573,32 @@
     "source": "",
     "krp_org_id": "krp_org_id__1025",
     "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__1025\"></rs>",
+    "mpr_org_id": "",
+    "gnd_url": "",
+    "wikidata_url": "",
+    "works": []
+  },
+  "1026": {
+    "id": 1026,
+    "order": "527.00000000000000000000",
+    "label": "Direktion der niederösterreichischen Landesversicherungsanstalten",
+    "note": "",
+    "source": "",
+    "krp_org_id": "krp_org_id__1026",
+    "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__1026\"></rs>",
+    "mpr_org_id": "",
+    "gnd_url": "",
+    "wikidata_url": "",
+    "works": []
+  },
+  "1027": {
+    "id": 1027,
+    "order": "528.00000000000000000000",
+    "label": "Arbeiterrat für das Wiener Arsenal",
+    "note": "",
+    "source": "",
+    "krp_org_id": "krp_org_id__1027",
+    "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__1027\"></rs>",
     "mpr_org_id": "",
     "gnd_url": "",
     "wikidata_url": "",

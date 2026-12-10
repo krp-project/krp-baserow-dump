@@ -390,5 +390,19 @@
     "start_date": "1919-05-20",
     "end_date": null,
     "other_url": "https://anno.onb.ac.at/cgi-content/anno?aid=nzg&datum=19190521&seite=2&zoom=33&query=%22L%C3%A4nderkonferenz%22%2B%22Sommerverkehr%22&ref=anno-search"
+  },
+  "94": {
+    "id": 94,
+    "order": "29.00000000000000000000",
+    "label": "Doppelmord im Wiener Arsenal",
+    "note": "",
+    "krp_event_id": "krp_event_id__94",
+    "tei_code": "<rs type=\"event\" ref=\"#krp_event_id__94\">",
+    "mpr_event_id": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "start_date": "1919-07-10",
+    "end_date": null,
+    "other_url": "https://anno.onb.ac.at/cgi-content/anno?aid=iwe&datum=19190712&seite=6&zoom=33&query=%22Mord%22%2B%22Arsenal%22&ref=anno-search"
   }
 }
