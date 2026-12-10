@@ -103,6 +103,9 @@
         <event xml:id="krp_event_id__93" notBefore-iso="1919-05-20" ref="https://anno.onb.ac.at/cgi-content/anno?aid=nzg&amp;datum=19190521&amp;seite=2&amp;zoom=33&amp;query=%22L%C3%A4nderkonferenz%22%2B%22Sommerverkehr%22&amp;ref=anno-search">
           <eventName>Länderkonferenz (Salzburg)</eventName>
         </event>
+        <event xml:id="krp_event_id__94" notBefore-iso="1919-07-10" ref="https://anno.onb.ac.at/cgi-content/anno?aid=iwe&amp;datum=19190712&amp;seite=6&amp;zoom=33&amp;query=%22Mord%22%2B%22Arsenal%22&amp;ref=anno-search">
+          <eventName>Doppelmord im Wiener Arsenal</eventName>
+        </event>
       </listEvent>
     </body>
   </text>

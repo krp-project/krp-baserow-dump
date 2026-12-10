@@ -1582,6 +1582,12 @@ in München</orgName>
         <org xml:id="krp_org_id__1025">
           <orgName>Volksbildungsamt</orgName>
         </org>
+        <org xml:id="krp_org_id__1026">
+          <orgName>Direktion der niederösterreichischen Landesversicherungsanstalten</orgName>
+        </org>
+        <org xml:id="krp_org_id__1027">
+          <orgName>Arbeiterrat für das Wiener Arsenal</orgName>
+        </org>
       </listOrg>
     </body>
   </text>
