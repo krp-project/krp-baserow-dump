@@ -1789,110 +1789,14 @@
         <bibl xml:id="krp_work_id__660">
           <title>Gesetz vom 19. März 1919, betreffend die Trennung der Katastralgemeinde Wolfsbrunn von der Ortsgemeinde Sonnberg und deren Erhebung zur selbständigen Ortsgemeinde</title>
         </bibl>
-        <bibl xml:id="krp_work_id__661" type="book">
-          <author ref="#krp_person_id__4" n="1">
-            <persName>
-              <forename>Julius</forename>
-              <surname>Deutsch</surname>
-            </persName>
-          </author>
-          <title level="m">Test book</title>
-          <title level="s">Test series</title>
-          <biblScope unit="volume">4</biblScope>
-          <publisher ref="#krp_org_id__7">Daimler-Motoren-AG</publisher>
-          <date type="published" when-iso="1920"/>
-          <idno type="ISBN">1234567890</idno>
-          <idno type="URL" subtype="DOI">https://doi.org/10.1093/llc/fqad037</idno>
-          <date type="accessed" when-iso="2026-12-10"/>
-          <idno type="URL" subtype="MPR">https://mpr.acdh.oeaw.ac.at/entity/23512/</idno>
-        </bibl>
-        <bibl xml:id="krp_work_id__662" type="article_in_journal">
-          <author ref="#krp_person_id__6" n="1">
-            <persName>
-              <forename>Matthias</forename>
-              <surname>Eldersch</surname>
-            </persName>
-          </author>
-          <title level="a">Test article</title>
-          <title level="j">Test journal</title>
-          <publisher ref="#krp_org_id__94">Deutschösterreichische Lebensmitteleinfuhrstelle (Dölest)</publisher>
-          <date type="published" when-iso="1921"/>
-          <biblScope unit="volume">3</biblScope>
-          <biblScope unit="issue">14</biblScope>
-          <biblScope unit="page" from="112" to="116">112-116</biblScope>
-          <ref target="http://www.example.org"/>
-          <date type="accessed" when-iso="2026-12-10"/>
-          <idno type="URL" subtype="MPR">https://mpr.acdh.oeaw.ac.at/entity/23512/</idno>
-        </bibl>
-        <bibl xml:id="krp_work_id__663" type="encyclopedia_entry">
-          <author ref="#krp_person_id__475" n="1">
-            <persName>
-              <forename>Achilles</forename>
-              <surname>Decker</surname>
-            </persName>
-          </author>
-          <title level="a">Test entry</title>
-          <editor ref="#krp_person_id__2" n="1">
-            <persName>
-              <forename>Eugen</forename>
-              <surname>Beck</surname>
-            </persName>
-          </editor>
-          <editor ref="#krp_person_id__39" n="2">
-            <persName>
-              <forename>Viktor</forename>
-              <surname>Brauneis</surname>
-            </persName>
-          </editor>
-          <title level="m">Some lexicon</title>
-          <date type="published" when-iso="1922"/>
-          <biblScope unit="page" from="114" to="114">114</biblScope>
-          <idno type="URL" subtype="MPR">https://mpr.acdh.oeaw.ac.at/entity/23512/</idno>
-        </bibl>
-        <bibl xml:id="krp_work_id__664" type="article_in_collection">
-          <author ref="#krp_person_id__7" n="1">
-            <persName>
-              <forename>Wilhelm</forename>
-              <surname>Ellenbogen</surname>
-            </persName>
-          </author>
-          <title level="a">Test contribution</title>
-          <editor ref="#krp_person_id__1" n="1">
-            <persName>
-              <forename>Otto</forename>
-              <surname>Bauer</surname>
-            </persName>
-          </editor>
-          <editor ref="#krp_person_id__475" n="2">
-            <persName>
-              <forename>Achilles</forename>
-              <surname>Decker</surname>
-            </persName>
-          </editor>
-          <editor ref="#krp_person_id__5" n="3">
-            <persName>
-              <forename>Arnold</forename>
-              <surname>Eisler</surname>
-            </persName>
-          </editor>
-          <editor ref="#krp_person_id__6" n="4">
-            <persName>
-              <forename>Matthias</forename>
-              <surname>Eldersch</surname>
-            </persName>
-          </editor>
-          <title level="m">Some collection</title>
-          <title level="s">Some series</title>
-          <biblScope unit="volume">IV</biblScope>
-          <publisher ref="#krp_org_id__93">Arbeiter-Unfallversicherungsanstalt</publisher>
-          <date type="published" when-iso="1923"/>
-          <biblScope unit="page">xvii-xviii</biblScope>
-          <idno type="URL" subtype="DOI">https://doi.org/10.1093/llc/fqad037</idno>
-          <date type="accessed" when-iso="2026-12-10"/>
-          <idno type="URL" subtype="MPR">https://mpr.acdh.oeaw.ac.at/entity/23512/</idno>
-        </bibl>
         <bibl xml:id="krp_work_id__665">
           <title>Gesetz, womit Maßnahmen zur Erleichterung des Übertrittes von Zivilstaatsangestellten in den dauernden Ruhestand getroffen werden. (Pensionsbegünstigungsgesetz.)</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__666">
+          <title>Vollzugsanweisung des Staatsamtes für Justiz im Einvernehmen mit dem Staatsamte der Finanzen über die Gebühren der Diener und Zustellboten für Zustellungen und andere Amtshandlungen in Strafsachen</title>
+        </bibl>
+        <bibl xml:id="krp_work_id__667">
+          <title>Gesetz über die einmalige große Vermögensabgabe</title>
         </bibl>
       </listBibl>
     </body>
