@@ -69,20 +69,6 @@
     "end_date": null,
     "other_url": ""
   },
-  "70": {
-    "id": 70,
-    "order": "6.00000000000000000000",
-    "label": "Test Event (TO BE DELETED)",
-    "note": "",
-    "krp_event_id": "krp_event_id__70",
-    "tei_code": "",
-    "mpr_event_id": "19418",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q4115189",
-    "gnd_url": "",
-    "start_date": "2026-11-18",
-    "end_date": "2026-11-19",
-    "other_url": "https://www.example.org"
-  },
   "71": {
     "id": 71,
     "order": "7.00000000000000000000",
