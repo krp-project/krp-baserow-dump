@@ -15142,7 +15142,7 @@
     "issn": "123456",
     "isbn": null,
     "url": "http://www.example.org",
-    "accessed": null
+    "accessed": "2026-12-10"
   },
   "663": {
     "id": 663,
@@ -15250,11 +15250,11 @@
     ],
     "series": "Some series",
     "series_number": "IV",
-    "doi": "",
+    "doi": "https://doi.org/10.1093/llc/fqad037",
     "issn": null,
     "isbn": null,
     "url": "",
-    "accessed": null
+    "accessed": "2026-12-10"
   },
   "665": {
     "id": 665,
