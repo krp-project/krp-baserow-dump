@@ -15058,204 +15058,6 @@
     "url": "",
     "accessed": null
   },
-  "661": {
-    "id": 661,
-    "order": "565.00000000000000000000",
-    "label": "Test book",
-    "note": "",
-    "krp_work_id": "krp_work_id__661",
-    "source": "",
-    "mpr_work_id": "23512",
-    "tei-code": "",
-    "item_type": {
-      "id": 24557,
-      "value": "book",
-      "color": "darker-yellow"
-    },
-    "author": [
-      {
-        "id": 4,
-        "value": "Deutsch, Julius Dr.",
-        "order": "4.00000000000000000000"
-      }
-    ],
-    "contributor": [],
-    "editor": [],
-    "publication_title": "",
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "date": "1920",
-    "publisher": [
-      {
-        "id": 7,
-        "value": "Daimler-Motoren-AG",
-        "order": "7.00000000000000000000"
-      }
-    ],
-    "series": "Test series",
-    "series_number": "4",
-    "doi": "https://doi.org/10.1093/llc/fqad037",
-    "issn": null,
-    "isbn": "1234567890",
-    "url": "",
-    "accessed": "2026-12-10"
-  },
-  "662": {
-    "id": 662,
-    "order": "566.00000000000000000000",
-    "label": "Test article",
-    "note": "",
-    "krp_work_id": "krp_work_id__662",
-    "source": "",
-    "mpr_work_id": "23512",
-    "tei-code": "",
-    "item_type": {
-      "id": 25853,
-      "value": "article_in_journal",
-      "color": "darker-blue"
-    },
-    "author": [
-      {
-        "id": 6,
-        "value": "Eldersch, Matthias",
-        "order": "6.00000000000000000000"
-      }
-    ],
-    "contributor": [],
-    "editor": [],
-    "publication_title": "Test journal",
-    "volume": "3",
-    "issue": "14",
-    "pages": "112-116",
-    "date": "1921",
-    "publisher": [
-      {
-        "id": 94,
-        "value": "Deutschösterreichische Lebensmitteleinfuhrstelle (Dölest)",
-        "order": "7.66666666666666696273"
-      }
-    ],
-    "series": "",
-    "series_number": "",
-    "doi": "",
-    "issn": "123456",
-    "isbn": null,
-    "url": "http://www.example.org",
-    "accessed": "2026-12-10"
-  },
-  "663": {
-    "id": 663,
-    "order": "567.00000000000000000000",
-    "label": "Test entry",
-    "note": "",
-    "krp_work_id": "krp_work_id__663",
-    "source": "",
-    "mpr_work_id": "23512",
-    "tei-code": "",
-    "item_type": {
-      "id": 25855,
-      "value": "encyclopedia_entry",
-      "color": "dark-blue"
-    },
-    "author": [
-      {
-        "id": 475,
-        "value": "Decker, Achilles",
-        "order": "3.66666666666666651864"
-      }
-    ],
-    "contributor": [],
-    "editor": [
-      {
-        "id": 2,
-        "value": "Beck, Eugen [Ritter von Mannagetta und Lerchenau] Dr.",
-        "order": "2.00000000000000000000"
-      },
-      {
-        "id": 39,
-        "value": "Brauneis, Viktor Dr.",
-        "order": "3.50000000000000000000"
-      }
-    ],
-    "publication_title": "Some lexicon",
-    "volume": "",
-    "issue": "",
-    "pages": "114",
-    "date": "1922",
-    "publisher": [],
-    "series": "",
-    "series_number": "",
-    "doi": "",
-    "issn": null,
-    "isbn": null,
-    "url": "",
-    "accessed": null
-  },
-  "664": {
-    "id": 664,
-    "order": "568.00000000000000000000",
-    "label": "Test contribution",
-    "note": "",
-    "krp_work_id": "krp_work_id__664",
-    "source": "",
-    "mpr_work_id": "23512",
-    "tei-code": "",
-    "item_type": {
-      "id": 25852,
-      "value": "article_in_collection",
-      "color": "pink"
-    },
-    "author": [
-      {
-        "id": 7,
-        "value": "Ellenbogen, Wilhelm Dr.",
-        "order": "7.00000000000000000000"
-      }
-    ],
-    "contributor": [],
-    "editor": [
-      {
-        "id": 1,
-        "value": "Bauer, Otto Dr.",
-        "order": "1.00000000000000000000"
-      },
-      {
-        "id": 475,
-        "value": "Decker, Achilles",
-        "order": "3.66666666666666651864"
-      },
-      {
-        "id": 5,
-        "value": "Eisler, Arnold Dr.",
-        "order": "5.00000000000000000000"
-      },
-      {
-        "id": 6,
-        "value": "Eldersch, Matthias",
-        "order": "6.00000000000000000000"
-      }
-    ],
-    "publication_title": "Some collection",
-    "volume": "",
-    "issue": "",
-    "pages": "xvii-xviii",
-    "date": "1923",
-    "publisher": [
-      {
-        "id": 93,
-        "value": "Arbeiter-Unfallversicherungsanstalt",
-        "order": "7.50000000000000000000"
-      }
-    ],
-    "series": "Some series",
-    "series_number": "IV",
-    "doi": "https://doi.org/10.1093/llc/fqad037",
-    "issn": null,
-    "isbn": null,
-    "url": "",
-    "accessed": "2026-12-10"
-  },
   "665": {
     "id": 665,
     "order": "569.00000000000000000000",
@@ -15265,6 +15067,60 @@
     "source": "https://alex.onb.ac.at/cgi-content/alex?aid=sgb&datum=19190004&seite=00001018&",
     "mpr_work_id": "",
     "tei-code": "<rs type=\"work\" ref=\"#krp_work_id__665\">",
+    "item_type": null,
+    "author": [],
+    "contributor": [],
+    "editor": [],
+    "publication_title": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "date": "",
+    "publisher": [],
+    "series": "",
+    "series_number": "",
+    "doi": "",
+    "issn": null,
+    "isbn": null,
+    "url": "",
+    "accessed": null
+  },
+  "666": {
+    "id": 666,
+    "order": "570.00000000000000000000",
+    "label": "Vollzugsanweisung des Staatsamtes für Justiz im Einvernehmen mit dem Staatsamte der Finanzen über die Gebühren der Diener und Zustellboten für Zustellungen und andere Amtshandlungen in Strafsachen",
+    "note": "StGBl. 360/1919",
+    "krp_work_id": "krp_work_id__666",
+    "source": "https://alex.onb.ac.at/cgi-content/alex?aid=sgb&datum=19190004&seite=00000863&",
+    "mpr_work_id": "",
+    "tei-code": "<rs type=\"work\" ref=\"#krp_work_id__666\">",
+    "item_type": null,
+    "author": [],
+    "contributor": [],
+    "editor": [],
+    "publication_title": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "date": "",
+    "publisher": [],
+    "series": "",
+    "series_number": "",
+    "doi": "",
+    "issn": null,
+    "isbn": null,
+    "url": "",
+    "accessed": null
+  },
+  "667": {
+    "id": 667,
+    "order": "571.00000000000000000000",
+    "label": "Gesetz über die einmalige große Vermögensabgabe",
+    "note": "StGBl. 371/1920",
+    "krp_work_id": "krp_work_id__667",
+    "source": "https://alex.onb.ac.at/cgi-content/alex?aid=sgb&datum=19200004&seite=00001509",
+    "mpr_work_id": "",
+    "tei-code": "<rs type=\"work\" ref=\"#krp_work_id__667\">",
     "item_type": null,
     "author": [],
     "contributor": [],

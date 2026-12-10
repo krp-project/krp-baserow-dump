@@ -47,13 +47,7 @@
     "mpr_person_id": "0",
     "works": [],
     "works - contributor": [],
-    "works - editor": [
-      {
-        "id": 664,
-        "value": "Test contribution",
-        "order": "568.00000000000000000000"
-      }
-    ]
+    "works - editor": []
   },
   "2": {
     "id": 2,
@@ -75,13 +69,7 @@
     "mpr_person_id": "0",
     "works": [],
     "works - contributor": [],
-    "works - editor": [
-      {
-        "id": 663,
-        "value": "Test entry",
-        "order": "567.00000000000000000000"
-      }
-    ]
+    "works - editor": []
   },
   "3": {
     "id": 3,
@@ -137,13 +125,7 @@
     "mpr_person_id": "0",
     "works": [],
     "works - contributor": [],
-    "works - editor": [
-      {
-        "id": 663,
-        "value": "Test entry",
-        "order": "567.00000000000000000000"
-      }
-    ]
+    "works - editor": []
   },
   "475": {
     "id": 475,
@@ -163,21 +145,9 @@
     "place_of_birth": [],
     "place_of_death": [],
     "mpr_person_id": "0",
-    "works": [
-      {
-        "id": 663,
-        "value": "Test entry",
-        "order": "567.00000000000000000000"
-      }
-    ],
+    "works": [],
     "works - contributor": [],
-    "works - editor": [
-      {
-        "id": 664,
-        "value": "Test contribution",
-        "order": "568.00000000000000000000"
-      }
-    ]
+    "works - editor": []
   },
   "4": {
     "id": 4,
@@ -203,13 +173,7 @@
       }
     ],
     "mpr_person_id": "0",
-    "works": [
-      {
-        "id": 661,
-        "value": "Test book",
-        "order": "565.00000000000000000000"
-      }
-    ],
+    "works": [],
     "works - contributor": [],
     "works - editor": []
   },
@@ -233,13 +197,7 @@
     "mpr_person_id": "0",
     "works": [],
     "works - contributor": [],
-    "works - editor": [
-      {
-        "id": 664,
-        "value": "Test contribution",
-        "order": "568.00000000000000000000"
-      }
-    ]
+    "works - editor": []
   },
   "6": {
     "id": 6,
@@ -265,21 +223,9 @@
       }
     ],
     "mpr_person_id": "0",
-    "works": [
-      {
-        "id": 662,
-        "value": "Test article",
-        "order": "566.00000000000000000000"
-      }
-    ],
+    "works": [],
     "works - contributor": [],
-    "works - editor": [
-      {
-        "id": 664,
-        "value": "Test contribution",
-        "order": "568.00000000000000000000"
-      }
-    ]
+    "works - editor": []
   },
   "7": {
     "id": 7,
@@ -299,13 +245,7 @@
     "place_of_birth": [],
     "place_of_death": [],
     "mpr_person_id": "0",
-    "works": [
-      {
-        "id": 664,
-        "value": "Test contribution",
-        "order": "568.00000000000000000000"
-      }
-    ],
+    "works": [],
     "works - contributor": [],
     "works - editor": []
   },

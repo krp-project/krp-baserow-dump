@@ -101,13 +101,7 @@
     "mpr_org_id": null,
     "gnd_url": "https://d-nb.info/gnd/32537-5",
     "wikidata_url": "https://www.wikidata.org/wiki/Q699551",
-    "works": [
-      {
-        "id": 661,
-        "value": "Test book",
-        "order": "565.00000000000000000000"
-      }
-    ]
+    "works": []
   },
   "93": {
     "id": 93,
@@ -120,13 +114,7 @@
     "mpr_org_id": null,
     "gnd_url": "",
     "wikidata_url": "",
-    "works": [
-      {
-        "id": 664,
-        "value": "Test contribution",
-        "order": "568.00000000000000000000"
-      }
-    ]
+    "works": []
   },
   "94": {
     "id": 94,
@@ -139,13 +127,7 @@
     "mpr_org_id": null,
     "gnd_url": "",
     "wikidata_url": "",
-    "works": [
-      {
-        "id": 662,
-        "value": "Test article",
-        "order": "566.00000000000000000000"
-      }
-    ]
+    "works": []
   },
   "8": {
     "id": 8,
