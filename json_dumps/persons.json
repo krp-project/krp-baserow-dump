@@ -12436,5 +12436,27 @@
     ],
     "works - contributor": [],
     "works - editor": []
+  },
+  "1267": {
+    "id": 1267,
+    "order": "499.00000000000000000000",
+    "label": "Beck, Max Wladimir [von]",
+    "note": "",
+    "gnd_url": "https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=nid%3D118654373",
+    "occupation": "Präsident des Staatsrechnungshof",
+    "source": "",
+    "krp_person_id": "krp_person_id__1267",
+    "wikidata_url": "",
+    "date_of_birth": null,
+    "date_of_death": null,
+    "Geburtsort": "",
+    "Sterbeort": "",
+    "tei_code": "<rs type=\"person\" ref=\"#krp_person_id__1267\"></rs>",
+    "place_of_birth": [],
+    "place_of_death": [],
+    "mpr_person_id": "0",
+    "works": [],
+    "works - contributor": [],
+    "works - editor": []
   }
 }

@@ -6585,5 +6585,18 @@
     "gnd_url": "",
     "wikidata_url": "",
     "works": []
+  },
+  "1028": {
+    "id": 1028,
+    "order": "529.00000000000000000000",
+    "label": "Westungarisches Aktionskomitee",
+    "note": "",
+    "source": "",
+    "krp_org_id": "krp_org_id__1028",
+    "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__1028\"></rs>",
+    "mpr_org_id": "",
+    "gnd_url": "",
+    "wikidata_url": "",
+    "works": []
   }
 }

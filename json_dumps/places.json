@@ -6200,5 +6200,19 @@
     "gnd_url": "",
     "latitude": "47.21667",
     "longitude": "15.63333"
+  },
+  "821": {
+    "id": 821,
+    "order": "453.00000000000000000000",
+    "label": "Spittal an der Drau",
+    "krp_place_id": "krp_place_id__821",
+    "alternative_name": "",
+    "tei_code": "<rs type=\"place\" ref=\"#krp_place_id__821\"></rs>",
+    "mpr_place_id": "",
+    "geonames_url": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "latitude": "",
+    "longitude": ""
   }
 }

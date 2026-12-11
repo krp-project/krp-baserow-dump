@@ -390,5 +390,33 @@
     "start_date": "1919-07-10",
     "end_date": null,
     "other_url": "https://anno.onb.ac.at/cgi-content/anno?aid=iwe&datum=19190712&seite=6&zoom=33&query=%22Mord%22%2B%22Arsenal%22&ref=anno-search"
+  },
+  "95": {
+    "id": 95,
+    "order": "30.00000000000000000000",
+    "label": "Konferenz über die lokale Regelung der Warenein- und -ausfuhr in Steiermark",
+    "note": "",
+    "krp_event_id": "krp_event_id__95",
+    "tei_code": "<rs type=\"event\" ref=\"#krp_event_id__95\">",
+    "mpr_event_id": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "start_date": null,
+    "end_date": null,
+    "other_url": ""
+  },
+  "96": {
+    "id": 96,
+    "order": "31.00000000000000000000",
+    "label": "Auflösung des Deutschen Bundes",
+    "note": "",
+    "krp_event_id": "krp_event_id__96",
+    "tei_code": "<rs type=\"event\" ref=\"#krp_event_id__96\">",
+    "mpr_event_id": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "start_date": "1866-08-24",
+    "end_date": null,
+    "other_url": ""
   }
 }
