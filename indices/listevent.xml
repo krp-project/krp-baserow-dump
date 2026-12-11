@@ -101,6 +101,12 @@
         <event xml:id="krp_event_id__94" notBefore-iso="1919-07-10" ref="https://anno.onb.ac.at/cgi-content/anno?aid=iwe&amp;datum=19190712&amp;seite=6&amp;zoom=33&amp;query=%22Mord%22%2B%22Arsenal%22&amp;ref=anno-search">
           <eventName>Doppelmord im Wiener Arsenal</eventName>
         </event>
+        <event xml:id="krp_event_id__95">
+          <eventName>Konferenz über die lokale Regelung der Warenein- und -ausfuhr in Steiermark</eventName>
+        </event>
+        <event xml:id="krp_event_id__96" notBefore-iso="1866-08-24">
+          <eventName>Auflösung des Deutschen Bundes</eventName>
+        </event>
       </listEvent>
     </body>
   </text>

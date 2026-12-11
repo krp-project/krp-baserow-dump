@@ -3070,6 +3070,9 @@
           <idno type="URL" subtype="GEONAMES">https://sws.geonames.org/2761528/</idno>
           <idno type="URL" subtype="WIKIDATA">http://www.wikidata.org/entity/Q91243160</idno>
         </place>
+        <place xml:id="krp_place_id__821">
+          <placeName>Spittal an der Drau</placeName>
+        </place>
       </listPlace>
     </body>
   </text>

@@ -3951,6 +3951,11 @@
         <person xml:id="krp_person_id__1265">
           <persName>Bruckmüller, Ernst</persName>
         </person>
+        <person xml:id="krp_person_id__1267">
+          <persName>Beck, Max Wladimir [von]</persName>
+          <occupation>Präsident des Staatsrechnungshof</occupation>
+          <idno type="URL" subtype="GND">https://portal.dnb.de/opac.htm?method=simpleSearch&amp;cqlMode=true&amp;query=nid%3D118654373</idno>
+        </person>
       </listPerson>
     </body>
   </text>
