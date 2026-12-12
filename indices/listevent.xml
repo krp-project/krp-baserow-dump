@@ -107,6 +107,9 @@
         <event xml:id="krp_event_id__96" notBefore-iso="1866-08-24">
           <eventName>Auflösung des Deutschen Bundes</eventName>
         </event>
+        <event xml:id="krp_event_id__97" notBefore-iso="1919-08-31">
+          <eventName>Sitzung der Gesandtenkonferenz</eventName>
+        </event>
       </listEvent>
     </body>
   </text>
