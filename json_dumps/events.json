@@ -418,5 +418,19 @@
     "start_date": "1866-08-24",
     "end_date": null,
     "other_url": ""
+  },
+  "97": {
+    "id": 97,
+    "order": "32.00000000000000000000",
+    "label": "Sitzung der Gesandtenkonferenz",
+    "note": "",
+    "krp_event_id": "krp_event_id__97",
+    "tei_code": "<rs type=\"event\" ref=\"#krp_event_id__97\">",
+    "mpr_event_id": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "start_date": "1919-08-31",
+    "end_date": null,
+    "other_url": ""
   }
 }
