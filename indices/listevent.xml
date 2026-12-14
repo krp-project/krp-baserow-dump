@@ -110,6 +110,15 @@
         <event xml:id="krp_event_id__97" notBefore-iso="1919-08-31">
           <eventName>Sitzung der Gesandtenkonferenz</eventName>
         </event>
+        <event xml:id="krp_event_id__98" notBefore-iso="1919-09-15" ref="https://b-vg.acdh.oeaw.ac.at/bv_doc_id__60.html?historical_pagecounter=on&amp;comment_toggler=on&amp;genetic_toggler=on&amp;correction_toggler=on">
+          <eventName>6. Länderkonferenz</eventName>
+        </event>
+        <event xml:id="krp_event_id__99" notBefore-iso="1918-11-26">
+          <eventName>Sitzung des Staatsrates</eventName>
+        </event>
+        <event xml:id="krp_event_id__100" notBefore-iso="1876-12-03">
+          <eventName>Vertrag vom 3. Dezember 1876 zwischen Liechtenstein und Österreich-Ungarn</eventName>
+        </event>
       </listEvent>
     </body>
   </text>
