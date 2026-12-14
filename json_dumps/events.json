@@ -432,5 +432,47 @@
     "start_date": "1919-08-31",
     "end_date": null,
     "other_url": ""
+  },
+  "98": {
+    "id": 98,
+    "order": "33.00000000000000000000",
+    "label": "6. Länderkonferenz",
+    "note": "",
+    "krp_event_id": "krp_event_id__98",
+    "tei_code": "<rs type=\"event\" ref=\"#krp_event_id__98\">",
+    "mpr_event_id": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "start_date": "1919-09-15",
+    "end_date": null,
+    "other_url": "https://b-vg.acdh.oeaw.ac.at/bv_doc_id__60.html?historical_pagecounter=on&comment_toggler=on&genetic_toggler=on&correction_toggler=on"
+  },
+  "99": {
+    "id": 99,
+    "order": "34.00000000000000000000",
+    "label": "Sitzung des Staatsrates",
+    "note": "",
+    "krp_event_id": "krp_event_id__99",
+    "tei_code": "<rs type=\"event\" ref=\"#krp_event_id__99\">",
+    "mpr_event_id": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "start_date": "1918-11-26",
+    "end_date": null,
+    "other_url": ""
+  },
+  "100": {
+    "id": 100,
+    "order": "35.00000000000000000000",
+    "label": "Vertrag vom 3. Dezember 1876 zwischen Liechtenstein und Österreich-Ungarn",
+    "note": "",
+    "krp_event_id": "krp_event_id__100",
+    "tei_code": "<rs type=\"event\" ref=\"#krp_event_id__100\">",
+    "mpr_event_id": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "start_date": "1876-12-03",
+    "end_date": null,
+    "other_url": ""
   }
 }
