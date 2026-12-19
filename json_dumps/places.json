@@ -6214,5 +6214,47 @@
     "gnd_url": "",
     "latitude": "",
     "longitude": ""
+  },
+  "854": {
+    "id": 854,
+    "order": "454.00000000000000000000",
+    "label": "Orth an der Donau",
+    "krp_place_id": "krp_place_id__854",
+    "alternative_name": "",
+    "tei_code": "<rs type=\"place\" ref=\"#krp_place_id__854\"></rs>",
+    "mpr_place_id": "",
+    "geonames_url": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "latitude": "",
+    "longitude": ""
+  },
+  "855": {
+    "id": 855,
+    "order": "455.00000000000000000000",
+    "label": "Scharfeneck",
+    "krp_place_id": "krp_place_id__855",
+    "alternative_name": "",
+    "tei_code": "<rs type=\"place\" ref=\"#krp_place_id__855\"></rs>",
+    "mpr_place_id": "",
+    "geonames_url": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "latitude": "",
+    "longitude": ""
+  },
+  "856": {
+    "id": 856,
+    "order": "456.00000000000000000000",
+    "label": "Mannersdorf",
+    "krp_place_id": "krp_place_id__856",
+    "alternative_name": "",
+    "tei_code": "<rs type=\"place\" ref=\"#krp_place_id__856\"></rs>",
+    "mpr_place_id": "",
+    "geonames_url": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "latitude": "",
+    "longitude": ""
   }
 }
