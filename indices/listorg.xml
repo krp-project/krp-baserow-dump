@@ -1591,6 +1591,12 @@ in München</orgName>
         <org xml:id="krp_org_id__1029">
           <orgName>Staatssiegelamt</orgName>
         </org>
+        <org xml:id="krp_org_id__1063">
+          <orgName>Verteilungskommission</orgName>
+        </org>
+        <org xml:id="krp_org_id__1064">
+          <orgName></orgName>
+        </org>
       </listOrg>
     </body>
   </text>

@@ -119,6 +119,9 @@
         <event xml:id="krp_event_id__100" notBefore-iso="1876-12-03">
           <eventName>Vertrag vom 3. Dezember 1876 zwischen Liechtenstein und Österreich-Ungarn</eventName>
         </event>
+        <event xml:id="krp_event_id__133">
+          <eventName></eventName>
+        </event>
       </listEvent>
     </body>
   </text>
