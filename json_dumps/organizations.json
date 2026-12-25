@@ -6598,5 +6598,31 @@
     "gnd_url": "",
     "wikidata_url": "",
     "works": []
+  },
+  "1063": {
+    "id": 1063,
+    "order": "531.00000000000000000000",
+    "label": "Verteilungskommission",
+    "note": "",
+    "source": "",
+    "krp_org_id": "krp_org_id__1063",
+    "tei_code": "<rs type=\"org\" ref=\"#krp_org_id__1063\"></rs>",
+    "mpr_org_id": "",
+    "gnd_url": "",
+    "wikidata_url": "",
+    "works": []
+  },
+  "1064": {
+    "id": 1064,
+    "order": "532.00000000000000000000",
+    "label": "",
+    "note": "",
+    "source": "",
+    "krp_org_id": "krp_org_id__1064",
+    "tei_code": "",
+    "mpr_org_id": "",
+    "gnd_url": "",
+    "wikidata_url": "",
+    "works": []
   }
 }

@@ -474,5 +474,19 @@
     "start_date": "1876-12-03",
     "end_date": null,
     "other_url": ""
+  },
+  "133": {
+    "id": 133,
+    "order": "36.00000000000000000000",
+    "label": "",
+    "note": "",
+    "krp_event_id": "krp_event_id__133",
+    "tei_code": "",
+    "mpr_event_id": "",
+    "wikidata_url": "",
+    "gnd_url": "",
+    "start_date": null,
+    "end_date": null,
+    "other_url": ""
   }
 }
